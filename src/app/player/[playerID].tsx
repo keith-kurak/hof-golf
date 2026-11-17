@@ -299,16 +299,16 @@ export default function PlayerDetailScreen() {
     });
   };
 
-  const renderStatSection = (
+  const renderStatSection = <T,>(
     title: string,
     expanded: boolean,
     onToggle: () => void,
-    columns: readonly StatColumn<unknown>[],
+    columns: StatColumn<T>[],
     rows: RowData[],
   ) => {
     if (rows.length === 0) return null;
 
-    const statHeaders = columnHeaders(columns as StatColumn<unknown>[]);
+    const statHeaders = columnHeaders(columns);
     const statsWidth = columns.length * STAT_COL_WIDTH;
     const statStyle = expanded ? styles.statColFixed : styles.statCol;
     // Fitted mode: each column's share of the width follows its widest

@@ -288,6 +288,10 @@ function isBatterSection(title: string) {
 // ---------------------------------------------------------------------------
 
 export default function TeamRosterScreen() {
+  // The game store changes the active game in place (a pick pushes onto the
+  // same rounds array), so values that the React Compiler caches on `active`
+  // go stale and the screen does not follow the new round.
+  "use no memo";
   const {
     teamID: teamIDParam,
     teamName,
@@ -393,23 +397,18 @@ export default function TeamRosterScreen() {
   // Build target sets for highlighting
   const isActiveGame = active && active.rounds && !active.finished;
   const currentRound = isActiveGame ? (active.rounds?.at(-1) ?? null) : null;
-  const targetIDs = useMemo(() => {
-    if (!currentRound?.targetsFound) return new Set<string>();
-    return new Set(currentRound.targetsFound.map((t) => t.playerID));
-  }, [currentRound?.targetsFound]);
-  // The store pushes rounds onto the same array, so the memo also keys on
-  // the round count.
+  const targetIDs = new Set(
+    (currentRound?.targetsFound ?? []).map((t) => t.playerID),
+  );
   const roundCount = active?.rounds?.length ?? 0;
-  const seenBeforeIDs = useMemo(() => {
-    const seen = new Set<string>();
-    if (!isActiveGame) return seen;
+  const seenBeforeIDs = new Set<string>();
+  if (isActiveGame) {
     // Targets collected in earlier rounds. A timed-out round collects nothing.
     for (const round of active.rounds.slice(0, roundCount - 1)) {
       if (round.timedOut) continue;
-      for (const t of round.targetsFound) seen.add(t.playerID);
+      for (const t of round.targetsFound) seenBeforeIDs.add(t.playerID);
     }
-    return seen;
-  }, [isActiveGame, active?.rounds, roundCount]);
+  }
 
   const isNewTarget = (playerID: string) =>
     targetIDs.has(playerID) && !seenBeforeIDs.has(playerID);
@@ -417,15 +416,12 @@ export default function TeamRosterScreen() {
     targetIDs.has(playerID) && seenBeforeIDs.has(playerID);
 
   // Points lookup for badges
-  const targetPoints = useMemo(() => {
-    if (!currentRound?.targetsFound) return new Map<string, number>();
-    return new Map(
-      currentRound.targetsFound.map((t) => [t.playerID, t.points]),
-    );
-  }, [currentRound?.targetsFound]);
+  const targetPoints = new Map(
+    (currentRound?.targetsFound ?? []).map((t) => [t.playerID, t.points]),
+  );
 
   // Build game status bar hint with player names
-  const gameHint = useMemo(() => {
+  const buildGameHint = () => {
     if (!isActiveGame) return "";
 
     const allTargets = currentRound?.targetsFound ?? [];
@@ -471,14 +467,8 @@ export default function TeamRosterScreen() {
       );
     }
     return "No targets on this roster. Pick a player.";
-  }, [
-    isActiveGame,
-    isFinalRound,
-    isTimed,
-    timeLeft,
-    currentRound,
-    seenBeforeIDs,
-  ]);
+  };
+  const gameHint = buildGameHint();
 
   const timerTrailing =
     isTimed && isActiveGame && !isFinalRound ? (
