@@ -227,11 +227,10 @@ export default function PlayerDetailScreen() {
     if (!canPick) return true;
     // Can't navigate to the current team
     if (row.teamID === currentTeamID) return true;
-    // Enforce the mode's pick year range (allow non-MLB leagues like negro leagues)
+    // Enforce the mode's pick year range in every league (Negro leagues too)
     if (gameMode?.picks && row.yearID != null) {
       const [minYear, maxYear] = gameMode.picks.yearRange;
-      const isMlb = row.lgID === "AL" || row.lgID === "NL";
-      if (isMlb && (row.yearID < minYear || row.yearID > maxYear)) return true;
+      if (row.yearID < minYear || row.yearID > maxYear) return true;
     }
     return false;
   };

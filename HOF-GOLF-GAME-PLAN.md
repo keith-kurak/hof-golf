@@ -50,7 +50,7 @@ Game variants are defined in `src/metadata/game-modes.json`. Each entry describe
   {
     "id": "manager-golf-2026",
     "name": "Manager Golf (2026)",
-    "description": "Start on a 2025 team and collect players who became managers",
+    "description": "Start on a 1947-1979 team with no future managers and collect players who became managers",
     "active": true,
     "rounds": 9,
     "scoring": {
@@ -60,8 +60,11 @@ Game variants are defined in `src/metadata/game-modes.json`. Each entry describe
       "uniqueOnly": true
     },
     "start": {
-      "pool": "all-2025-teams",
-      "yearRange": [2025, 2025]
+      "pool": "manager-free-teams",
+      "yearRange": [1947, 1979]
+    },
+    "picks": {
+      "yearRange": [1947, 2025]
     }
   }
 ]
@@ -73,7 +76,7 @@ Game variants are defined in `src/metadata/game-modes.json`. Each entry describe
 
 **All-Star Golf** — Start on a random 2025 team that has exactly one All-Star on its roster (you get that one for free). Score based on All-Star *appearances* (a player with 12 selections is worth 12 points). Each player scores once per game. ~2,308 collectible All-Stars.
 
-**Manager Golf** — Start on a random 2025 team. Score 1 point per player on each roster who later became a manager. Each manager-player scores once per game. ~766 collectible manager-players.
+**Manager Golf** — Start on a random 1947–1979 team with zero future managers (from `manager-free-teams.json`). Picks go to seasons from 1947 to 2025, in every league. Score 1 point per player on each roster who later became a manager. Each manager-player scores once per game. ~766 collectible manager-players.
 
 ## Rules (Generic)
 
@@ -89,6 +92,7 @@ Already available:
 - **`hof-free-teams.json`** — 490 team+year combos with zero HOFers (starting pool for HOF Golf)
 - **`hall-of-famers.json`** — 353 HOF inductees (players, managers, executives, umpires, pioneers)
 - **`managers-who-played.json`** — 766 managers who had playing careers
+- **`manager-free-teams.json`** — 620 MLB team+year combos from 1947 on with zero future managers (starting pool for Manager Golf, made by `lahman/manager-free-teams.py`)
 - **`all-stars.json`** — 2,308 players with All-Star selections
 - **Lahman SQLite DB** — Batting, Pitching, Appearances, People, Teams tables
 

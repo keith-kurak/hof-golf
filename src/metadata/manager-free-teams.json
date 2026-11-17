@@ -1,0 +1,4342 @@
+[
+  {
+    "yearID": 1951,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1953,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1954,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1955,
+    "teamID": "KC1",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Kansas City Athletics"
+  },
+  {
+    "yearID": 1955,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1955,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1960,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1961,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1962,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1963,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1964,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1964,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 1965,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1967,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1967,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 1969,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1969,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 1969,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1970,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1970,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1970,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 1970,
+    "teamID": "ML4",
+    "franchID": "MIL",
+    "lgID": "AL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 1970,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1971,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 1971,
+    "teamID": "ML4",
+    "franchID": "MIL",
+    "lgID": "AL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 1971,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1972,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1973,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 1973,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1974,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 1976,
+    "teamID": "CAL",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "California Angels"
+  },
+  {
+    "yearID": 1976,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 1977,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 1977,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1979,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1980,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 1981,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1981,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 1982,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1983,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1983,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 1984,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1984,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1985,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1985,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1985,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1986,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1986,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1986,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1987,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1987,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 1988,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 1988,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 1988,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 1989,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1989,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 1989,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1990,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1990,
+    "teamID": "CAL",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "California Angels"
+  },
+  {
+    "yearID": 1990,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 1990,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1990,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1990,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "CAL",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "California Angels"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 1991,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "CAL",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "California Angels"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 1992,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 1993,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1993,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 1993,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 1993,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1993,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 1993,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 1994,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1994,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 1994,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 1994,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1994,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 1994,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "CAL",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "California Angels"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "FLO",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Florida Marlins"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1995,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "CAL",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "California Angels"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "FLO",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Florida Marlins"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 1996,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "ANA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Anaheim Angels"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 1997,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 1998,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "ANA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Anaheim Angels"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 1999,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "ANA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Anaheim Angels"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2000,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "ANA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Anaheim Angels"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2001,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2002,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2003,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "ANA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Anaheim Angels"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "MON",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Montreal Expos"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2004,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "FLO",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Florida Marlins"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2005,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2006,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2007,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2008,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "FLO",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Florida Marlins"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2009,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "FLO",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Florida Marlins"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2010,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "FLO",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Florida Marlins"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "NL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2011,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "NL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2012,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2013,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2014,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2015,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2016,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2017,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2018,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2019,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2020,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Indians"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2021,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Guardians"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2022,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Guardians"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2023,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Guardians"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "OAK",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Oakland Athletics"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2024,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "ATH",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Athletics"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Guardians"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2025,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
+  }
+]

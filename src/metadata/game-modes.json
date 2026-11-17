@@ -42,7 +42,8 @@
       ],
       "bullets": [
         "311 collectible Hall of Famers (players inducted as Player).",
-        "Starting rosters span 1947 to 2025."
+        "Starting rosters span 1947 to 2025.",
+        "Picks go to seasons from 1947 to 2025, in every league."
       ]
     }
   },
@@ -105,8 +106,11 @@
       "uniqueOnly": true
     },
     "start": {
-      "pool": "all-2025-teams",
-      "yearRange": [2025, 2025]
+      "pool": "manager-free-teams",
+      "yearRange": [1947, 1979]
+    },
+    "picks": {
+      "yearRange": [1947, 2025]
     },
     "showAwards": false,
     "bonuses": null,
@@ -114,14 +118,15 @@
       "overviewBrief": "Find the players who went on to manage.",
       "overview": "Those who can't play, coach, amirite? Troll those rosters nine times to find those obsure bench players who went onto greatness of a more strategic variety.",
       "howToPlay": [
-        "You start on a random 2025 team.",
+        "You start on a random team from 1947 to 1979 that has zero future managers on its roster.",
         "Pick any player on the roster, then choose a different team that player also played for.",
         "Score 1 point for each player on the roster who later became a manager.",
         "Repeat for 9 rounds. Each manager-player only counts once per game."
       ],
       "bullets": [
         "766 collectible players who became managers.",
-        "Players count if they appear on the roster as a player, not as a manager."
+        "Players count if they appear on the roster as a player, not as a manager.",
+        "Starting rosters span 1947 to 1979. Picks go to seasons from 1947 to 2025, in every league."
       ]
     }
   }

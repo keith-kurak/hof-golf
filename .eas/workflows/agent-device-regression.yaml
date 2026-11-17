@@ -115,7 +115,7 @@ jobs:
       payload: |
         ## agent-device regression (iOS, EAS Simulator): `${{ after.regression_ios.status }}`
 
-        Fixed routes, deterministic scripts, no model: HOF Golf from the 1997 Tigers (16), All-Star Golf from the 2025 White Sox (825), Manager Golf from the 2025 Yankees (53).
+        Fixed routes, deterministic scripts, no model: HOF Golf from the 1997 Tigers (16), All-Star Golf from the 2025 White Sox (825), Manager Golf from the 1955 Phillies (58).
 
         [Workflow run](${{ workflow.url }}) · [Simulator session](${{ after.regression_ios.outputs.session_url }}) (screen recording and actions)
 
