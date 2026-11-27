@@ -7,6 +7,12 @@
     "base": {
       "env": {
         "EAS_UPDATE_UPLOAD_EMBEDDED_BUNDLE": "1"
+      },
+      "android": {
+        "resourceClass": "large",
+        "env": {
+          "EAS_USE_CACHE": "1"
+        }
       }
     },
     "development": {
@@ -39,7 +45,13 @@
       "extends": "base",
       "autoIncrement": true,
       "channel": "production",
-      "environment": "production"
+      "environment": "production",
+      "android": {
+        "env": {
+          "EAS_RESTORE_CACHE": "0",
+          "EAS_SAVE_CACHE": "1"
+        }
+      }
     }
   },
   "submit": {
