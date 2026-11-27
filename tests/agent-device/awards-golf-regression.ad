@@ -1,0 +1,158 @@
+# Awards Golf regression: a fixed route with known scores, no model.
+#
+# Start state: the app is open on the "Choose a game..." screen with no game
+# in progress. The script ends on the same screen, so scripts can run one
+# after another or alone.
+#
+# Elements are found by testID, so stats in row labels do not matter. The
+# scripts scroll to rows instead of typing in search fields. Before a scroll,
+# they wait for the data to load: roster-<year>-<team> on the team screen,
+# the first season row on the player page (<batting|pitching>-season-<year>-<team>).
+# After a scroll, they wait for the list to stop moving: on iOS, a tap while
+# the list still moves only stops the scroll.
+#
+#   agent-device replay tests/agent-device/awards-golf-regression.ad --platform ios \
+#     -e APP=com.keithkurak.hofgolf.preview --timeout 900000
+#
+# Route and expected points are generated from the Lahman database. Final score: 620.
+# Don Sutton (Hall of Famer, -20) is on the first two rosters: the penalty counts
+# on every landing.
+
+open ${APP}
+wait text "Choose a game" 30000
+
+# Start Awards Golf on the 1984 Atlanta Braves, untimed: 37 pts
+press 'id="mode-awards-golf-2026"'
+press 'id="start-choose"'
+press 'id="select-team"'
+scroll down 0.8 --until 'id="pick-team-1984-ATL"' --max-passes 80
+# The row comes into view at the bottom, under the search field: move it up
+scroll down 0.25
+wait stable 500 10000
+press 'id="pick-team-1984-ATL"'
+# The picker sheet has closed when the mode screen shows the team
+wait text "1984 Atlanta Braves" 20000
+press 'id="timer-untimed"'
+press 'id="play"'
+wait text "Rd 1/9, 37 pts" 20000
+wait 'id="roster-1984-ATL"' 20000
+
+# Terry Forster -> 1980 Los Angeles Dodgers: +66, 103 pts (Hall of Famers: Don Sutton)
+scroll down 0.8 --until 'id="player-forstte01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-forstte01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1971-CHA"' 20000
+scroll down 0.8 --until 'id="pitching-season-1980-LAN"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-1980-LAN"'
+wait text "Rd 2/9, 103 pts" 20000
+wait 'id="roster-1980-LAN"' 20000
+wait text "Don Sutton -20" 20000
+
+# Don Sutton -> 1987 California Angels: +36, 139 pts (Hall of Famers: Don Sutton)
+scroll down 0.8 --until 'id="player-suttodo01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-suttodo01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1966-LAN"' 20000
+scroll down 0.8 --until 'id="pitching-season-1987-CAL"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-1987-CAL"'
+wait text "Rd 3/9, 139 pts" 20000
+wait 'id="roster-1987-CAL"' 20000
+wait text "Don Sutton -20" 20000
+
+# Greg Minton -> 1987 San Francisco Giants: +71, 210 pts
+scroll down 0.8 --until 'id="player-mintogr01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-mintogr01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1975-SFN"' 20000
+scroll down 0.8 --until 'id="pitching-season-1987-SFN"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-1987-SFN"'
+wait text "Rd 4/9, 210 pts" 20000
+wait 'id="roster-1987-SFN"' 20000
+
+# Matt Williams -> 1997 Cleveland Indians: +84, 294 pts (Hall of Famers: Jim Thome)
+scroll down 0.8 --until 'id="player-willima04"' --max-passes 40
+wait stable 500 10000
+press 'id="player-willima04"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1987-SFN"' 20000
+scroll down 0.8 --until 'id="batting-season-1997-CLE"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1997-CLE"'
+wait text "Rd 5/9, 294 pts" 20000
+wait 'id="roster-1997-CLE"' 20000
+
+# Einar Diaz -> 2003 Texas Rangers: +74, 368 pts
+scroll down 0.8 --until 'id="player-diazei01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-diazei01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1996-CLE"' 20000
+scroll down 0.8 --until 'id="batting-season-2003-TEX"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-2003-TEX"'
+wait text "Rd 6/9, 368 pts" 20000
+wait 'id="roster-2003-TEX"' 20000
+
+# Alan Benes -> 2000 St. Louis Cardinals: +73, 441 pts
+scroll down 0.8 --until 'id="player-benesal01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-benesal01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1995-SLN"' 20000
+scroll down 0.8 --until 'id="pitching-season-2000-SLN"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-2000-SLN"'
+wait text "Rd 7/9, 441 pts" 20000
+wait 'id="roster-2000-SLN"' 20000
+
+# Jesse Orosco -> 1984 New York Mets: +61, 502 pts
+scroll down 0.8 --until 'id="player-oroscje01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-oroscje01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1979-NYN"' 20000
+scroll down 0.8 --until 'id="pitching-season-1984-NYN"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-1984-NYN"'
+wait text "Rd 8/9, 502 pts" 20000
+wait 'id="roster-1984-NYN"' 20000
+
+# Wally Backman -> 1990 Pittsburgh Pirates: +58, 560 pts
+scroll down 0.8 --until 'id="player-backmwa01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-backmwa01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1980-NYN"' 20000
+scroll down 0.8 --until 'id="batting-season-1990-PIT"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1990-PIT"'
+wait text "Rd 9/9, 560 pts" 20000
+wait 'id="roster-1990-PIT"' 20000
+
+# Orlando Merced -> 1997 Toronto Blue Jays: +60, 620 pts
+scroll down 0.8 --until 'id="player-merceor01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-merceor01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1990-PIT"' 20000
+scroll down 0.8 --until 'id="batting-season-1997-TOR"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1997-TOR"'
+wait text "Rd 9/9, 620 pts" 20000
+wait 'id="roster-1997-TOR"' 20000
+
+# The last pick ends the game
+wait text "Game complete!"
+press 'id="game-complete-continue"'
+wait 'id="final-score"' 20000
+is text 'id="final-score"' 620
+
+# Back to the start screen
+press 'id="game-complete-done"'
+wait text "Choose a game" 20000

@@ -21,9 +21,10 @@ import { useRoundTimer } from "@/hooks/use-round-timer";
 import { useTheme } from "@/hooks/use-theme";
 import gameModes from "@/metadata/game-modes.json";
 import twoWayPlayers from "@/metadata/two-way-players.json";
-import { endGame, game$ } from "@/store/game-store";
+import { endGame, game$, isPenalty } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
 import { divisionName } from "@/util/divisions";
+import { formatPoints } from "@/util/points";
 import { formatAvg, formatEra, formatIP, statVal } from "@/util/stats";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -406,7 +407,9 @@ export default function TeamRosterScreen() {
     // Targets collected in earlier rounds. A timed-out round collects nothing.
     for (const round of active.rounds.slice(0, roundCount - 1)) {
       if (round.timedOut) continue;
-      for (const t of round.targetsFound) seenBeforeIDs.add(t.playerID);
+      for (const t of round.targetsFound) {
+        if (!isPenalty(t)) seenBeforeIDs.add(t.playerID);
+      }
     }
   }
 
@@ -424,7 +427,10 @@ export default function TeamRosterScreen() {
   const buildGameHint = () => {
     if (!isActiveGame) return "";
 
-    const allTargets = currentRound?.targetsFound ?? [];
+    // Penalties first: the hint is cut at 3 lines
+    const allTargets = [...(currentRound?.targetsFound ?? [])].sort(
+      (a, b) => Number(isPenalty(b)) - Number(isPenalty(a)),
+    );
 
     if (isFinalRound) {
       const pts = currentRound?.pointsEarned ?? 0;
@@ -432,12 +438,13 @@ export default function TeamRosterScreen() {
         const names = allTargets.map((t) =>
           seenBeforeIDs.has(t.playerID)
             ? `${t.name} (+0)`
-            : `${t.name} +${t.points}`,
+            : `${t.name} ${formatPoints(t.points)}`,
         );
         return (
           <>
-            <Text style={hintStyles.action}>
-              +{pts} pts.{" "}
+            {/* The roster badges show every target: keep the bar short */}
+            <Text style={hintStyles.action} numberOfLines={3}>
+              {formatPoints(pts)} pts.{" "}
               <Text style={hintStyles.names}>({names.join(", ")})</Text>
             </Text>
             <Text style={hintStyles.action}>Game complete!</Text>
@@ -454,12 +461,13 @@ export default function TeamRosterScreen() {
       const names = allTargets.map((t) =>
         seenBeforeIDs.has(t.playerID)
           ? `${t.name} (+0)`
-          : `${t.name} +${t.points}`,
+          : `${t.name} ${formatPoints(t.points)}`,
       );
       return (
         <>
-          <Text style={hintStyles.action}>
-            +{currentRound?.pointsEarned ?? 0} pts.{" "}
+          {/* The roster badges show every target: keep the bar short */}
+          <Text style={hintStyles.action} numberOfLines={3}>
+            {formatPoints(currentRound?.pointsEarned ?? 0)} pts.{" "}
             <Text style={hintStyles.names}>({names.join(", ")})</Text>
           </Text>
           <Text style={hintStyles.action}>Pick your next player</Text>
@@ -557,6 +565,8 @@ export default function TeamRosterScreen() {
           const newTarget = isNewTarget(item.playerID);
           const seenTarget = isSeenTarget(item.playerID);
           const pts = targetPoints.get(item.playerID);
+          // A penalty (negative points) is never "seen": it counts every time
+          const penaltyTarget = pts != null && pts < 0;
           const isBatter = isBatterSection(section.title);
           const b = item as Batter;
           const p = item as Pitcher;
@@ -575,11 +585,13 @@ export default function TeamRosterScreen() {
                 statVal(p.SO),
                 statVal(p.SV),
               ];
-          const accent = newTarget
-            ? theme.success
-            : seenTarget
-              ? theme.warning
-              : undefined;
+          const accent = penaltyTarget
+            ? theme.danger
+            : newTarget
+              ? theme.success
+              : seenTarget
+                ? theme.warning
+                : undefined;
           return (
             <GroupedRow
               testID={`player-${item.playerID}`}
@@ -588,7 +600,8 @@ export default function TeamRosterScreen() {
               onPress={() => navigateToPlayer(item.playerID, name)}
               style={[
                 styles.playerRow,
-                newTarget && { backgroundColor: theme.successMuted },
+                penaltyTarget && { backgroundColor: theme.dangerMuted },
+                newTarget && !penaltyTarget && { backgroundColor: theme.successMuted },
                 seenTarget && { backgroundColor: theme.warningMuted },
               ]}
               separatorInset={Spacing.three + POS_WIDTH}
@@ -620,7 +633,7 @@ export default function TeamRosterScreen() {
                     ]}
                   >
                     <Text style={styles.pointsBadgeText}>
-                      +{seenTarget ? 0 : pts}
+                      {formatPoints(seenTarget ? 0 : pts)}
                     </Text>
                   </View>
                 )}

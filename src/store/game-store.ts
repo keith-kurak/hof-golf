@@ -132,13 +132,23 @@ export function currentMode(): GameMode | undefined {
 // Actions
 // ---------------------------------------------------------------------------
 
+/**
+ * A target with negative points (a penalty, such as a Hall of Famer in Awards
+ * Golf) counts on every landing, so it is never marked as seen.
+ */
+export function isPenalty(target: RosterTarget): boolean {
+  return target.points < 0;
+}
+
 export function startGame(
   mode: GameMode,
   startingTeam: StartingTeam,
   targets: RosterTarget[],
   options: { timed: boolean; teamW: number; teamL: number },
 ) {
-  const seenTargets = targets.map((t) => t.playerID);
+  const seenTargets = targets
+    .filter((t) => !isPenalty(t))
+    .map((t) => t.playerID);
   const pointsEarned = targets.reduce((sum, t) => sum + t.points, 0);
 
   const round0: GameRound = {
@@ -200,10 +210,15 @@ export function navigateToTeam(
     pointsEarned = 0;
     updatedSeen = active.seenTargets;
   } else {
-    // Only score targets not already seen
-    const newTargets = targets.filter((t) => !seenSet.has(t.playerID));
-    pointsEarned = newTargets.reduce((sum, t) => sum + t.points, 0);
-    updatedSeen = [...active.seenTargets, ...newTargets.map((t) => t.playerID)];
+    // Only score targets not already seen. Penalties count every time.
+    const scored = targets.filter(
+      (t) => isPenalty(t) || !seenSet.has(t.playerID),
+    );
+    pointsEarned = scored.reduce((sum, t) => sum + t.points, 0);
+    updatedSeen = [
+      ...active.seenTargets,
+      ...scored.filter((t) => !isPenalty(t)).map((t) => t.playerID),
+    ];
   }
 
   const newRound: GameRound = {

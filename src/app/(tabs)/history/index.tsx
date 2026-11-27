@@ -13,7 +13,8 @@ import gameModes from "@/metadata/game-modes.json";
 import { game$, type SavedGame } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
 
-const activeModes = gameModes as GameMode[];
+// All modes: history can have games from a mode that has been retired since
+const allModes = gameModes as GameMode[];
 const FILTER_ALL = "all";
 type FilterValue = typeof FILTER_ALL | string;
 
@@ -117,7 +118,12 @@ export default function HistoryScreen() {
   const theme = useTheme();
   const history = useSelector(() => game$.history.get() ?? []);
   const [filter, setFilter] = useState<FilterValue>(
-    activeModes[0]?.id ?? FILTER_ALL,
+    allModes[0]?.id ?? FILTER_ALL,
+  );
+
+  // Retired modes show only when history has games from them
+  const filterModes = allModes.filter(
+    (m) => m.active || history.some((g) => g.modeId === m.id),
   );
 
   const filtered = useMemo(
@@ -141,7 +147,7 @@ export default function HistoryScreen() {
               <SegmentedControl
                 selected={filter}
                 onSelect={setFilter}
-                options={activeModes.map((m) => ({
+                options={filterModes.map((m) => ({
                   value: m.id,
                   label: `${m.emoji} ${m.shortName}`,
                 }))}

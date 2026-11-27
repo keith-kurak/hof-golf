@@ -48,45 +48,43 @@
     }
   },
   {
-    "id": "all-star-golf-2026",
-    "name": "All-Star Golf",
-    "shortName": "All-Star",
+    "id": "awards-golf-2026",
+    "name": "Awards Golf",
+    "shortName": "Awards",
     "version": "2026",
-    "emoji": "⭐",
-    "label": "All-Star",
+    "emoji": "🏆",
+    "label": "Awards",
     "active": true,
     "rounds": 9,
     "scoring": {
-      "type": "all-star",
-      "targetSet": "all-stars",
-      "pointsPer": "selections",
+      "type": "awards",
+      "targetSet": "award-winners",
+      "pointsPer": "awards",
       "uniqueOnly": true
     },
     "start": {
-      "pool": "one-allstar-2025-teams",
-      "yearRange": [2025, 2025],
-      "freebie": true
+      "pool": "awards-start-teams",
+      "yearRange": [1947, 2005]
+    },
+    "picks": {
+      "yearRange": [1947, 2005]
     },
     "showAwards": false,
-    "bonuses": {
-      "scoringOverrides": [
-        { "when": "gte", "threshold": 10, "points": 0 },
-        { "when": "eq", "threshold": 1, "points": 5 }
-      ],
-      "gameBonus": null
-    },
+    "bonuses": null,
     "info": {
-      "overviewBrief": "Chase All-Star appearances for big point totals.",
-      "overview": "It's HOF-Golf but for all-stars! Each all-star appearance is worth 1 point...except players with 10+ appearances are worth zero (sorry, Cal Ripken)! And...players who have made the midsummer classic just once are worth five (hello, Grant Balfour ... oops, said too much)!",
+      "overviewBrief": "Collect award winners who never made the Hall of Fame. Avoid the Hall of Famers.",
+      "overview": "Great, but not Cooperstown great. Collect the All-Stars, Gold Glovers, and MVPs who never got a plaque...and steer clear of the Hall of Famers, who cost you 20 points every time you land on them.",
       "howToPlay": [
-        "You start on a random 2025 team with exactly one All-Star — that one's a freebie.",
+        "You start on a random team from 1947 to 2005.",
         "Pick any player on the roster, then choose a different team that player also played for.",
-        "Points equal each player's career All-Star selections (e.g. a 12-time All-Star is worth 12 points).",
-        "Repeat for 9 rounds. Each All-Star only counts once per game."
+        "Players who are not Hall of Famers score +1 for each All-Star selection, Silver Slugger, and Gold Glove, and +10 for each MVP and Cy Young. A player is worth at most 10 points.",
+        "Each Hall of Famer on a roster you land on costs 20 points, every time.",
+        "Repeat for 9 rounds. Each award winner only counts once per game."
       ],
       "bullets": [
-        "2,308 collectible All-Stars across baseball history.",
-        "Target players with lots of selections for big scores."
+        "1,784 collectible award winners.",
+        "Players who played after 2020 score 0: they cannot be on a Hall of Fame ballot yet.",
+        "Starting rosters and picks span 1947 to 2005, in every league."
       ]
     }
   },
@@ -127,6 +125,49 @@
         "766 collectible players who became managers.",
         "Players count if they appear on the roster as a player, not as a manager.",
         "Starting rosters span 1947 to 1979. Picks go to seasons from 1947 to 2025, in every league."
+      ]
+    }
+  },
+  {
+    "id": "all-star-golf-2026",
+    "name": "All-Star Golf",
+    "shortName": "All-Star",
+    "version": "2026",
+    "emoji": "⭐",
+    "label": "All-Star",
+    "active": false,
+    "rounds": 9,
+    "scoring": {
+      "type": "all-star",
+      "targetSet": "all-stars",
+      "pointsPer": "selections",
+      "uniqueOnly": true
+    },
+    "start": {
+      "pool": "one-allstar-2025-teams",
+      "yearRange": [2025, 2025],
+      "freebie": true
+    },
+    "showAwards": false,
+    "bonuses": {
+      "scoringOverrides": [
+        { "when": "gte", "threshold": 10, "points": 0 },
+        { "when": "eq", "threshold": 1, "points": 5 }
+      ],
+      "gameBonus": null
+    },
+    "info": {
+      "overviewBrief": "Chase All-Star appearances for big point totals.",
+      "overview": "It's HOF-Golf but for all-stars! Each all-star appearance is worth 1 point...except players with 10+ appearances are worth zero (sorry, Cal Ripken)! And...players who have made the midsummer classic just once are worth five (hello, Grant Balfour ... oops, said too much)!",
+      "howToPlay": [
+        "You start on a random 2025 team with exactly one All-Star — that one's a freebie.",
+        "Pick any player on the roster, then choose a different team that player also played for.",
+        "Points equal each player's career All-Star selections (e.g. a 12-time All-Star is worth 12 points).",
+        "Repeat for 9 rounds. Each All-Star only counts once per game."
+      ],
+      "bullets": [
+        "2,308 collectible All-Stars across baseball history.",
+        "Target players with lots of selections for big scores."
       ]
     }
   }

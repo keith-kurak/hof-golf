@@ -1,0 +1,10706 @@
+[
+  {
+    "playerID": "baylodo01",
+    "nameFirst": "Don",
+    "nameLast": "Baylor",
+    "points": 10
+  },
+  {
+    "playerID": "bedrost01",
+    "nameFirst": "Steve",
+    "nameLast": "Bedrosian",
+    "points": 10
+  },
+  {
+    "playerID": "bellbu01",
+    "nameFirst": "Buddy",
+    "nameLast": "Bell",
+    "points": 10
+  },
+  {
+    "playerID": "belleal01",
+    "nameFirst": "Albert",
+    "nameLast": "Belle",
+    "points": 10
+  },
+  {
+    "playerID": "bellge02",
+    "nameFirst": "George",
+    "nameLast": "Bell",
+    "points": 10
+  },
+  {
+    "playerID": "blairpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Blair",
+    "points": 10
+  },
+  {
+    "playerID": "bluevi01",
+    "nameFirst": "Vida",
+    "nameLast": "Blue",
+    "points": 10
+  },
+  {
+    "playerID": "bondsba01",
+    "nameFirst": "Barry",
+    "nameLast": "Bonds",
+    "points": 10
+  },
+  {
+    "playerID": "boonebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Boone",
+    "points": 10
+  },
+  {
+    "playerID": "boyerke01",
+    "nameFirst": "Ken",
+    "nameLast": "Boyer",
+    "points": 10
+  },
+  {
+    "playerID": "braunry02",
+    "nameFirst": "Ryan",
+    "nameLast": "Braun",
+    "points": 10
+  },
+  {
+    "playerID": "burnsge02",
+    "nameFirst": "George",
+    "nameLast": "Burns",
+    "points": 10
+  },
+  {
+    "playerID": "burroje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Burroughs",
+    "points": 10
+  },
+  {
+    "playerID": "camildo01",
+    "nameFirst": "Dolph",
+    "nameLast": "Camilli",
+    "points": 10
+  },
+  {
+    "playerID": "caminke01",
+    "nameFirst": "Ken",
+    "nameLast": "Caminiti",
+    "points": 10
+  },
+  {
+    "playerID": "cansejo01",
+    "nameFirst": "Jose",
+    "nameLast": "Canseco",
+    "points": 10
+  },
+  {
+    "playerID": "carpech01",
+    "nameFirst": "Chris",
+    "nameLast": "Carpenter",
+    "points": 10
+  },
+  {
+    "playerID": "cavarph01",
+    "nameFirst": "Phil",
+    "nameLast": "Cavarretta",
+    "points": 10
+  },
+  {
+    "playerID": "chancde01",
+    "nameFirst": "Dean",
+    "nameLast": "Chance",
+    "points": 10
+  },
+  {
+    "playerID": "chandsp01",
+    "nameFirst": "Spud",
+    "nameLast": "Chandler",
+    "points": 10
+  },
+  {
+    "playerID": "clemero02",
+    "nameFirst": "Roger",
+    "nameLast": "Clemens",
+    "points": 10
+  },
+  {
+    "playerID": "colonba01",
+    "nameFirst": "Bartolo",
+    "nameLast": "Colon",
+    "points": 10
+  },
+  {
+    "playerID": "conceda01",
+    "nameFirst": "Dave",
+    "nameLast": "Concepcion",
+    "points": 10
+  },
+  {
+    "playerID": "coneda01",
+    "nameFirst": "David",
+    "nameLast": "Cone",
+    "points": 10
+  },
+  {
+    "playerID": "coopece01",
+    "nameFirst": "Cecil",
+    "nameLast": "Cooper",
+    "points": 10
+  },
+  {
+    "playerID": "coopemo01",
+    "nameFirst": "Mort",
+    "nameLast": "Cooper",
+    "points": 10
+  },
+  {
+    "playerID": "crandde01",
+    "nameFirst": "Del",
+    "nameLast": "Crandall",
+    "points": 10
+  },
+  {
+    "playerID": "cuellmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Cuellar",
+    "points": 10
+  },
+  {
+    "playerID": "daubeja01",
+    "nameFirst": "Jake",
+    "nameLast": "Daubert",
+    "points": 10
+  },
+  {
+    "playerID": "davisma01",
+    "nameFirst": "Mark",
+    "nameLast": "Davis",
+    "points": 10
+  },
+  {
+    "playerID": "dennyjo01",
+    "nameFirst": "John",
+    "nameLast": "Denny",
+    "points": 10
+  },
+  {
+    "playerID": "dickera01",
+    "nameFirst": "R. A.",
+    "nameLast": "Dickey",
+    "points": 10
+  },
+  {
+    "playerID": "doylela01",
+    "nameFirst": "Larry",
+    "nameLast": "Doyle",
+    "points": 10
+  },
+  {
+    "playerID": "drabedo01",
+    "nameFirst": "Doug",
+    "nameLast": "Drabek",
+    "points": 10
+  },
+  {
+    "playerID": "edmonji01",
+    "nameFirst": "Jim",
+    "nameLast": "Edmonds",
+    "points": 10
+  },
+  {
+    "playerID": "elliobo01",
+    "nameFirst": "Bob",
+    "nameLast": "Elliott",
+    "points": 10
+  },
+  {
+    "playerID": "evansdw01",
+    "nameFirst": "Dwight",
+    "nameLast": "Evans",
+    "points": 10
+  },
+  {
+    "playerID": "flanami01",
+    "nameFirst": "Mike",
+    "nameLast": "Flanagan",
+    "points": 10
+  },
+  {
+    "playerID": "floodcu01",
+    "nameFirst": "Curt",
+    "nameLast": "Flood",
+    "points": 10
+  },
+  {
+    "playerID": "fostege01",
+    "nameFirst": "George",
+    "nameLast": "Foster",
+    "points": 10
+  },
+  {
+    "playerID": "freehbi01",
+    "nameFirst": "Bill",
+    "nameLast": "Freehan",
+    "points": 10
+  },
+  {
+    "playerID": "gagneer01",
+    "nameFirst": "Eric",
+    "nameLast": "Gagne",
+    "points": 10
+  },
+  {
+    "playerID": "garvest01",
+    "nameFirst": "Steve",
+    "nameLast": "Garvey",
+    "points": 10
+  },
+  {
+    "playerID": "giambja01",
+    "nameFirst": "Jason",
+    "nameLast": "Giambi",
+    "points": 10
+  },
+  {
+    "playerID": "gibsoki01",
+    "nameFirst": "Kirk",
+    "nameLast": "Gibson",
+    "points": 10
+  },
+  {
+    "playerID": "gonzaad01",
+    "nameFirst": "Adrian",
+    "nameLast": "Gonzalez",
+    "points": 10
+  },
+  {
+    "playerID": "gonzaju03",
+    "nameFirst": "Juan",
+    "nameLast": "Gonzalez",
+    "points": 10
+  },
+  {
+    "playerID": "goodedw01",
+    "nameFirst": "Dwight",
+    "nameLast": "Gooden",
+    "points": 10
+  },
+  {
+    "playerID": "gordoal01",
+    "nameFirst": "Alex",
+    "nameLast": "Gordon",
+    "points": 10
+  },
+  {
+    "playerID": "grichbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Grich",
+    "points": 10
+  },
+  {
+    "playerID": "groatdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Groat",
+    "points": 10
+  },
+  {
+    "playerID": "guidrro01",
+    "nameFirst": "Ron",
+    "nameLast": "Guidry",
+    "points": 10
+  },
+  {
+    "playerID": "hamiljo03",
+    "nameFirst": "Josh",
+    "nameLast": "Hamilton",
+    "points": 10
+  },
+  {
+    "playerID": "hentgpa01",
+    "nameFirst": "Pat",
+    "nameLast": "Hentgen",
+    "points": 10
+  },
+  {
+    "playerID": "hernafe02",
+    "nameFirst": "Felix",
+    "nameLast": "Hernandez",
+    "points": 10
+  },
+  {
+    "playerID": "hernake01",
+    "nameFirst": "Keith",
+    "nameLast": "Hernandez",
+    "points": 10
+  },
+  {
+    "playerID": "hernawi01",
+    "nameFirst": "Willie",
+    "nameLast": "Hernandez",
+    "points": 10
+  },
+  {
+    "playerID": "hershor01",
+    "nameFirst": "Orel",
+    "nameLast": "Hershiser",
+    "points": 10
+  },
+  {
+    "playerID": "hollima01",
+    "nameFirst": "Matt",
+    "nameLast": "Holliday",
+    "points": 10
+  },
+  {
+    "playerID": "howarel01",
+    "nameFirst": "Elston",
+    "nameLast": "Howard",
+    "points": 10
+  },
+  {
+    "playerID": "howarry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Howard",
+    "points": 10
+  },
+  {
+    "playerID": "hoytla01",
+    "nameFirst": "LaMarr",
+    "nameLast": "Hoyt",
+    "points": 10
+  },
+  {
+    "playerID": "hunteto01",
+    "nameFirst": "Torii",
+    "nameLast": "Hunter",
+    "points": 10
+  },
+  {
+    "playerID": "jenseja01",
+    "nameFirst": "Jackie",
+    "nameLast": "Jensen",
+    "points": 10
+  },
+  {
+    "playerID": "jonesad01",
+    "nameFirst": "Adam",
+    "nameLast": "Jones",
+    "points": 10
+  },
+  {
+    "playerID": "jonesra01",
+    "nameFirst": "Randy",
+    "nameLast": "Jones",
+    "points": 10
+  },
+  {
+    "playerID": "konstji01",
+    "nameFirst": "Jim",
+    "nameLast": "Konstanty",
+    "points": 10
+  },
+  {
+    "playerID": "langsma01",
+    "nameFirst": "Mark",
+    "nameLast": "Langston",
+    "points": 10
+  },
+  {
+    "playerID": "lawve01",
+    "nameFirst": "Vern",
+    "nameLast": "Law",
+    "points": 10
+  },
+  {
+    "playerID": "leecl02",
+    "nameFirst": "Cliff",
+    "nameLast": "Lee",
+    "points": 10
+  },
+  {
+    "playerID": "linceti01",
+    "nameFirst": "Tim",
+    "nameLast": "Lincecum",
+    "points": 10
+  },
+  {
+    "playerID": "loftoke01",
+    "nameFirst": "Kenny",
+    "nameLast": "Lofton",
+    "points": 10
+  },
+  {
+    "playerID": "lollash01",
+    "nameFirst": "Sherm",
+    "nameLast": "Lollar",
+    "points": 10
+  },
+  {
+    "playerID": "lonboji01",
+    "nameFirst": "Jim",
+    "nameLast": "Lonborg",
+    "points": 10
+  },
+  {
+    "playerID": "lylesp01",
+    "nameFirst": "Sparky",
+    "nameLast": "Lyle",
+    "points": 10
+  },
+  {
+    "playerID": "lynnfr01",
+    "nameFirst": "Fred",
+    "nameLast": "Lynn",
+    "points": 10
+  },
+  {
+    "playerID": "marioma01",
+    "nameFirst": "Marty",
+    "nameLast": "Marion",
+    "points": 10
+  },
+  {
+    "playerID": "marisro01",
+    "nameFirst": "Roger",
+    "nameLast": "Maris",
+    "points": 10
+  },
+  {
+    "playerID": "marshmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Marshall",
+    "points": 10
+  },
+  {
+    "playerID": "mattido01",
+    "nameFirst": "Don",
+    "nameLast": "Mattingly",
+    "points": 10
+  },
+  {
+    "playerID": "mccanbr01",
+    "nameFirst": "Brian",
+    "nameLast": "McCann",
+    "points": 10
+  },
+  {
+    "playerID": "mccorfr01",
+    "nameFirst": "Frank",
+    "nameLast": "McCormick",
+    "points": 10
+  },
+  {
+    "playerID": "mccormi03",
+    "nameFirst": "Mike",
+    "nameLast": "McCormick",
+    "points": 10
+  },
+  {
+    "playerID": "mcdowja01",
+    "nameFirst": "Jack",
+    "nameLast": "McDowell",
+    "points": 10
+  },
+  {
+    "playerID": "mcgeewi01",
+    "nameFirst": "Willie",
+    "nameLast": "McGee",
+    "points": 10
+  },
+  {
+    "playerID": "mcgwima01",
+    "nameFirst": "Mark",
+    "nameLast": "McGwire",
+    "points": 10
+  },
+  {
+    "playerID": "mclaide01",
+    "nameFirst": "Denny",
+    "nameLast": "McLain",
+    "points": 10
+  },
+  {
+    "playerID": "mitchke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Mitchell",
+    "points": 10
+  },
+  {
+    "playerID": "morneju01",
+    "nameFirst": "Justin",
+    "nameLast": "Morneau",
+    "points": 10
+  },
+  {
+    "playerID": "munsoth01",
+    "nameFirst": "Thurman",
+    "nameLast": "Munson",
+    "points": 10
+  },
+  {
+    "playerID": "murphda05",
+    "nameFirst": "Dale",
+    "nameLast": "Murphy",
+    "points": 10
+  },
+  {
+    "playerID": "newcodo01",
+    "nameFirst": "Don",
+    "nameLast": "Newcombe",
+    "points": 10
+  },
+  {
+    "playerID": "ofarrbo01",
+    "nameFirst": "Bob",
+    "nameLast": "O'Farrell",
+    "points": 10
+  },
+  {
+    "playerID": "oliveal01",
+    "nameFirst": "Al",
+    "nameLast": "Oliver",
+    "points": 10
+  },
+  {
+    "playerID": "parrila02",
+    "nameFirst": "Lance",
+    "nameLast": "Parrish",
+    "points": 10
+  },
+  {
+    "playerID": "peavyja01",
+    "nameFirst": "Jake",
+    "nameLast": "Peavy",
+    "points": 10
+  },
+  {
+    "playerID": "peckiro01",
+    "nameFirst": "Roger",
+    "nameLast": "Peckinpaugh",
+    "points": 10
+  },
+  {
+    "playerID": "pedrodu01",
+    "nameFirst": "Dustin",
+    "nameLast": "Pedroia",
+    "points": 10
+  },
+  {
+    "playerID": "pendlte01",
+    "nameFirst": "Terry",
+    "nameLast": "Pendleton",
+    "points": 10
+  },
+  {
+    "playerID": "perryji01",
+    "nameFirst": "Jim",
+    "nameLast": "Perry",
+    "points": 10
+  },
+  {
+    "playerID": "porceri01",
+    "nameFirst": "Rick",
+    "nameLast": "Porcello",
+    "points": 10
+  },
+  {
+    "playerID": "posadjo01",
+    "nameFirst": "Jorge",
+    "nameLast": "Posada",
+    "points": 10
+  },
+  {
+    "playerID": "powelbo01",
+    "nameFirst": "Boog",
+    "nameLast": "Powell",
+    "points": 10
+  },
+  {
+    "playerID": "powervi01",
+    "nameFirst": "Vic",
+    "nameLast": "Power",
+    "points": 10
+  },
+  {
+    "playerID": "radclal01",
+    "nameFirst": "Alex",
+    "nameLast": "Radcliff",
+    "points": 10
+  },
+  {
+    "playerID": "ramirma02",
+    "nameFirst": "Manny",
+    "nameLast": "Ramirez",
+    "points": 10
+  },
+  {
+    "playerID": "renteed01",
+    "nameFirst": "Edgar",
+    "nameLast": "Renteria",
+    "points": 10
+  },
+  {
+    "playerID": "richabo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Richardson",
+    "points": 10
+  },
+  {
+    "playerID": "rodrial01",
+    "nameFirst": "Alex",
+    "nameLast": "Rodriguez",
+    "points": 10
+  },
+  {
+    "playerID": "rolliji01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Rollins",
+    "points": 10
+  },
+  {
+    "playerID": "rosenal01",
+    "nameFirst": "Al",
+    "nameLast": "Rosen",
+    "points": 10
+  },
+  {
+    "playerID": "rosepe01",
+    "nameFirst": "Pete",
+    "nameLast": "Rose",
+    "points": 10
+  },
+  {
+    "playerID": "saberbr01",
+    "nameFirst": "Bret",
+    "nameLast": "Saberhagen",
+    "points": 10
+  },
+  {
+    "playerID": "santajo01",
+    "nameFirst": "Johan",
+    "nameLast": "Santana",
+    "points": 10
+  },
+  {
+    "playerID": "santibe01",
+    "nameFirst": "Benito",
+    "nameLast": "Santiago",
+    "points": 10
+  },
+  {
+    "playerID": "sauerha01",
+    "nameFirst": "Hank",
+    "nameLast": "Sauer",
+    "points": 10
+  },
+  {
+    "playerID": "schulfr01",
+    "nameFirst": "Frank",
+    "nameLast": "Schulte",
+    "points": 10
+  },
+  {
+    "playerID": "scottge02",
+    "nameFirst": "George",
+    "nameLast": "Scott",
+    "points": 10
+  },
+  {
+    "playerID": "scottmi03",
+    "nameFirst": "Mike",
+    "nameLast": "Scott",
+    "points": 10
+  },
+  {
+    "playerID": "shantbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Shantz",
+    "points": 10
+  },
+  {
+    "playerID": "sheffga01",
+    "nameFirst": "Gary",
+    "nameLast": "Sheffield",
+    "points": 10
+  },
+  {
+    "playerID": "soriaal01",
+    "nameFirst": "Alfonso",
+    "nameLast": "Soriano",
+    "points": 10
+  },
+  {
+    "playerID": "sosasa01",
+    "nameFirst": "Sammy",
+    "nameLast": "Sosa",
+    "points": 10
+  },
+  {
+    "playerID": "stonest01",
+    "nameFirst": "Steve",
+    "nameLast": "Stone",
+    "points": 10
+  },
+  {
+    "playerID": "strawda01",
+    "nameFirst": "Darryl",
+    "nameLast": "Strawberry",
+    "points": 10
+  },
+  {
+    "playerID": "sutclri01",
+    "nameFirst": "Rick",
+    "nameLast": "Sutcliffe",
+    "points": 10
+  },
+  {
+    "playerID": "teixema01",
+    "nameFirst": "Mark",
+    "nameLast": "Teixeira",
+    "points": 10
+  },
+  {
+    "playerID": "tejadmi01",
+    "nameFirst": "Miguel",
+    "nameLast": "Tejada",
+    "points": 10
+  },
+  {
+    "playerID": "turlebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Turley",
+    "points": 10
+  },
+  {
+    "playerID": "utleych01",
+    "nameFirst": "Chase",
+    "nameLast": "Utley",
+    "points": 10
+  },
+  {
+    "playerID": "valenfe01",
+    "nameFirst": "Fernando",
+    "nameLast": "Valenzuela",
+    "points": 10
+  },
+  {
+    "playerID": "vanslan01",
+    "nameFirst": "Andy",
+    "nameLast": "Van Slyke",
+    "points": 10
+  },
+  {
+    "playerID": "vaughmo01",
+    "nameFirst": "Mo",
+    "nameLast": "Vaughn",
+    "points": 10
+  },
+  {
+    "playerID": "versazo01",
+    "nameFirst": "Zoilo",
+    "nameLast": "Versalles",
+    "points": 10
+  },
+  {
+    "playerID": "violafr01",
+    "nameFirst": "Frank",
+    "nameLast": "Viola",
+    "points": 10
+  },
+  {
+    "playerID": "vizquom01",
+    "nameFirst": "Omar",
+    "nameLast": "Vizquel",
+    "points": 10
+  },
+  {
+    "playerID": "vuckope01",
+    "nameFirst": "Pete",
+    "nameLast": "Vuckovich",
+    "points": 10
+  },
+  {
+    "playerID": "wallati01",
+    "nameFirst": "Tim",
+    "nameLast": "Wallach",
+    "points": 10
+  },
+  {
+    "playerID": "waltebu01",
+    "nameFirst": "Bucky",
+    "nameLast": "Walters",
+    "points": 10
+  },
+  {
+    "playerID": "webbbr01",
+    "nameFirst": "Brandon",
+    "nameLast": "Webb",
+    "points": 10
+  },
+  {
+    "playerID": "welchbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Welch",
+    "points": 10
+  },
+  {
+    "playerID": "whitalo01",
+    "nameFirst": "Lou",
+    "nameLast": "Whitaker",
+    "points": 10
+  },
+  {
+    "playerID": "whitebi03",
+    "nameFirst": "Bill",
+    "nameLast": "White",
+    "points": 10
+  },
+  {
+    "playerID": "whitede03",
+    "nameFirst": "Devon",
+    "nameLast": "White",
+    "points": 10
+  },
+  {
+    "playerID": "whitefr01",
+    "nameFirst": "Frank",
+    "nameLast": "White",
+    "points": 10
+  },
+  {
+    "playerID": "willibe02",
+    "nameFirst": "Bernie",
+    "nameLast": "Williams",
+    "points": 10
+  },
+  {
+    "playerID": "willima04",
+    "nameFirst": "Matt",
+    "nameLast": "Williams",
+    "points": 10
+  },
+  {
+    "playerID": "willsma01",
+    "nameFirst": "Maury",
+    "nameLast": "Wills",
+    "points": 10
+  },
+  {
+    "playerID": "wrighda03",
+    "nameFirst": "David",
+    "nameLast": "Wright",
+    "points": 10
+  },
+  {
+    "playerID": "zitoba01",
+    "nameFirst": "Barry",
+    "nameLast": "Zito",
+    "points": 10
+  },
+  {
+    "playerID": "bankhsa01",
+    "nameFirst": "Sam",
+    "nameLast": "Bankhead",
+    "points": 9
+  },
+  {
+    "playerID": "bautijo02",
+    "nameFirst": "Jose",
+    "nameLast": "Bautista",
+    "points": 9
+  },
+  {
+    "playerID": "belanma01",
+    "nameFirst": "Mark",
+    "nameLast": "Belanger",
+    "points": 9
+  },
+  {
+    "playerID": "bonilbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Bonilla",
+    "points": 9
+  },
+  {
+    "playerID": "boonebr01",
+    "nameFirst": "Bret",
+    "nameLast": "Boone",
+    "points": 9
+  },
+  {
+    "playerID": "buehrma01",
+    "nameFirst": "Mark",
+    "nameLast": "Buehrle",
+    "points": 9
+  },
+  {
+    "playerID": "cedence01",
+    "nameFirst": "Cesar",
+    "nameLast": "Cedeno",
+    "points": 9
+  },
+  {
+    "playerID": "clarkwi02",
+    "nameFirst": "Will",
+    "nameLast": "Clark",
+    "points": 9
+  },
+  {
+    "playerID": "fernato01",
+    "nameFirst": "Tony",
+    "nameLast": "Fernandez",
+    "points": 9
+  },
+  {
+    "playerID": "fieldpr01",
+    "nameFirst": "Prince",
+    "nameLast": "Fielder",
+    "points": 9
+  },
+  {
+    "playerID": "galaran01",
+    "nameFirst": "Andres",
+    "nameLast": "Galarraga",
+    "points": 9
+  },
+  {
+    "playerID": "malzofr01",
+    "nameFirst": "Frank",
+    "nameLast": "Malzone",
+    "points": 9
+  },
+  {
+    "playerID": "ordonma01",
+    "nameFirst": "Magglio",
+    "nameLast": "Ordonez",
+    "points": 9
+  },
+  {
+    "playerID": "palmera01",
+    "nameFirst": "Rafael",
+    "nameLast": "Palmeiro",
+    "points": 9
+  },
+  {
+    "playerID": "penato01",
+    "nameFirst": "Tony",
+    "nameLast": "Pe\u00f1a",
+    "points": 9
+  },
+  {
+    "playerID": "rogerke01",
+    "nameFirst": "Kenny",
+    "nameLast": "Rogers",
+    "points": 9
+  },
+  {
+    "playerID": "sundbji01",
+    "nameFirst": "Jim",
+    "nameLast": "Sundberg",
+    "points": 9
+  },
+  {
+    "playerID": "trillma01",
+    "nameFirst": "Manny",
+    "nameLast": "Trillo",
+    "points": 9
+  },
+  {
+    "playerID": "tulowtr01",
+    "nameFirst": "Troy",
+    "nameLast": "Tulowitzki",
+    "points": 9
+  },
+  {
+    "playerID": "aloumo01",
+    "nameFirst": "Moises",
+    "nameLast": "Alou",
+    "points": 8
+  },
+  {
+    "playerID": "coopewa01",
+    "nameFirst": "Walker",
+    "nameLast": "Cooper",
+    "points": 8
+  },
+  {
+    "playerID": "francju01",
+    "nameFirst": "Julio",
+    "nameLast": "Franco",
+    "points": 8
+  },
+  {
+    "playerID": "gonzaca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Gonzalez",
+    "points": 8
+  },
+  {
+    "playerID": "hamptmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Hampton",
+    "points": 8
+  },
+  {
+    "playerID": "johnsbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Johnson",
+    "points": 8
+  },
+  {
+    "playerID": "kessido01",
+    "nameFirst": "Don",
+    "nameLast": "Kessinger",
+    "points": 8
+  },
+  {
+    "playerID": "kuennha01",
+    "nameFirst": "Harvey",
+    "nameLast": "Kuenn",
+    "points": 8
+  },
+  {
+    "playerID": "maddoga01",
+    "nameFirst": "Garry",
+    "nameLast": "Maddox",
+    "points": 8
+  },
+  {
+    "playerID": "milleed03",
+    "nameFirst": "Eddie",
+    "nameLast": "Miller",
+    "points": 8
+  },
+  {
+    "playerID": "nettlgr01",
+    "nameFirst": "Graig",
+    "nameLast": "Nettles",
+    "points": 8
+  },
+  {
+    "playerID": "otisam01",
+    "nameFirst": "Amos",
+    "nameLast": "Otis",
+    "points": 8
+  },
+  {
+    "playerID": "phillbr01",
+    "nameFirst": "Brandon",
+    "nameLast": "Phillips",
+    "points": 8
+  },
+  {
+    "playerID": "robinne01",
+    "nameFirst": "Neil",
+    "nameLast": "Robinson",
+    "points": 8
+  },
+  {
+    "playerID": "smithre06",
+    "nameFirst": "Reggie",
+    "nameLast": "Smith",
+    "points": 8
+  },
+  {
+    "playerID": "stephve01",
+    "nameFirst": "Vern",
+    "nameLast": "Stephens",
+    "points": 8
+  },
+  {
+    "playerID": "venturo01",
+    "nameFirst": "Robin",
+    "nameLast": "Ventura",
+    "points": 8
+  },
+  {
+    "playerID": "youngmi02",
+    "nameFirst": "Michael",
+    "nameLast": "Young",
+    "points": 8
+  },
+  {
+    "playerID": "alomasa02",
+    "nameFirst": "Sandy",
+    "nameLast": "Alomar",
+    "points": 7
+  },
+  {
+    "playerID": "batteea01",
+    "nameFirst": "Earl",
+    "nameLast": "Battey",
+    "points": 7
+  },
+  {
+    "playerID": "bowala01",
+    "nameFirst": "Larry",
+    "nameLast": "Bowa",
+    "points": 7
+  },
+  {
+    "playerID": "byrdbi01",
+    "nameFirst": "Bill",
+    "nameLast": "Byrd",
+    "points": 7
+  },
+  {
+    "playerID": "cartejo01",
+    "nameFirst": "Joe",
+    "nameLast": "Carter",
+    "points": 7
+  },
+  {
+    "playerID": "chaveer01",
+    "nameFirst": "Eric",
+    "nameLast": "Chavez",
+    "points": 7
+  },
+  {
+    "playerID": "daviser01",
+    "nameFirst": "Eric",
+    "nameLast": "Davis",
+    "points": 7
+  },
+  {
+    "playerID": "dimagdo01",
+    "nameFirst": "Dom",
+    "nameLast": "DiMaggio",
+    "points": 7
+  },
+  {
+    "playerID": "finlest01",
+    "nameFirst": "Steve",
+    "nameLast": "Finley",
+    "points": 7
+  },
+  {
+    "playerID": "fregoji01",
+    "nameFirst": "Jim",
+    "nameLast": "Fregosi",
+    "points": 7
+  },
+  {
+    "playerID": "frymatr01",
+    "nameFirst": "Travis",
+    "nameLast": "Fryman",
+    "points": 7
+  },
+  {
+    "playerID": "gaettga01",
+    "nameFirst": "Gary",
+    "nameLast": "Gaetti",
+    "points": 7
+  },
+  {
+    "playerID": "garcino01",
+    "nameFirst": "Nomar",
+    "nameLast": "Garciaparra",
+    "points": 7
+  },
+  {
+    "playerID": "gracema01",
+    "nameFirst": "Mark",
+    "nameLast": "Grace",
+    "points": 7
+  },
+  {
+    "playerID": "harrivi02",
+    "nameFirst": "Vic",
+    "nameLast": "Harris",
+    "points": 7
+  },
+  {
+    "playerID": "johnsda02",
+    "nameFirst": "Davey",
+    "nameLast": "Johnson",
+    "points": 7
+  },
+  {
+    "playerID": "keltnke01",
+    "nameFirst": "Ken",
+    "nameLast": "Keltner",
+    "points": 7
+  },
+  {
+    "playerID": "kempma01",
+    "nameFirst": "Matt",
+    "nameLast": "Kemp",
+    "points": 7
+  },
+  {
+    "playerID": "knoblch01",
+    "nameFirst": "Chuck",
+    "nameLast": "Knoblauch",
+    "points": 7
+  },
+  {
+    "playerID": "martivi01",
+    "nameFirst": "Victor",
+    "nameLast": "Martinez",
+    "points": 7
+  },
+  {
+    "playerID": "mcquige02",
+    "nameFirst": "George",
+    "nameLast": "McQuinn",
+    "points": 7
+  },
+  {
+    "playerID": "piercbi02",
+    "nameFirst": "Billy",
+    "nameLast": "Pierce",
+    "points": 7
+  },
+  {
+    "playerID": "randowi01",
+    "nameFirst": "Willie",
+    "nameLast": "Randolph",
+    "points": 7
+  },
+  {
+    "playerID": "stiebda01",
+    "nameFirst": "Dave",
+    "nameLast": "Stieb",
+    "points": 7
+  },
+  {
+    "playerID": "vernomi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Vernon",
+    "points": 7
+  },
+  {
+    "playerID": "wellsve01",
+    "nameFirst": "Vernon",
+    "nameLast": "Wells",
+    "points": 7
+  },
+  {
+    "playerID": "woodspa01",
+    "nameFirst": "Parnell",
+    "nameLast": "Woods",
+    "points": 7
+  },
+  {
+    "playerID": "yorkru01",
+    "nameFirst": "Rudy",
+    "nameLast": "York",
+    "points": 7
+  },
+  {
+    "playerID": "bassepe01",
+    "nameFirst": "Pepper",
+    "nameLast": "Bassett",
+    "points": 6
+  },
+  {
+    "playerID": "berkmla01",
+    "nameFirst": "Lance",
+    "nameLast": "Berkman",
+    "points": 6
+  },
+  {
+    "playerID": "blackew01",
+    "nameFirst": "Ewell",
+    "nameLast": "Blackwell",
+    "points": 6
+  },
+  {
+    "playerID": "bondsbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Bonds",
+    "points": 6
+  },
+  {
+    "playerID": "bridgto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Bridges",
+    "points": 6
+  },
+  {
+    "playerID": "brownke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Brown",
+    "points": 6
+  },
+  {
+    "playerID": "brownla02",
+    "nameFirst": "Larry",
+    "nameLast": "Brown",
+    "points": 6
+  },
+  {
+    "playerID": "burgesm01",
+    "nameFirst": "Smoky",
+    "nameLast": "Burgess",
+    "points": 6
+  },
+  {
+    "playerID": "burleri01",
+    "nameFirst": "Rick",
+    "nameLast": "Burleson",
+    "points": 6
+  },
+  {
+    "playerID": "campabe01",
+    "nameFirst": "Bert",
+    "nameLast": "Campaneris",
+    "points": 6
+  },
+  {
+    "playerID": "cardele01",
+    "nameFirst": "Leo",
+    "nameLast": "Cardenas",
+    "points": 6
+  },
+  {
+    "playerID": "castilu01",
+    "nameFirst": "Luis",
+    "nameLast": "Castillo",
+    "points": 6
+  },
+  {
+    "playerID": "ceyro01",
+    "nameFirst": "Ron",
+    "nameLast": "Cey",
+    "points": 6
+  },
+  {
+    "playerID": "clarkja01",
+    "nameFirst": "Jack",
+    "nameLast": "Clark",
+    "points": 6
+  },
+  {
+    "playerID": "colavro01",
+    "nameFirst": "Rocky",
+    "nameLast": "Colavito",
+    "points": 6
+  },
+  {
+    "playerID": "crawfca02",
+    "nameFirst": "Carl",
+    "nameLast": "Crawford",
+    "points": 6
+  },
+  {
+    "playerID": "davenll01",
+    "nameFirst": "Lloyd",
+    "nameLast": "Davenport",
+    "points": 6
+  },
+  {
+    "playerID": "derripa01",
+    "nameFirst": "Paul",
+    "nameLast": "Derringer",
+    "points": 6
+  },
+  {
+    "playerID": "erstada01",
+    "nameFirst": "Darin",
+    "nameLast": "Erstad",
+    "points": 6
+  },
+  {
+    "playerID": "glaustr01",
+    "nameFirst": "Troy",
+    "nameLast": "Glaus",
+    "points": 6
+  },
+  {
+    "playerID": "gonzalu01",
+    "nameFirst": "Luis",
+    "nameLast": "Gonzalez",
+    "points": 6
+  },
+  {
+    "playerID": "grissma02",
+    "nameFirst": "Marquis",
+    "nameLast": "Grissom",
+    "points": 6
+  },
+  {
+    "playerID": "guerrpe01",
+    "nameFirst": "Pedro",
+    "nameLast": "Guerrero",
+    "points": 6
+  },
+  {
+    "playerID": "haddiha01",
+    "nameFirst": "Harvey",
+    "nameLast": "Haddix",
+    "points": 6
+  },
+  {
+    "playerID": "hardyjj01",
+    "nameFirst": "J. J.",
+    "nameLast": "Hardy",
+    "points": 6
+  },
+  {
+    "playerID": "hayesfr01",
+    "nameFirst": "Frankie",
+    "nameLast": "Hayes",
+    "points": 6
+  },
+  {
+    "playerID": "hendrge01",
+    "nameFirst": "George",
+    "nameLast": "Hendrick",
+    "points": 6
+  },
+  {
+    "playerID": "hudsoor01",
+    "nameFirst": "Orlando",
+    "nameLast": "Hudson",
+    "points": 6
+  },
+  {
+    "playerID": "hughesa01",
+    "nameFirst": "Sammy",
+    "nameLast": "Hughes",
+    "points": 6
+  },
+  {
+    "playerID": "johnsch04",
+    "nameFirst": "Charles",
+    "nameLast": "Johnson",
+    "points": 6
+  },
+  {
+    "playerID": "kimbrhe01",
+    "nameFirst": "Henry",
+    "nameLast": "Kimbro",
+    "points": 6
+  },
+  {
+    "playerID": "kinslia01",
+    "nameFirst": "Ian",
+    "nameLast": "Kinsler",
+    "points": 6
+  },
+  {
+    "playerID": "konerpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Konerko",
+    "points": 6
+  },
+  {
+    "playerID": "landiji01",
+    "nameFirst": "Jim",
+    "nameLast": "Landis",
+    "points": 6
+  },
+  {
+    "playerID": "leede02",
+    "nameFirst": "Derrek",
+    "nameLast": "Lee",
+    "points": 6
+  },
+  {
+    "playerID": "lowelmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Lowell",
+    "points": 6
+  },
+  {
+    "playerID": "martiru01",
+    "nameFirst": "Russell",
+    "nameLast": "Martin",
+    "points": 6
+  },
+  {
+    "playerID": "mcdowsa01",
+    "nameFirst": "Sam",
+    "nameLast": "McDowell",
+    "points": 6
+  },
+  {
+    "playerID": "messean01",
+    "nameFirst": "Andy",
+    "nameLast": "Messersmith",
+    "points": 6
+  },
+  {
+    "playerID": "moorejo02",
+    "nameFirst": "Jo-Jo",
+    "nameLast": "Moore",
+    "points": 6
+  },
+  {
+    "playerID": "murcebo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Murcer",
+    "points": 6
+  },
+  {
+    "playerID": "murphdw01",
+    "nameFirst": "Dwayne",
+    "nameLast": "Murphy",
+    "points": 6
+  },
+  {
+    "playerID": "nathajo01",
+    "nameFirst": "Joe",
+    "nameLast": "Nathan",
+    "points": 6
+  },
+  {
+    "playerID": "papeljo01",
+    "nameFirst": "Jonathan",
+    "nameLast": "Papelbon",
+    "points": 6
+  },
+  {
+    "playerID": "parkewe01",
+    "nameFirst": "Wes",
+    "nameLast": "Parker",
+    "points": 6
+  },
+  {
+    "playerID": "pearsle01",
+    "nameFirst": "Lennie",
+    "nameLast": "Pearson",
+    "points": 6
+  },
+  {
+    "playerID": "pepitjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Pepitone",
+    "points": 6
+  },
+  {
+    "playerID": "polanpl01",
+    "nameFirst": "Placido",
+    "nameLast": "Polanco",
+    "points": 6
+  },
+  {
+    "playerID": "radclte01",
+    "nameFirst": "Ted",
+    "nameLast": "Radcliffe",
+    "points": 6
+  },
+  {
+    "playerID": "reynoal01",
+    "nameFirst": "Allie",
+    "nameLast": "Reynolds",
+    "points": 6
+  },
+  {
+    "playerID": "rodrifr03",
+    "nameFirst": "Francisco",
+    "nameLast": "Rodriguez",
+    "points": 6
+  },
+  {
+    "playerID": "rosebjo01",
+    "nameFirst": "John",
+    "nameLast": "Roseboro",
+    "points": 6
+  },
+  {
+    "playerID": "rudijo01",
+    "nameFirst": "Joe",
+    "nameLast": "Rudi",
+    "points": 6
+  },
+  {
+    "playerID": "saxst01",
+    "nameFirst": "Steve",
+    "nameLast": "Sax",
+    "points": 6
+  },
+  {
+    "playerID": "schilcu01",
+    "nameFirst": "Curt",
+    "nameLast": "Schilling",
+    "points": 6
+  },
+  {
+    "playerID": "sizemgr01",
+    "nameFirst": "Grady",
+    "nameLast": "Sizemore",
+    "points": 6
+  },
+  {
+    "playerID": "skowrbi01",
+    "nameFirst": "Bill",
+    "nameLast": "Skowron",
+    "points": 6
+  },
+  {
+    "playerID": "snowjt01",
+    "nameFirst": "J. T.",
+    "nameLast": "Snow",
+    "points": 6
+  },
+  {
+    "playerID": "staubru01",
+    "nameFirst": "Rusty",
+    "nameLast": "Staub",
+    "points": 6
+  },
+  {
+    "playerID": "victosh01",
+    "nameFirst": "Shane",
+    "nameLast": "Victorino",
+    "points": 6
+  },
+  {
+    "playerID": "wietema01",
+    "nameFirst": "Matt",
+    "nameLast": "Wieters",
+    "points": 6
+  },
+  {
+    "playerID": "wrighwi01",
+    "nameFirst": "Wild Bill",
+    "nameLast": "Wright",
+    "points": 6
+  },
+  {
+    "playerID": "zambrca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Zambrano",
+    "points": 6
+  },
+  {
+    "playerID": "allenne02",
+    "nameFirst": "Newt",
+    "nameLast": "Allen",
+    "points": 5
+  },
+  {
+    "playerID": "anderga01",
+    "nameFirst": "Garret",
+    "nameLast": "Anderson",
+    "points": 5
+  },
+  {
+    "playerID": "andujjo01",
+    "nameFirst": "Joaquin",
+    "nameLast": "Andujar",
+    "points": 5
+  },
+  {
+    "playerID": "antonjo02",
+    "nameFirst": "Johnny",
+    "nameLast": "Antonelli",
+    "points": 5
+  },
+  {
+    "playerID": "baergca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Baerga",
+    "points": 5
+  },
+  {
+    "playerID": "baileed01",
+    "nameFirst": "Ed",
+    "nameLast": "Bailey",
+    "points": 5
+  },
+  {
+    "playerID": "bakerdu01",
+    "nameFirst": "Dusty",
+    "nameLast": "Baker",
+    "points": 5
+  },
+  {
+    "playerID": "barnhda01",
+    "nameFirst": "Dave",
+    "nameLast": "Barnhill",
+    "points": 5
+  },
+  {
+    "playerID": "beckegl01",
+    "nameFirst": "Glenn",
+    "nameLast": "Beckert",
+    "points": 5
+  },
+  {
+    "playerID": "bicheda01",
+    "nameFirst": "Dante",
+    "nameLast": "Bichette",
+    "points": 5
+  },
+  {
+    "playerID": "burksel01",
+    "nameFirst": "Ellis",
+    "nameLast": "Burks",
+    "points": 5
+  },
+  {
+    "playerID": "buttsto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Butts",
+    "points": 5
+  },
+  {
+    "playerID": "castivi02",
+    "nameFirst": "Vinny",
+    "nameLast": "Castilla",
+    "points": 5
+  },
+  {
+    "playerID": "cramedo01",
+    "nameFirst": "Doc",
+    "nameLast": "Cramer",
+    "points": 5
+  },
+  {
+    "playerID": "daviswi02",
+    "nameFirst": "Willie",
+    "nameLast": "Davis",
+    "points": 5
+  },
+  {
+    "playerID": "delgaca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Delgado",
+    "points": 5
+  },
+  {
+    "playerID": "desmoia01",
+    "nameFirst": "Ian",
+    "nameLast": "Desmond",
+    "points": 5
+  },
+  {
+    "playerID": "edwarjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Edwards",
+    "points": 5
+  },
+  {
+    "playerID": "fainfe01",
+    "nameFirst": "Ferris",
+    "nameLast": "Fain",
+    "points": 5
+  },
+  {
+    "playerID": "fieldce01",
+    "nameFirst": "Cecil",
+    "nameLast": "Fielder",
+    "points": 5
+  },
+  {
+    "playerID": "finlech01",
+    "nameFirst": "Chuck",
+    "nameLast": "Finley",
+    "points": 5
+  },
+  {
+    "playerID": "hackst01",
+    "nameFirst": "Stan",
+    "nameLast": "Hack",
+    "points": 5
+  },
+  {
+    "playerID": "heganji01",
+    "nameFirst": "Jim",
+    "nameLast": "Hegan",
+    "points": 5
+  },
+  {
+    "playerID": "hemslro01",
+    "nameFirst": "Rollie",
+    "nameLast": "Hemsley",
+    "points": 5
+  },
+  {
+    "playerID": "henrito01",
+    "nameFirst": "Tommy",
+    "nameLast": "Henrich",
+    "points": 5
+  },
+  {
+    "playerID": "hornebi01",
+    "nameFirst": "Billy",
+    "nameLast": "Horne",
+    "points": 5
+  },
+  {
+    "playerID": "jessuge01",
+    "nameFirst": "Gentry",
+    "nameLast": "Jessup",
+    "points": 5
+  },
+  {
+    "playerID": "jethrsa01",
+    "nameFirst": "Sam",
+    "nameLast": "Jethroe",
+    "points": 5
+  },
+  {
+    "playerID": "jonesdo01",
+    "nameFirst": "Doug",
+    "nameLast": "Jones",
+    "points": 5
+  },
+  {
+    "playerID": "justida01",
+    "nameFirst": "David",
+    "nameLast": "Justice",
+    "points": 5
+  },
+  {
+    "playerID": "kellech01",
+    "nameFirst": "Charlie",
+    "nameLast": "Keller",
+    "points": 5
+  },
+  {
+    "playerID": "kennete02",
+    "nameFirst": "Terry",
+    "nameLast": "Kennedy",
+    "points": 5
+  },
+  {
+    "playerID": "kurowwh01",
+    "nameFirst": "Whitey",
+    "nameLast": "Kurowski",
+    "points": 5
+  },
+  {
+    "playerID": "leeca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Lee",
+    "points": 5
+  },
+  {
+    "playerID": "leonadu02",
+    "nameFirst": "Dutch",
+    "nameLast": "Leonard",
+    "points": 5
+  },
+  {
+    "playerID": "lopesda01",
+    "nameFirst": "Davey",
+    "nameLast": "Lopes",
+    "points": 5
+  },
+  {
+    "playerID": "loudelo01",
+    "nameFirst": "Lou",
+    "nameLast": "Louden",
+    "points": 5
+  },
+  {
+    "playerID": "markani01",
+    "nameFirst": "Nick",
+    "nameLast": "Markakis",
+    "points": 5
+  },
+  {
+    "playerID": "martira05",
+    "nameFirst": "Rabbit",
+    "nameLast": "Mart\u00ednez",
+    "points": 5
+  },
+  {
+    "playerID": "mcdougi01",
+    "nameFirst": "Gil",
+    "nameLast": "McDougald",
+    "points": 5
+  },
+  {
+    "playerID": "mcmilro01",
+    "nameFirst": "Roy",
+    "nameLast": "McMillan",
+    "points": 5
+  },
+  {
+    "playerID": "millafe01",
+    "nameFirst": "Felix",
+    "nameLast": "Millan",
+    "points": 5
+  },
+  {
+    "playerID": "miltohe01",
+    "nameFirst": "Henry",
+    "nameLast": "Milton",
+    "points": 5
+  },
+  {
+    "playerID": "mungova01",
+    "nameFirst": "Van",
+    "nameLast": "Mungo",
+    "points": 5
+  },
+  {
+    "playerID": "murphda08",
+    "nameFirst": "Daniel",
+    "nameLast": "Murphy",
+    "points": 5
+  },
+  {
+    "playerID": "nichobi01",
+    "nameFirst": "Bill",
+    "nameLast": "Nicholson",
+    "points": 5
+  },
+  {
+    "playerID": "olerujo01",
+    "nameFirst": "John",
+    "nameLast": "Olerud",
+    "points": 5
+  },
+  {
+    "playerID": "oneilpa01",
+    "nameFirst": "Paul",
+    "nameLast": "O'Neill",
+    "points": 5
+  },
+  {
+    "playerID": "pafkoan01",
+    "nameFirst": "Andy",
+    "nameLast": "Pafko",
+    "points": 5
+  },
+  {
+    "playerID": "pascuca02",
+    "nameFirst": "Camilo",
+    "nameLast": "Pascual",
+    "points": 5
+  },
+  {
+    "playerID": "passecl01",
+    "nameFirst": "Claude",
+    "nameLast": "Passeau",
+    "points": 5
+  },
+  {
+    "playerID": "pettiga01",
+    "nameFirst": "Gary",
+    "nameLast": "Pettis",
+    "points": 5
+  },
+  {
+    "playerID": "raderdo02",
+    "nameFirst": "Doug",
+    "nameLast": "Rader",
+    "points": 5
+  },
+  {
+    "playerID": "ramirha01",
+    "nameFirst": "Hanley",
+    "nameLast": "Ramirez",
+    "points": 5
+  },
+  {
+    "playerID": "reuscri01",
+    "nameFirst": "Rick",
+    "nameLast": "Reuschel",
+    "points": 5
+  },
+  {
+    "playerID": "reyesjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Reyes",
+    "points": 5
+  },
+  {
+    "playerID": "reynoha01",
+    "nameFirst": "Harold",
+    "nameLast": "Reynolds",
+    "points": 5
+  },
+  {
+    "playerID": "rhoderi01",
+    "nameFirst": "Rick",
+    "nameLast": "Rhoden",
+    "points": 5
+  },
+  {
+    "playerID": "roepr01",
+    "nameFirst": "Preacher",
+    "nameLast": "Roe",
+    "points": 5
+  },
+  {
+    "playerID": "rogerst01",
+    "nameFirst": "Steve",
+    "nameLast": "Rogers",
+    "points": 5
+  },
+  {
+    "playerID": "rojasco01",
+    "nameFirst": "Cookie",
+    "nameLast": "Rojas",
+    "points": 5
+  },
+  {
+    "playerID": "rosarbu01",
+    "nameFirst": "Buddy",
+    "nameLast": "Rosar",
+    "points": 5
+  },
+  {
+    "playerID": "sampsto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Sampson",
+    "points": 5
+  },
+  {
+    "playerID": "sierrru01",
+    "nameFirst": "Ruben",
+    "nameLast": "Sierra",
+    "points": 5
+  },
+  {
+    "playerID": "stottme01",
+    "nameFirst": "Mel",
+    "nameLast": "Stottlemyre",
+    "points": 5
+  },
+  {
+    "playerID": "stronte01",
+    "nameFirst": "Ted",
+    "nameLast": "Strong",
+    "points": 5
+  },
+  {
+    "playerID": "sweenmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Sweeney",
+    "points": 5
+  },
+  {
+    "playerID": "templga01",
+    "nameFirst": "Garry",
+    "nameLast": "Templeton",
+    "points": 5
+  },
+  {
+    "playerID": "tettlmi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Tettleton",
+    "points": 5
+  },
+  {
+    "playerID": "troupqu01",
+    "nameFirst": "Quincy",
+    "nameLast": "Trouppe",
+    "points": 5
+  },
+  {
+    "playerID": "varitja01",
+    "nameFirst": "Jason",
+    "nameLast": "Varitek",
+    "points": 5
+  },
+  {
+    "playerID": "vaughgr01",
+    "nameFirst": "Greg",
+    "nameLast": "Vaughn",
+    "points": 5
+  },
+  {
+    "playerID": "walkedi02",
+    "nameFirst": "Dixie",
+    "nameLast": "Walker",
+    "points": 5
+  },
+  {
+    "playerID": "warnelo01",
+    "nameFirst": "Lon",
+    "nameLast": "Warneke",
+    "points": 5
+  },
+  {
+    "playerID": "wilsoar02",
+    "nameFirst": "Artie",
+    "nameLast": "Wilson",
+    "points": 5
+  },
+  {
+    "playerID": "wilsowi02",
+    "nameFirst": "Willie",
+    "nameLast": "Wilson",
+    "points": 5
+  },
+  {
+    "playerID": "abreubo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Abreu",
+    "points": 4
+  },
+  {
+    "playerID": "ageeto01",
+    "nameFirst": "Tommie",
+    "nameLast": "Agee",
+    "points": 4
+  },
+  {
+    "playerID": "alleyge01",
+    "nameFirst": "Gene",
+    "nameLast": "Alley",
+    "points": 4
+  },
+  {
+    "playerID": "armoubu01",
+    "nameFirst": "Buddy",
+    "nameLast": "Armour",
+    "points": 4
+  },
+  {
+    "playerID": "ausmubr01",
+    "nameFirst": "Brad",
+    "nameLast": "Ausmus",
+    "points": 4
+  },
+  {
+    "playerID": "austifr01",
+    "nameFirst": "Frank",
+    "nameLast": "Austin",
+    "points": 4
+  },
+  {
+    "playerID": "bandosa01",
+    "nameFirst": "Sal",
+    "nameLast": "Bando",
+    "points": 4
+  },
+  {
+    "playerID": "barfije01",
+    "nameFirst": "Jesse",
+    "nameLast": "Barfield",
+    "points": 4
+  },
+  {
+    "playerID": "barkema01",
+    "nameFirst": "Marvin",
+    "nameLast": "Barker",
+    "points": 4
+  },
+  {
+    "playerID": "bayja01",
+    "nameFirst": "Jason",
+    "nameLast": "Bay",
+    "points": 4
+  },
+  {
+    "playerID": "bellgu01",
+    "nameFirst": "Gus",
+    "nameLast": "Bell",
+    "points": 4
+  },
+  {
+    "playerID": "bellja01",
+    "nameFirst": "Jay",
+    "nameLast": "Bell",
+    "points": 4
+  },
+  {
+    "playerID": "bensoge01",
+    "nameFirst": "Gene",
+    "nameLast": "Benson",
+    "points": 4
+  },
+  {
+    "playerID": "bergewa01",
+    "nameFirst": "Wally",
+    "nameLast": "Berger",
+    "points": 4
+  },
+  {
+    "playerID": "bournmi01",
+    "nameFirst": "Michael",
+    "nameLast": "Bourn",
+    "points": 4
+  },
+  {
+    "playerID": "bremeeu01",
+    "nameFirst": "Eugene",
+    "nameLast": "Bremer",
+    "points": 4
+  },
+  {
+    "playerID": "brookhu01",
+    "nameFirst": "Hubie",
+    "nameLast": "Brooks",
+    "points": 4
+  },
+  {
+    "playerID": "brownba02",
+    "nameFirst": "Barney",
+    "nameLast": "Brown",
+    "points": 4
+  },
+  {
+    "playerID": "camermi01",
+    "nameFirst": "Mike",
+    "nameLast": "Cameron",
+    "points": 4
+  },
+  {
+    "playerID": "carrach01",
+    "nameFirst": "Chico",
+    "nameLast": "Carrasquel",
+    "points": 4
+  },
+  {
+    "playerID": "casege01",
+    "nameFirst": "George",
+    "nameLast": "Case",
+    "points": 4
+  },
+  {
+    "playerID": "cashno01",
+    "nameFirst": "Norm",
+    "nameLast": "Cash",
+    "points": 4
+  },
+  {
+    "playerID": "cespeyo01",
+    "nameFirst": "Yoenis",
+    "nameLast": "Cespedes",
+    "points": 4
+  },
+  {
+    "playerID": "chapmbe01",
+    "nameFirst": "Ben",
+    "nameLast": "Chapman",
+    "points": 4
+  },
+  {
+    "playerID": "crutcji01",
+    "nameFirst": "Jimmie",
+    "nameLast": "Crutchfield",
+    "points": 4
+  },
+  {
+    "playerID": "cruzjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Cruz",
+    "points": 4
+  },
+  {
+    "playerID": "danniha01",
+    "nameFirst": "Harry",
+    "nameLast": "Danning",
+    "points": 4
+  },
+  {
+    "playerID": "daultda01",
+    "nameFirst": "Darren",
+    "nameLast": "Daulton",
+    "points": 4
+  },
+  {
+    "playerID": "davispi01",
+    "nameFirst": "Piper",
+    "nameLast": "Davis",
+    "points": 4
+  },
+  {
+    "playerID": "dyeje01",
+    "nameFirst": "Jermaine",
+    "nameLast": "Dye",
+    "points": 4
+  },
+  {
+    "playerID": "dykstle01",
+    "nameFirst": "Lenny",
+    "nameLast": "Dykstra",
+    "points": 4
+  },
+  {
+    "playerID": "easteho01",
+    "nameFirst": "Howard",
+    "nameLast": "Easterling",
+    "points": 4
+  },
+  {
+    "playerID": "ethiean01",
+    "nameFirst": "Andre",
+    "nameLast": "Ethier",
+    "points": 4
+  },
+  {
+    "playerID": "farretu01",
+    "nameFirst": "Turk",
+    "nameLast": "Farrell",
+    "points": 4
+  },
+  {
+    "playerID": "fossera01",
+    "nameFirst": "Ray",
+    "nameLast": "Fosse",
+    "points": 4
+  },
+  {
+    "playerID": "francjo01",
+    "nameFirst": "John",
+    "nameLast": "Franco",
+    "points": 4
+  },
+  {
+    "playerID": "fuentbr01",
+    "nameFirst": "Brian",
+    "nameLast": "Fuentes",
+    "points": 4
+  },
+  {
+    "playerID": "geronce01",
+    "nameFirst": "Cesar",
+    "nameLast": "Geronimo",
+    "points": 4
+  },
+  {
+    "playerID": "grandcu01",
+    "nameFirst": "Curtis",
+    "nameLast": "Granderson",
+    "points": 4
+  },
+  {
+    "playerID": "greensh01",
+    "nameFirst": "Shawn",
+    "nameLast": "Green",
+    "points": 4
+  },
+  {
+    "playerID": "grubeke01",
+    "nameFirst": "Kelly",
+    "nameLast": "Gruber",
+    "points": 4
+  },
+  {
+    "playerID": "guilloz01",
+    "nameFirst": "Ozzie",
+    "nameLast": "Guillen",
+    "points": 4
+  },
+  {
+    "playerID": "hamelco01",
+    "nameFirst": "Cole",
+    "nameLast": "Hamels",
+    "points": 4
+  },
+  {
+    "playerID": "hardeme01",
+    "nameFirst": "Mel",
+    "nameLast": "Harder",
+    "points": 4
+  },
+  {
+    "playerID": "harrato01",
+    "nameFirst": "Toby",
+    "nameLast": "Harrah",
+    "points": 4
+  },
+  {
+    "playerID": "helmsto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Helms",
+    "points": 4
+  },
+  {
+    "playerID": "hortowi01",
+    "nameFirst": "Willie",
+    "nameLast": "Horton",
+    "points": 4
+  },
+  {
+    "playerID": "howarfr01",
+    "nameFirst": "Frank",
+    "nameLast": "Howard",
+    "points": 4
+  },
+  {
+    "playerID": "hudsoti01",
+    "nameFirst": "Tim",
+    "nameLast": "Hudson",
+    "points": 4
+  },
+  {
+    "playerID": "jacksla01",
+    "nameFirst": "Larry",
+    "nameLast": "Jackson",
+    "points": 4
+  },
+  {
+    "playerID": "johnsho01",
+    "nameFirst": "Howard",
+    "nameLast": "Johnson",
+    "points": 4
+  },
+  {
+    "playerID": "johnto01",
+    "nameFirst": "Tommy",
+    "nameLast": "John",
+    "points": 4
+  },
+  {
+    "playerID": "keyji01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Key",
+    "points": 4
+  },
+  {
+    "playerID": "kluszte01",
+    "nameFirst": "Ted",
+    "nameLast": "Kluszewski",
+    "points": 4
+  },
+  {
+    "playerID": "knoopbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Knoop",
+    "points": 4
+  },
+  {
+    "playerID": "lavagco01",
+    "nameFirst": "Cookie",
+    "nameLast": "Lavagetto",
+    "points": 4
+  },
+  {
+    "playerID": "loducpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Lo Duca",
+    "points": 4
+  },
+  {
+    "playerID": "loganjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Logan",
+    "points": 4
+  },
+  {
+    "playerID": "lopezja01",
+    "nameFirst": "Javy",
+    "nameLast": "Lopez",
+    "points": 4
+  },
+  {
+    "playerID": "luzingr01",
+    "nameFirst": "Greg",
+    "nameLast": "Luzinski",
+    "points": 4
+  },
+  {
+    "playerID": "martide01",
+    "nameFirst": "Dennis",
+    "nameLast": "Martinez",
+    "points": 4
+  },
+  {
+    "playerID": "martipe01",
+    "nameFirst": "Pepper",
+    "nameLast": "Martin",
+    "points": 4
+  },
+  {
+    "playerID": "masiph01",
+    "nameFirst": "Phil",
+    "nameLast": "Masi",
+    "points": 4
+  },
+  {
+    "playerID": "mathemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Matheny",
+    "points": 4
+  },
+  {
+    "playerID": "mathive01",
+    "nameFirst": "Verdell",
+    "nameLast": "Mathis",
+    "points": 4
+  },
+  {
+    "playerID": "mcraeha01",
+    "nameFirst": "Hal",
+    "nameLast": "McRae",
+    "points": 4
+  },
+  {
+    "playerID": "moneydo01",
+    "nameFirst": "Don",
+    "nameLast": "Money",
+    "points": 4
+  },
+  {
+    "playerID": "moorete01",
+    "nameFirst": "Terry",
+    "nameLast": "Moore",
+    "points": 4
+  },
+  {
+    "playerID": "mornele01",
+    "nameFirst": "Leroy",
+    "nameLast": "Morney",
+    "points": 4
+  },
+  {
+    "playerID": "myersra01",
+    "nameFirst": "Randy",
+    "nameLast": "Myers",
+    "points": 4
+  },
+  {
+    "playerID": "newsobo01",
+    "nameFirst": "Bobo",
+    "nameLast": "Newsom",
+    "points": 4
+  },
+  {
+    "playerID": "oglivbe01",
+    "nameFirst": "Ben",
+    "nameLast": "Oglivie",
+    "points": 4
+  },
+  {
+    "playerID": "owenmi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Owen",
+    "points": 4
+  },
+  {
+    "playerID": "pagnoto01",
+    "nameFirst": "Tom",
+    "nameLast": "Pagnozzi",
+    "points": 4
+  },
+  {
+    "playerID": "pattepa02",
+    "nameFirst": "Pat",
+    "nameLast": "Patterson",
+    "points": 4
+  },
+  {
+    "playerID": "pencehu01",
+    "nameFirst": "Hunter",
+    "nameLast": "Pence",
+    "points": 4
+  },
+  {
+    "playerID": "percitr01",
+    "nameFirst": "Troy",
+    "nameLast": "Percival",
+    "points": 4
+  },
+  {
+    "playerID": "piersji01",
+    "nameFirst": "Jim",
+    "nameLast": "Piersall",
+    "points": 4
+  },
+  {
+    "playerID": "porteda02",
+    "nameFirst": "Darrell",
+    "nameLast": "Porter",
+    "points": 4
+  },
+  {
+    "playerID": "ramirar01",
+    "nameFirst": "Aramis",
+    "nameLast": "Ramirez",
+    "points": 4
+  },
+  {
+    "playerID": "raschvi01",
+    "nameFirst": "Vic",
+    "nameLast": "Raschi",
+    "points": 4
+  },
+  {
+    "playerID": "reardje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Reardon",
+    "points": 4
+  },
+  {
+    "playerID": "robined01",
+    "nameFirst": "Eddie",
+    "nameLast": "Robinson",
+    "points": 4
+  },
+  {
+    "playerID": "rolfere01",
+    "nameFirst": "Red",
+    "nameLast": "Rolfe",
+    "points": 4
+  },
+  {
+    "playerID": "samueju01",
+    "nameFirst": "Juan",
+    "nameLast": "Samuel",
+    "points": 4
+  },
+  {
+    "playerID": "sewelri01",
+    "nameFirst": "Rip",
+    "nameLast": "Sewell",
+    "points": 4
+  },
+  {
+    "playerID": "sheetbe01",
+    "nameFirst": "Ben",
+    "nameLast": "Sheets",
+    "points": 4
+  },
+  {
+    "playerID": "siebeno01",
+    "nameFirst": "Norm",
+    "nameLast": "Siebern",
+    "points": 4
+  },
+  {
+    "playerID": "sievero01",
+    "nameFirst": "Roy",
+    "nameLast": "Sievers",
+    "points": 4
+  },
+  {
+    "playerID": "snowfe01",
+    "nameFirst": "Felton",
+    "nameLast": "Snow",
+    "points": 4
+  },
+  {
+    "playerID": "souelhe01",
+    "nameFirst": "Herb",
+    "nameLast": "Souell",
+    "points": 4
+  },
+  {
+    "playerID": "spencst01",
+    "nameFirst": "Stan",
+    "nameLast": "Spence",
+    "points": 4
+  },
+  {
+    "playerID": "stanlmi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Stanley",
+    "points": 4
+  },
+  {
+    "playerID": "stearjo01",
+    "nameFirst": "John",
+    "nameLast": "Stearns",
+    "points": 4
+  },
+  {
+    "playerID": "tebbebi01",
+    "nameFirst": "Birdie",
+    "nameLast": "Tebbetts",
+    "points": 4
+  },
+  {
+    "playerID": "templjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Temple",
+    "points": 4
+  },
+  {
+    "playerID": "thompro01",
+    "nameFirst": "Robby",
+    "nameLast": "Thompson",
+    "points": 4
+  },
+  {
+    "playerID": "trentte01",
+    "nameFirst": "Ted",
+    "nameLast": "Trent",
+    "points": 4
+  },
+  {
+    "playerID": "ugglada01",
+    "nameFirst": "Dan",
+    "nameLast": "Uggla",
+    "points": 4
+  },
+  {
+    "playerID": "vandejo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Vander Meer",
+    "points": 4
+  },
+  {
+    "playerID": "vidrojo01",
+    "nameFirst": "Jose",
+    "nameLast": "Vidro",
+    "points": 4
+  },
+  {
+    "playerID": "wertzvi01",
+    "nameFirst": "Vic",
+    "nameLast": "Wertz",
+    "points": 4
+  },
+  {
+    "playerID": "westji01",
+    "nameFirst": "Jim",
+    "nameLast": "West",
+    "points": 4
+  },
+  {
+    "playerID": "westsa01",
+    "nameFirst": "Sam",
+    "nameLast": "West",
+    "points": 4
+  },
+  {
+    "playerID": "willich03",
+    "nameFirst": "Chester",
+    "nameLast": "Williams",
+    "points": 4
+  },
+  {
+    "playerID": "wyattwh01",
+    "nameFirst": "Whit",
+    "nameLast": "Wyatt",
+    "points": 4
+  },
+  {
+    "playerID": "youklke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Youkilis",
+    "points": 4
+  },
+  {
+    "playerID": "aguilri01",
+    "nameFirst": "Rick",
+    "nameLast": "Aguilera",
+    "points": 3
+  },
+  {
+    "playerID": "allisbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Allison",
+    "points": 3
+  },
+  {
+    "playerID": "aloufe01",
+    "nameFirst": "Felipe",
+    "nameLast": "Alou",
+    "points": 3
+  },
+  {
+    "playerID": "anderbr01",
+    "nameFirst": "Brady",
+    "nameLast": "Anderson",
+    "points": 3
+  },
+  {
+    "playerID": "armasto01",
+    "nameFirst": "Tony",
+    "nameLast": "Armas",
+    "points": 3
+  },
+  {
+    "playerID": "avilabo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Avila",
+    "points": 3
+  },
+  {
+    "playerID": "bankhda01",
+    "nameFirst": "Dan",
+    "nameLast": "Bankhead",
+    "points": 3
+  },
+  {
+    "playerID": "bauerha01",
+    "nameFirst": "Hank",
+    "nameLast": "Bauer",
+    "points": 3
+  },
+  {
+    "playerID": "beckejo02",
+    "nameFirst": "Josh",
+    "nameLast": "Beckett",
+    "points": 3
+  },
+  {
+    "playerID": "beckro01",
+    "nameFirst": "Rod",
+    "nameLast": "Beck",
+    "points": 3
+  },
+  {
+    "playerID": "bellga01",
+    "nameFirst": "Gary",
+    "nameLast": "Bell",
+    "points": 3
+  },
+  {
+    "playerID": "bellhe01",
+    "nameFirst": "Heath",
+    "nameLast": "Bell",
+    "points": 3
+  },
+  {
+    "playerID": "benjaje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Benjamin",
+    "points": 3
+  },
+  {
+    "playerID": "berryke01",
+    "nameFirst": "Ken",
+    "nameLast": "Berry",
+    "points": 3
+  },
+  {
+    "playerID": "blausje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Blauser",
+    "points": 3
+  },
+  {
+    "playerID": "bollifr01",
+    "nameFirst": "Frank",
+    "nameLast": "Bolling",
+    "points": 3
+  },
+  {
+    "playerID": "brancra01",
+    "nameFirst": "Ralph",
+    "nameLast": "Branca",
+    "points": 3
+  },
+  {
+    "playerID": "cainma01",
+    "nameFirst": "Matt",
+    "nameLast": "Cain",
+    "points": 3
+  },
+  {
+    "playerID": "callijo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Callison",
+    "points": 3
+  },
+  {
+    "playerID": "caseyse01",
+    "nameFirst": "Sean",
+    "nameLast": "Casey",
+    "points": 3
+  },
+  {
+    "playerID": "cashda01",
+    "nameFirst": "Dave",
+    "nameLast": "Cash",
+    "points": 3
+  },
+  {
+    "playerID": "clarkwe01",
+    "nameFirst": "Vibert",
+    "nameLast": "Clarke",
+    "points": 3
+  },
+  {
+    "playerID": "coimbpa01",
+    "nameFirst": "Pancho",
+    "nameLast": "Coimbre",
+    "points": 3
+  },
+  {
+    "playerID": "colbena01",
+    "nameFirst": "Nate",
+    "nameLast": "Colbert",
+    "points": 3
+  },
+  {
+    "playerID": "colliri02",
+    "nameFirst": "Ripper",
+    "nameLast": "Collins",
+    "points": 3
+  },
+  {
+    "playerID": "conlege01",
+    "nameFirst": "Gene",
+    "nameLast": "Conley",
+    "points": 3
+  },
+  {
+    "playerID": "cordefr01",
+    "nameFirst": "Francisco",
+    "nameLast": "Cordero",
+    "points": 3
+  },
+  {
+    "playerID": "cornewi01",
+    "nameFirst": "Willie",
+    "nameLast": "Cornelius",
+    "points": 3
+  },
+  {
+    "playerID": "cuccito01",
+    "nameFirst": "Tony",
+    "nameLast": "Cuccinello",
+    "points": 3
+  },
+  {
+    "playerID": "cuddymi01",
+    "nameFirst": "Michael",
+    "nameLast": "Cuddyer",
+    "points": 3
+  },
+  {
+    "playerID": "darkal01",
+    "nameFirst": "Al",
+    "nameLast": "Dark",
+    "points": 3
+  },
+  {
+    "playerID": "davisch01",
+    "nameFirst": "Chili",
+    "nameLast": "Davis",
+    "points": 3
+  },
+  {
+    "playerID": "davisgl01",
+    "nameFirst": "Glenn",
+    "nameLast": "Davis",
+    "points": 3
+  },
+  {
+    "playerID": "davisjo02",
+    "nameFirst": "Jody",
+    "nameLast": "Davis",
+    "points": 3
+  },
+  {
+    "playerID": "davisjo07",
+    "nameFirst": "Johnny",
+    "nameLast": "Davis",
+    "points": 3
+  },
+  {
+    "playerID": "dentbu01",
+    "nameFirst": "Bucky",
+    "nameLast": "Dent",
+    "points": 3
+  },
+  {
+    "playerID": "donovdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Donovan",
+    "points": 3
+  },
+  {
+    "playerID": "duncafr02",
+    "nameFirst": "Frank",
+    "nameLast": "Duncan",
+    "points": 3
+  },
+  {
+    "playerID": "dunnja02",
+    "nameFirst": "Jake",
+    "nameLast": "Dunn",
+    "points": 3
+  },
+  {
+    "playerID": "durenry01",
+    "nameFirst": "Ryne",
+    "nameLast": "Duren",
+    "points": 3
+  },
+  {
+    "playerID": "durhale01",
+    "nameFirst": "Leon",
+    "nameLast": "Durham",
+    "points": 3
+  },
+  {
+    "playerID": "ellsbja01",
+    "nameFirst": "Jacoby",
+    "nameLast": "Ellsbury",
+    "points": 3
+  },
+  {
+    "playerID": "encared01",
+    "nameFirst": "Edwin",
+    "nameLast": "Encarnacion",
+    "points": 3
+  },
+  {
+    "playerID": "ennisde01",
+    "nameFirst": "Del",
+    "nameLast": "Ennis",
+    "points": 3
+  },
+  {
+    "playerID": "facero01",
+    "nameFirst": "Roy",
+    "nameLast": "Face",
+    "points": 3
+  },
+  {
+    "playerID": "freylo01",
+    "nameFirst": "Lonny",
+    "nameLast": "Frey",
+    "points": 3
+  },
+  {
+    "playerID": "frienbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Friend",
+    "points": 3
+  },
+  {
+    "playerID": "furcara01",
+    "nameFirst": "Rafael",
+    "nameLast": "Furcal",
+    "points": 3
+  },
+  {
+    "playerID": "gainejo02",
+    "nameFirst": "Jonas",
+    "nameLast": "Gaines",
+    "points": 3
+  },
+  {
+    "playerID": "galanau01",
+    "nameFirst": "Augie",
+    "nameLast": "Galan",
+    "points": 3
+  },
+  {
+    "playerID": "gantro01",
+    "nameFirst": "Ron",
+    "nameLast": "Gant",
+    "points": 3
+  },
+  {
+    "playerID": "garcida01",
+    "nameFirst": "Damaso",
+    "nameLast": "Garcia",
+    "points": 3
+  },
+  {
+    "playerID": "garcimi01",
+    "nameFirst": "Mike",
+    "nameLast": "Garcia",
+    "points": 3
+  },
+  {
+    "playerID": "garneph01",
+    "nameFirst": "Phil",
+    "nameLast": "Garner",
+    "points": 3
+  },
+  {
+    "playerID": "gentiji01",
+    "nameFirst": "Jim",
+    "nameLast": "Gentile",
+    "points": 3
+  },
+  {
+    "playerID": "gilliji01",
+    "nameFirst": "Jim",
+    "nameLast": "Gilliam",
+    "points": 3
+  },
+  {
+    "playerID": "gomezca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Gomez",
+    "points": 3
+  },
+  {
+    "playerID": "gordoto01",
+    "nameFirst": "Tom",
+    "nameLast": "Gordon",
+    "points": 3
+  },
+  {
+    "playerID": "greenmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Greenwell",
+    "points": 3
+  },
+  {
+    "playerID": "griffke01",
+    "nameFirst": "Ken",
+    "nameLast": "Griffey",
+    "points": 3
+  },
+  {
+    "playerID": "guillca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Guillen",
+    "points": 3
+  },
+  {
+    "playerID": "gustifr01",
+    "nameFirst": "Frankie",
+    "nameLast": "Gustine",
+    "points": 3
+  },
+  {
+    "playerID": "halleto01",
+    "nameFirst": "Tom",
+    "nameLast": "Haller",
+    "points": 3
+  },
+  {
+    "playerID": "hamnegr01",
+    "nameFirst": "Granny",
+    "nameLast": "Hamner",
+    "points": 3
+  },
+  {
+    "playerID": "harenda01",
+    "nameFirst": "Dan",
+    "nameLast": "Haren",
+    "points": 3
+  },
+  {
+    "playerID": "harrebu01",
+    "nameFirst": "Bud",
+    "nameLast": "Harrelson",
+    "points": 3
+  },
+  {
+    "playerID": "hernali01",
+    "nameFirst": "Livan",
+    "nameLast": "Hernandez",
+    "points": 3
+  },
+  {
+    "playerID": "higgipi01",
+    "nameFirst": "Pinky",
+    "nameLast": "Higgins",
+    "points": 3
+  },
+  {
+    "playerID": "hillaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Hill",
+    "points": 3
+  },
+  {
+    "playerID": "hoskibi01",
+    "nameFirst": "Bill",
+    "nameLast": "Hoskins",
+    "points": 3
+  },
+  {
+    "playerID": "howelja01",
+    "nameFirst": "Jay",
+    "nameLast": "Howell",
+    "points": 3
+  },
+  {
+    "playerID": "hughste01",
+    "nameFirst": "Tex",
+    "nameLast": "Hughson",
+    "points": 3
+  },
+  {
+    "playerID": "jurgebi01",
+    "nameFirst": "Billy",
+    "nameLast": "Jurges",
+    "points": 3
+  },
+  {
+    "playerID": "kendaja01",
+    "nameFirst": "Jason",
+    "nameLast": "Kendall",
+    "points": 3
+  },
+  {
+    "playerID": "kernji01",
+    "nameFirst": "Jim",
+    "nameLast": "Kern",
+    "points": 3
+  },
+  {
+    "playerID": "kileda01",
+    "nameFirst": "Darryl",
+    "nameLast": "Kile",
+    "points": 3
+  },
+  {
+    "playerID": "kingmda01",
+    "nameFirst": "Dave",
+    "nameLast": "Kingman",
+    "points": 3
+  },
+  {
+    "playerID": "krameja01",
+    "nameFirst": "Jack",
+    "nameLast": "Kramer",
+    "points": 3
+  },
+  {
+    "playerID": "krukjo01",
+    "nameFirst": "John",
+    "nameLast": "Kruk",
+    "points": 3
+  },
+  {
+    "playerID": "kubekto01",
+    "nameFirst": "Tony",
+    "nameLast": "Kubek",
+    "points": 3
+  },
+  {
+    "playerID": "laryfr01",
+    "nameFirst": "Frank",
+    "nameLast": "Lary",
+    "points": 3
+  },
+  {
+    "playerID": "leibeha01",
+    "nameFirst": "Hank",
+    "nameLast": "Leiber",
+    "points": 3
+  },
+  {
+    "playerID": "lemonch01",
+    "nameFirst": "Chet",
+    "nameLast": "Lemon",
+    "points": 3
+  },
+  {
+    "playerID": "liebemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Lieberthal",
+    "points": 3
+  },
+  {
+    "playerID": "lockele01",
+    "nameFirst": "Lester",
+    "nameLast": "Lockett",
+    "points": 3
+  },
+  {
+    "playerID": "lolicmi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Lolich",
+    "points": 3
+  },
+  {
+    "playerID": "loretma01",
+    "nameFirst": "Mark",
+    "nameLast": "Loretta",
+    "points": 3
+  },
+  {
+    "playerID": "madlobi01",
+    "nameFirst": "Bill",
+    "nameLast": "Madlock",
+    "points": 3
+  },
+  {
+    "playerID": "marshwi01",
+    "nameFirst": "Willard",
+    "nameLast": "Marshall",
+    "points": 3
+  },
+  {
+    "playerID": "martiti02",
+    "nameFirst": "Tino",
+    "nameLast": "Martinez",
+    "points": 3
+  },
+  {
+    "playerID": "matlajo01",
+    "nameFirst": "Jon",
+    "nameLast": "Matlack",
+    "points": 3
+  },
+  {
+    "playerID": "mayle01",
+    "nameFirst": "Lee",
+    "nameLast": "May",
+    "points": 3
+  },
+  {
+    "playerID": "mcauldi01",
+    "nameFirst": "Dick",
+    "nameLast": "McAuliffe",
+    "points": 3
+  },
+  {
+    "playerID": "mcbrike01",
+    "nameFirst": "Ken",
+    "nameLast": "McBride",
+    "points": 3
+  },
+  {
+    "playerID": "mcdanbo01",
+    "nameFirst": "Booker",
+    "nameLast": "McDaniel",
+    "points": 3
+  },
+  {
+    "playerID": "mcdufte01",
+    "nameFirst": "Terris",
+    "nameLast": "McDuffie",
+    "points": 3
+  },
+  {
+    "playerID": "mcnalda01",
+    "nameFirst": "Dave",
+    "nameLast": "McNally",
+    "points": 3
+  },
+  {
+    "playerID": "monbobi01",
+    "nameFirst": "Bill",
+    "nameLast": "Monbouquette",
+    "points": 3
+  },
+  {
+    "playerID": "mondera01",
+    "nameFirst": "Raul",
+    "nameLast": "Mondesi",
+    "points": 3
+  },
+  {
+    "playerID": "montgje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Montgomery",
+    "points": 3
+  },
+  {
+    "playerID": "moonwa01",
+    "nameFirst": "Wally",
+    "nameLast": "Moon",
+    "points": 3
+  },
+  {
+    "playerID": "morame01",
+    "nameFirst": "Melvin",
+    "nameLast": "Mora",
+    "points": 3
+  },
+  {
+    "playerID": "mosspo01",
+    "nameFirst": "Porter",
+    "nameLast": "Moss",
+    "points": 3
+  },
+  {
+    "playerID": "mungere01",
+    "nameFirst": "Red",
+    "nameLast": "Munger",
+    "points": 3
+  },
+  {
+    "playerID": "murphjo04",
+    "nameFirst": "Johnny",
+    "nameLast": "Murphy",
+    "points": 3
+  },
+  {
+    "playerID": "nagych01",
+    "nameFirst": "Charles",
+    "nameLast": "Nagy",
+    "points": 3
+  },
+  {
+    "playerID": "nealch01",
+    "nameFirst": "Charlie",
+    "nameLast": "Neal",
+    "points": 3
+  },
+  {
+    "playerID": "nenro01",
+    "nameFirst": "Robb",
+    "nameLast": "Nen",
+    "points": 3
+  },
+  {
+    "playerID": "norrimi01",
+    "nameFirst": "Mike",
+    "nameLast": "Norris",
+    "points": 3
+  },
+  {
+    "playerID": "ordonre01",
+    "nameFirst": "Rey",
+    "nameLast": "Ordonez",
+    "points": 3
+  },
+  {
+    "playerID": "osteecl01",
+    "nameFirst": "Claude",
+    "nameLast": "Osteen",
+    "points": 3
+  },
+  {
+    "playerID": "oswalro01",
+    "nameFirst": "Roy",
+    "nameLast": "Oswalt",
+    "points": 3
+  },
+  {
+    "playerID": "pagejo01",
+    "nameFirst": "Joe",
+    "nameLast": "Page",
+    "points": 3
+  },
+  {
+    "playerID": "palmede01",
+    "nameFirst": "Dean",
+    "nameLast": "Palmer",
+    "points": 3
+  },
+  {
+    "playerID": "patekfr01",
+    "nameFirst": "Freddie",
+    "nameLast": "Patek",
+    "points": 3
+  },
+  {
+    "playerID": "penaca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Pe\u00f1a",
+    "points": 3
+  },
+  {
+    "playerID": "penniar01",
+    "nameFirst": "Art",
+    "nameLast": "Pennington",
+    "points": 3
+  },
+  {
+    "playerID": "peraljh01",
+    "nameFirst": "Jhonny",
+    "nameLast": "Peralta",
+    "points": 3
+  },
+  {
+    "playerID": "perkigl01",
+    "nameFirst": "Glen",
+    "nameLast": "Perkins",
+    "points": 3
+  },
+  {
+    "playerID": "pettian01",
+    "nameFirst": "Andy",
+    "nameLast": "Pettitte",
+    "points": 3
+  },
+  {
+    "playerID": "phelpba01",
+    "nameFirst": "Babe",
+    "nameLast": "Phelps",
+    "points": 3
+  },
+  {
+    "playerID": "pierzaj01",
+    "nameFirst": "A. J.",
+    "nameLast": "Pierzynski",
+    "points": 3
+  },
+  {
+    "playerID": "pinsova01",
+    "nameFirst": "Vada",
+    "nameLast": "Pinson",
+    "points": 3
+  },
+  {
+    "playerID": "plesada01",
+    "nameFirst": "Dan",
+    "nameLast": "Plesac",
+    "points": 3
+  },
+  {
+    "playerID": "podrejo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Podres",
+    "points": 3
+  },
+  {
+    "playerID": "polleho01",
+    "nameFirst": "Howie",
+    "nameLast": "Pollet",
+    "points": 3
+  },
+  {
+    "playerID": "purkebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Purkey",
+    "points": 3
+  },
+  {
+    "playerID": "quentca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Quentin",
+    "points": 3
+  },
+  {
+    "playerID": "quiseda01",
+    "nameFirst": "Dan",
+    "nameLast": "Quisenberry",
+    "points": 3
+  },
+  {
+    "playerID": "ramiral03",
+    "nameFirst": "Alexei",
+    "nameLast": "Ramirez",
+    "points": 3
+  },
+  {
+    "playerID": "reisepe01",
+    "nameFirst": "Pete",
+    "nameLast": "Reiser",
+    "points": 3
+  },
+  {
+    "playerID": "robindo01",
+    "nameFirst": "Don",
+    "nameLast": "Robinson",
+    "points": 3
+  },
+  {
+    "playerID": "rodnefe01",
+    "nameFirst": "Fernando",
+    "nameLast": "Rodney",
+    "points": 3
+  },
+  {
+    "playerID": "rowesc01",
+    "nameFirst": "Schoolboy",
+    "nameLast": "Rowe",
+    "points": 3
+  },
+  {
+    "playerID": "runnepe01",
+    "nameFirst": "Pete",
+    "nameLast": "Runnels",
+    "points": 3
+  },
+  {
+    "playerID": "russebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Russell",
+    "points": 3
+  },
+  {
+    "playerID": "saboch01",
+    "nameFirst": "Chris",
+    "nameLast": "Sabo",
+    "points": 3
+  },
+  {
+    "playerID": "sainjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Sain",
+    "points": 3
+  },
+  {
+    "playerID": "sanchfr01",
+    "nameFirst": "Freddy",
+    "nameLast": "Sanchez",
+    "points": 3
+  },
+  {
+    "playerID": "sanguma01",
+    "nameFirst": "Manny",
+    "nameLast": "Sanguillen",
+    "points": 3
+  },
+  {
+    "playerID": "schmija01",
+    "nameFirst": "Jason",
+    "nameLast": "Schmidt",
+    "points": 3
+  },
+  {
+    "playerID": "seaydi01",
+    "nameFirst": "Dick",
+    "nameLast": "Seay",
+    "points": 3
+  },
+  {
+    "playerID": "simmocu01",
+    "nameFirst": "Curt",
+    "nameLast": "Simmons",
+    "points": 3
+  },
+  {
+    "playerID": "singlke01",
+    "nameFirst": "Ken",
+    "nameLast": "Singleton",
+    "points": 3
+  },
+  {
+    "playerID": "sotoma01",
+    "nameFirst": "Mario",
+    "nameLast": "Soto",
+    "points": 3
+  },
+  {
+    "playerID": "speiech01",
+    "nameFirst": "Chris",
+    "nameLast": "Speier",
+    "points": 3
+  },
+  {
+    "playerID": "spencji01",
+    "nameFirst": "Jim",
+    "nameLast": "Spencer",
+    "points": 3
+  },
+  {
+    "playerID": "stalege01",
+    "nameFirst": "Gerry",
+    "nameLast": "Staley",
+    "points": 3
+  },
+  {
+    "playerID": "stanked01",
+    "nameFirst": "Eddie",
+    "nameLast": "Stanky",
+    "points": 3
+  },
+  {
+    "playerID": "steinte01",
+    "nameFirst": "Terry",
+    "nameLast": "Steinbach",
+    "points": 3
+  },
+  {
+    "playerID": "stoneed01",
+    "nameFirst": "Ed",
+    "nameLast": "Stone",
+    "points": 3
+  },
+  {
+    "playerID": "tananfr01",
+    "nameFirst": "Frank",
+    "nameLast": "Tanana",
+    "points": 3
+  },
+  {
+    "playerID": "tayloje01",
+    "nameFirst": "Jelly",
+    "nameLast": "Taylor",
+    "points": 3
+  },
+  {
+    "playerID": "thomafr03",
+    "nameFirst": "Frank",
+    "nameLast": "Thomas",
+    "points": 3
+  },
+  {
+    "playerID": "thompja01",
+    "nameFirst": "Jason",
+    "nameLast": "Thompson",
+    "points": 3
+  },
+  {
+    "playerID": "thomsbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Thomson",
+    "points": 3
+  },
+  {
+    "playerID": "thornan01",
+    "nameFirst": "Andre",
+    "nameLast": "Thornton",
+    "points": 3
+  },
+  {
+    "playerID": "tiantlu01",
+    "nameFirst": "Luis",
+    "nameLast": "Tiant",
+    "points": 3
+  },
+  {
+    "playerID": "travice01",
+    "nameFirst": "Cecil",
+    "nameLast": "Travis",
+    "points": 3
+  },
+  {
+    "playerID": "treshto01",
+    "nameFirst": "Tom",
+    "nameLast": "Tresh",
+    "points": 3
+  },
+  {
+    "playerID": "triangu01",
+    "nameFirst": "Gus",
+    "nameLast": "Triandos",
+    "points": 3
+  },
+  {
+    "playerID": "trumbma01",
+    "nameFirst": "Mark",
+    "nameLast": "Trumbo",
+    "points": 3
+  },
+  {
+    "playerID": "valvejo01",
+    "nameFirst": "Jose",
+    "nameLast": "Valverde",
+    "points": 3
+  },
+  {
+    "playerID": "verbaem01",
+    "nameFirst": "Emil",
+    "nameLast": "Verban",
+    "points": 3
+  },
+  {
+    "playerID": "vinafe01",
+    "nameFirst": "Fernando",
+    "nameLast": "Vina",
+    "points": 3
+  },
+  {
+    "playerID": "warear01",
+    "nameFirst": "Archie",
+    "nameLast": "Ware",
+    "points": 3
+  },
+  {
+    "playerID": "watkimu01",
+    "nameFirst": "Murray",
+    "nameLast": "Watkins",
+    "points": 3
+  },
+  {
+    "playerID": "weaveje02",
+    "nameFirst": "Jered",
+    "nameLast": "Weaver",
+    "points": 3
+  },
+  {
+    "playerID": "wellsda01",
+    "nameFirst": "David",
+    "nameLast": "Wells",
+    "points": 3
+  },
+  {
+    "playerID": "wettejo01",
+    "nameFirst": "John",
+    "nameLast": "Wetteland",
+    "points": 3
+  },
+  {
+    "playerID": "willije03",
+    "nameFirst": "Jesse",
+    "nameLast": "Williams",
+    "points": 3
+  },
+  {
+    "playerID": "wilsobr01",
+    "nameFirst": "Brian",
+    "nameLast": "Wilson",
+    "points": 3
+  },
+  {
+    "playerID": "wilsoda02",
+    "nameFirst": "Dan",
+    "nameLast": "Wilson",
+    "points": 3
+  },
+  {
+    "playerID": "wilsoji02",
+    "nameFirst": "Jim",
+    "nameLast": "Wilson",
+    "points": 3
+  },
+  {
+    "playerID": "woodwi01",
+    "nameFirst": "Wilbur",
+    "nameLast": "Wood",
+    "points": 3
+  },
+  {
+    "playerID": "worreto01",
+    "nameFirst": "Todd",
+    "nameLast": "Worrell",
+    "points": 3
+  },
+  {
+    "playerID": "wrighjo02",
+    "nameFirst": "Johnny",
+    "nameLast": "Wright",
+    "points": 3
+  },
+  {
+    "playerID": "wynnji01",
+    "nameFirst": "Jim",
+    "nameLast": "Wynn",
+    "points": 3
+  },
+  {
+    "playerID": "zobribe01",
+    "nameFirst": "Ben",
+    "nameLast": "Zobrist",
+    "points": 3
+  },
+  {
+    "playerID": "alfoned01",
+    "nameFirst": "Edgardo",
+    "nameLast": "Alfonzo",
+    "points": 2
+  },
+  {
+    "playerID": "alouma01",
+    "nameFirst": "Matty",
+    "nameLast": "Alou",
+    "points": 2
+  },
+  {
+    "playerID": "altmage01",
+    "nameFirst": "George",
+    "nameLast": "Altman",
+    "points": 2
+  },
+  {
+    "playerID": "alvarpe01",
+    "nameFirst": "Pedro",
+    "nameLast": "Alvarez",
+    "points": 2
+  },
+  {
+    "playerID": "alvisma01",
+    "nameFirst": "Max",
+    "nameLast": "Alvis",
+    "points": 2
+  },
+  {
+    "playerID": "arroybr01",
+    "nameFirst": "Bronson",
+    "nameLast": "Arroyo",
+    "points": 2
+  },
+  {
+    "playerID": "arroylu01",
+    "nameFirst": "Luis",
+    "nameLast": "Arroyo",
+    "points": 2
+  },
+  {
+    "playerID": "ashbyan01",
+    "nameFirst": "Andy",
+    "nameLast": "Ashby",
+    "points": 2
+  },
+  {
+    "playerID": "aurilri01",
+    "nameFirst": "Rich",
+    "nameLast": "Aurilia",
+    "points": 2
+  },
+  {
+    "playerID": "aybarer01",
+    "nameFirst": "Erick",
+    "nameLast": "Aybar",
+    "points": 2
+  },
+  {
+    "playerID": "bagbyji02",
+    "nameFirst": "Jim",
+    "nameLast": "Bagby",
+    "points": 2
+  },
+  {
+    "playerID": "bailean01",
+    "nameFirst": "Andrew",
+    "nameLast": "Bailey",
+    "points": 2
+  },
+  {
+    "playerID": "barbest01",
+    "nameFirst": "Steve",
+    "nameLast": "Barber",
+    "points": 2
+  },
+  {
+    "playerID": "bartedi01",
+    "nameFirst": "Dick",
+    "nameLast": "Bartell",
+    "points": 2
+  },
+  {
+    "playerID": "batisto01",
+    "nameFirst": "Tony",
+    "nameLast": "Batista",
+    "points": 2
+  },
+  {
+    "playerID": "benedbr01",
+    "nameFirst": "Bruce",
+    "nameLast": "Benedict",
+    "points": 2
+  },
+  {
+    "playerID": "benitar01",
+    "nameFirst": "Armando",
+    "nameLast": "Benitez",
+    "points": 2
+  },
+  {
+    "playerID": "bentoal01",
+    "nameFirst": "Al",
+    "nameLast": "Benton",
+    "points": 2
+  },
+  {
+    "playerID": "blackjo02",
+    "nameFirst": "Joe",
+    "nameLast": "Black",
+    "points": 2
+  },
+  {
+    "playerID": "blaloha01",
+    "nameFirst": "Hank",
+    "nameLast": "Blalock",
+    "points": 2
+  },
+  {
+    "playerID": "blantcy01",
+    "nameFirst": "Cy",
+    "nameLast": "Blanton",
+    "points": 2
+  },
+  {
+    "playerID": "boddimi01",
+    "nameFirst": "Mike",
+    "nameLast": "Boddicker",
+    "points": 2
+  },
+  {
+    "playerID": "bonhati01",
+    "nameFirst": "Tiny",
+    "nameLast": "Bonham",
+    "points": 2
+  },
+  {
+    "playerID": "boonera01",
+    "nameFirst": "Ray",
+    "nameLast": "Boone",
+    "points": 2
+  },
+  {
+    "playerID": "borowha01",
+    "nameFirst": "Hank",
+    "nameLast": "Borowy",
+    "points": 2
+  },
+  {
+    "playerID": "boydbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Boyd",
+    "points": 2
+  },
+  {
+    "playerID": "brandja01",
+    "nameFirst": "Jackie",
+    "nameLast": "Brandt",
+    "points": 2
+  },
+  {
+    "playerID": "brechha01",
+    "nameFirst": "Harry",
+    "nameLast": "Brecheen",
+    "points": 2
+  },
+  {
+    "playerID": "brewech02",
+    "nameFirst": "Chet",
+    "nameLast": "Brewer",
+    "points": 2
+  },
+  {
+    "playerID": "brinked01",
+    "nameFirst": "Ed",
+    "nameLast": "Brinkman",
+    "points": 2
+  },
+  {
+    "playerID": "brookam01",
+    "nameFirst": "Ameal",
+    "nameLast": "Brooks",
+    "points": 2
+  },
+  {
+    "playerID": "brosisc01",
+    "nameFirst": "Scott",
+    "nameLast": "Brosius",
+    "points": 2
+  },
+  {
+    "playerID": "broxtjo01",
+    "nameFirst": "Jonathan",
+    "nameLast": "Broxton",
+    "points": 2
+  },
+  {
+    "playerID": "buchhcl01",
+    "nameFirst": "Clay",
+    "nameLast": "Buchholz",
+    "points": 2
+  },
+  {
+    "playerID": "buhneja01",
+    "nameFirst": "Jay",
+    "nameLast": "Buhner",
+    "points": 2
+  },
+  {
+    "playerID": "burdele01",
+    "nameFirst": "Lew",
+    "nameLast": "Burdette",
+    "points": 2
+  },
+  {
+    "playerID": "burkejo03",
+    "nameFirst": "John",
+    "nameLast": "Burkett",
+    "points": 2
+  },
+  {
+    "playerID": "busbyst01",
+    "nameFirst": "Steve",
+    "nameLast": "Busby",
+    "points": 2
+  },
+  {
+    "playerID": "butlebi03",
+    "nameFirst": "Billy",
+    "nameLast": "Butler",
+    "points": 2
+  },
+  {
+    "playerID": "byassu01",
+    "nameFirst": "Subby",
+    "nameLast": "Byas",
+    "points": 2
+  },
+  {
+    "playerID": "cabreor01",
+    "nameFirst": "Orlando",
+    "nameLast": "Cabrera",
+    "points": 2
+  },
+  {
+    "playerID": "carrocl02",
+    "nameFirst": "Clay",
+    "nameLast": "Carroll",
+    "points": 2
+  },
+  {
+    "playerID": "cartema01",
+    "nameFirst": "Marlin",
+    "nameLast": "Carter",
+    "points": 2
+  },
+  {
+    "playerID": "cartesp01",
+    "nameFirst": "Spoon",
+    "nameLast": "Carter",
+    "points": 2
+  },
+  {
+    "playerID": "chalkda01",
+    "nameFirst": "Dave",
+    "nameLast": "Chalk",
+    "points": 2
+  },
+  {
+    "playerID": "chambch01",
+    "nameFirst": "Chris",
+    "nameLast": "Chambliss",
+    "points": 2
+  },
+  {
+    "playerID": "cirilje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Cirillo",
+    "points": 2
+  },
+  {
+    "playerID": "clearma01",
+    "nameFirst": "Mark",
+    "nameLast": "Clear",
+    "points": 2
+  },
+  {
+    "playerID": "colasjo01",
+    "nameFirst": "Jos\u00e9",
+    "nameLast": "Col\u00e1s",
+    "points": 2
+  },
+  {
+    "playerID": "colemvi01",
+    "nameFirst": "Vince",
+    "nameLast": "Coleman",
+    "points": 2
+  },
+  {
+    "playerID": "coninje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Conine",
+    "points": 2
+  },
+  {
+    "playerID": "coopesc01",
+    "nameFirst": "Scott",
+    "nameLast": "Cooper",
+    "points": 2
+  },
+  {
+    "playerID": "cordewi01",
+    "nameFirst": "Wil",
+    "nameLast": "Cordero",
+    "points": 2
+  },
+  {
+    "playerID": "credejo01",
+    "nameFirst": "Joe",
+    "nameLast": "Crede",
+    "points": 2
+  },
+  {
+    "playerID": "crosefr01",
+    "nameFirst": "Frankie",
+    "nameLast": "Crosetti",
+    "points": 2
+  },
+  {
+    "playerID": "crowege01",
+    "nameFirst": "George",
+    "nameLast": "Crowe",
+    "points": 2
+  },
+  {
+    "playerID": "cullero01",
+    "nameFirst": "Roy",
+    "nameLast": "Cullenbine",
+    "points": 2
+  },
+  {
+    "playerID": "culpra01",
+    "nameFirst": "Ray",
+    "nameLast": "Culp",
+    "points": 2
+  },
+  {
+    "playerID": "currygo01",
+    "nameFirst": "Goose",
+    "nameLast": "Curry",
+    "points": 2
+  },
+  {
+    "playerID": "daleybu01",
+    "nameFirst": "Bud",
+    "nameLast": "Daley",
+    "points": 2
+  },
+  {
+    "playerID": "damonjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Damon",
+    "points": 2
+  },
+  {
+    "playerID": "darliro01",
+    "nameFirst": "Ron",
+    "nameLast": "Darling",
+    "points": 2
+  },
+  {
+    "playerID": "davalvi01",
+    "nameFirst": "Vic",
+    "nameLast": "Davalillo",
+    "points": 2
+  },
+  {
+    "playerID": "davenji01",
+    "nameFirst": "Jim",
+    "nameLast": "Davenport",
+    "points": 2
+  },
+  {
+    "playerID": "davisch02",
+    "nameFirst": "Chris",
+    "nameLast": "Davis",
+    "points": 2
+  },
+  {
+    "playerID": "daviscu01",
+    "nameFirst": "Curt",
+    "nameLast": "Davis",
+    "points": 2
+  },
+  {
+    "playerID": "davisto02",
+    "nameFirst": "Tommy",
+    "nameLast": "Davis",
+    "points": 2
+  },
+  {
+    "playerID": "decindo01",
+    "nameFirst": "Doug",
+    "nameLast": "DeCinces",
+    "points": 2
+  },
+  {
+    "playerID": "demarfr02",
+    "nameFirst": "Frank",
+    "nameLast": "Demaree",
+    "points": 2
+  },
+  {
+    "playerID": "dempsry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Dempster",
+    "points": 2
+  },
+  {
+    "playerID": "diazbo01",
+    "nameFirst": "Bo",
+    "nameLast": "Diaz",
+    "points": 2
+  },
+  {
+    "playerID": "dibblro01",
+    "nameFirst": "Rob",
+    "nameLast": "Dibble",
+    "points": 2
+  },
+  {
+    "playerID": "dierkla01",
+    "nameFirst": "Larry",
+    "nameLast": "Dierker",
+    "points": 2
+  },
+  {
+    "playerID": "dimagvi01",
+    "nameFirst": "Vince",
+    "nameLast": "DiMaggio",
+    "points": 2
+  },
+  {
+    "playerID": "dixonra01",
+    "nameFirst": "Rap",
+    "nameLast": "Dixon",
+    "points": 2
+  },
+  {
+    "playerID": "doziebr01",
+    "nameFirst": "Brian",
+    "nameLast": "Dozier",
+    "points": 2
+  },
+  {
+    "playerID": "duchsju01",
+    "nameFirst": "Justin",
+    "nameLast": "Duchscherer",
+    "points": 2
+  },
+  {
+    "playerID": "dunnad01",
+    "nameFirst": "Adam",
+    "nameLast": "Dunn",
+    "points": 2
+  },
+  {
+    "playerID": "dunstsh01",
+    "nameFirst": "Shawon",
+    "nameLast": "Dunston",
+    "points": 2
+  },
+  {
+    "playerID": "durhara01",
+    "nameFirst": "Ray",
+    "nameLast": "Durham",
+    "points": 2
+  },
+  {
+    "playerID": "dykesji01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Dykes",
+    "points": 2
+  },
+  {
+    "playerID": "easleda01",
+    "nameFirst": "Damion",
+    "nameLast": "Easley",
+    "points": 2
+  },
+  {
+    "playerID": "eckstda01",
+    "nameFirst": "David",
+    "nameLast": "Eckstein",
+    "points": 2
+  },
+  {
+    "playerID": "edwarbr01",
+    "nameFirst": "Bruce",
+    "nameLast": "Edwards",
+    "points": 2
+  },
+  {
+    "playerID": "elseha01",
+    "nameFirst": "Harry",
+    "nameLast": "Else",
+    "points": 2
+  },
+  {
+    "playerID": "ensbemo01",
+    "nameFirst": "Morgan",
+    "nameLast": "Ensberg",
+    "points": 2
+  },
+  {
+    "playerID": "estrajo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Estrada",
+    "points": 2
+  },
+  {
+    "playerID": "etchean01",
+    "nameFirst": "Andy",
+    "nameLast": "Etchebarren",
+    "points": 2
+  },
+  {
+    "playerID": "evansda01",
+    "nameFirst": "Darrell",
+    "nameLast": "Evans",
+    "points": 2
+  },
+  {
+    "playerID": "evereca01",
+    "nameFirst": "Carl",
+    "nameLast": "Everett",
+    "points": 2
+  },
+  {
+    "playerID": "eversho01",
+    "nameFirst": "Hoot",
+    "nameLast": "Evers",
+    "points": 2
+  },
+  {
+    "playerID": "fairlro01",
+    "nameFirst": "Ron",
+    "nameLast": "Fairly",
+    "points": 2
+  },
+  {
+    "playerID": "fernajo02",
+    "nameFirst": "Jose",
+    "nameLast": "Fernandez",
+    "points": 2
+  },
+  {
+    "playerID": "fernasi01",
+    "nameFirst": "Sid",
+    "nameLast": "Fernandez",
+    "points": 2
+  },
+  {
+    "playerID": "ferrewe01",
+    "nameFirst": "Wes",
+    "nameLast": "Ferrell",
+    "points": 2
+  },
+  {
+    "playerID": "ferrida01",
+    "nameFirst": "Dave",
+    "nameLast": "Ferriss",
+    "points": 2
+  },
+  {
+    "playerID": "fidryma01",
+    "nameFirst": "Mark",
+    "nameLast": "Fidrych",
+    "points": 2
+  },
+  {
+    "playerID": "finigji01",
+    "nameFirst": "Jim",
+    "nameLast": "Finigan",
+    "points": 2
+  },
+  {
+    "playerID": "fordji01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Ford",
+    "points": 2
+  },
+  {
+    "playerID": "forscbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Forsch",
+    "points": 2
+  },
+  {
+    "playerID": "forscke01",
+    "nameFirst": "Ken",
+    "nameLast": "Forsch",
+    "points": 2
+  },
+  {
+    "playerID": "frymawo01",
+    "nameFirst": "Woodie",
+    "nameLast": "Fryman",
+    "points": 2
+  },
+  {
+    "playerID": "furilca01",
+    "nameFirst": "Carl",
+    "nameLast": "Furillo",
+    "points": 2
+  },
+  {
+    "playerID": "gallayo01",
+    "nameFirst": "Yovani",
+    "nameLast": "Gallardo",
+    "points": 2
+  },
+  {
+    "playerID": "garcifr02",
+    "nameFirst": "Freddy",
+    "nameLast": "Garcia",
+    "points": 2
+  },
+  {
+    "playerID": "garcisi01",
+    "nameFirst": "Silvio",
+    "nameLast": "Garc\u00eda",
+    "points": 2
+  },
+  {
+    "playerID": "gedmari01",
+    "nameFirst": "Rich",
+    "nameLast": "Gedman",
+    "points": 2
+  },
+  {
+    "playerID": "gilesbr02",
+    "nameFirst": "Brian",
+    "nameLast": "Giles",
+    "points": 2
+  },
+  {
+    "playerID": "gonzagi01",
+    "nameFirst": "Gio",
+    "nameLast": "Gonzalez",
+    "points": 2
+  },
+  {
+    "playerID": "goodmbi01",
+    "nameFirst": "Billy",
+    "nameLast": "Goodman",
+    "points": 2
+  },
+  {
+    "playerID": "goodmiv01",
+    "nameFirst": "Ival",
+    "nameLast": "Goodman",
+    "points": 2
+  },
+  {
+    "playerID": "gordosi01",
+    "nameFirst": "Sid",
+    "nameLast": "Gordon",
+    "points": 2
+  },
+  {
+    "playerID": "gracewi01",
+    "nameFirst": "Willie",
+    "nameLast": "Grace",
+    "points": 2
+  },
+  {
+    "playerID": "grantmu01",
+    "nameFirst": "Mudcat",
+    "nameLast": "Grant",
+    "points": 2
+  },
+  {
+    "playerID": "graveda01",
+    "nameFirst": "Danny",
+    "nameLast": "Graves",
+    "points": 2
+  },
+  {
+    "playerID": "greenjo04",
+    "nameFirst": "Joe",
+    "nameLast": "Greene",
+    "points": 2
+  },
+  {
+    "playerID": "griffal01",
+    "nameFirst": "Alfredo",
+    "nameLast": "Griffin",
+    "points": 2
+  },
+  {
+    "playerID": "griffbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Griffith",
+    "points": 2
+  },
+  {
+    "playerID": "groteje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Grote",
+    "points": 2
+  },
+  {
+    "playerID": "grudzma01",
+    "nameFirst": "Mark",
+    "nameLast": "Grudzielanek",
+    "points": 2
+  },
+  {
+    "playerID": "guarded01",
+    "nameFirst": "Eddie",
+    "nameLast": "Guardado",
+    "points": 2
+  },
+  {
+    "playerID": "gubicma01",
+    "nameFirst": "Mark",
+    "nameLast": "Gubicza",
+    "points": 2
+  },
+  {
+    "playerID": "guzmacr01",
+    "nameFirst": "Cristian",
+    "nameLast": "Guzman",
+    "points": 2
+  },
+  {
+    "playerID": "hallji02",
+    "nameFirst": "Jimmie",
+    "nameLast": "Hall",
+    "points": 2
+  },
+  {
+    "playerID": "hanrajo01",
+    "nameFirst": "Joel",
+    "nameLast": "Hanrahan",
+    "points": 2
+  },
+  {
+    "playerID": "hardypa01",
+    "nameFirst": "Paul",
+    "nameLast": "Hardy",
+    "points": 2
+  },
+  {
+    "playerID": "harricu01",
+    "nameFirst": "Curtis",
+    "nameLast": "Harris",
+    "points": 2
+  },
+  {
+    "playerID": "hartco01",
+    "nameFirst": "Corey",
+    "nameLast": "Hart",
+    "points": 2
+  },
+  {
+    "playerID": "harvebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Harvey",
+    "points": 2
+  },
+  {
+    "playerID": "harvebr01",
+    "nameFirst": "Bryan",
+    "nameLast": "Harvey",
+    "points": 2
+  },
+  {
+    "playerID": "headlch01",
+    "nameFirst": "Chase",
+    "nameLast": "Headley",
+    "points": 2
+  },
+  {
+    "playerID": "heathje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Heath",
+    "points": 2
+  },
+  {
+    "playerID": "henketo01",
+    "nameFirst": "Tom",
+    "nameLast": "Henke",
+    "points": 2
+  },
+  {
+    "playerID": "hernaro01",
+    "nameFirst": "Roberto",
+    "nameLast": "Hernandez",
+    "points": 2
+  },
+  {
+    "playerID": "herreke01",
+    "nameFirst": "Kelvin",
+    "nameLast": "Herrera",
+    "points": 2
+  },
+  {
+    "playerID": "higbeki01",
+    "nameFirst": "Kirby",
+    "nameLast": "Higbe",
+    "points": 2
+  },
+  {
+    "playerID": "hillesh02",
+    "nameFirst": "Shea",
+    "nameLast": "Hillenbrand",
+    "points": 2
+  },
+  {
+    "playerID": "hillji01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Hill",
+    "points": 2
+  },
+  {
+    "playerID": "hislela01",
+    "nameFirst": "Larry",
+    "nameLast": "Hisle",
+    "points": 2
+  },
+  {
+    "playerID": "holmeto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Holmes",
+    "points": 2
+  },
+  {
+    "playerID": "holtzke01",
+    "nameFirst": "Ken",
+    "nameLast": "Holtzman",
+    "points": 2
+  },
+  {
+    "playerID": "honeyri01",
+    "nameFirst": "Rick",
+    "nameLast": "Honeycutt",
+    "points": 2
+  },
+  {
+    "playerID": "hudsosi01",
+    "nameFirst": "Sid",
+    "nameLast": "Hudson",
+    "points": 2
+  },
+  {
+    "playerID": "hundlra01",
+    "nameFirst": "Randy",
+    "nameLast": "Hundley",
+    "points": 2
+  },
+  {
+    "playerID": "hundlto01",
+    "nameFirst": "Todd",
+    "nameLast": "Hundley",
+    "points": 2
+  },
+  {
+    "playerID": "huntro01",
+    "nameFirst": "Ron",
+    "nameLast": "Hunt",
+    "points": 2
+  },
+  {
+    "playerID": "hydeco01",
+    "nameFirst": "Cowan",
+    "nameLast": "Hyde",
+    "points": 2
+  },
+  {
+    "playerID": "isrinja01",
+    "nameFirst": "Jason",
+    "nameLast": "Isringhausen",
+    "points": 2
+  },
+  {
+    "playerID": "izturce01",
+    "nameFirst": "Cesar",
+    "nameLast": "Izturis",
+    "points": 2
+  },
+  {
+    "playerID": "jacksda02",
+    "nameFirst": "Danny",
+    "nameLast": "Jackson",
+    "points": 2
+  },
+  {
+    "playerID": "jacksra01",
+    "nameFirst": "Randy",
+    "nameLast": "Jackson",
+    "points": 2
+  },
+  {
+    "playerID": "jacobbr01",
+    "nameFirst": "Brook",
+    "nameLast": "Jacoby",
+    "points": 2
+  },
+  {
+    "playerID": "jansela01",
+    "nameFirst": "Larry",
+    "nameLast": "Jansen",
+    "points": 2
+  },
+  {
+    "playerID": "javeral01",
+    "nameFirst": "Al",
+    "nameLast": "Javery",
+    "points": 2
+  },
+  {
+    "playerID": "javieju01",
+    "nameFirst": "Julian",
+    "nameLast": "Javier",
+    "points": 2
+  },
+  {
+    "playerID": "jeffegr01",
+    "nameFirst": "Gregg",
+    "nameLast": "Jefferies",
+    "points": 2
+  },
+  {
+    "playerID": "jenkifa01",
+    "nameFirst": "Fats",
+    "nameLast": "Jenkins",
+    "points": 2
+  },
+  {
+    "playerID": "jenksbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Jenks",
+    "points": 2
+  },
+  {
+    "playerID": "johnsdo02",
+    "nameFirst": "Don",
+    "nameLast": "Johnson",
+    "points": 2
+  },
+  {
+    "playerID": "johnsjo09",
+    "nameFirst": "Josh",
+    "nameLast": "Johnson",
+    "points": 2
+  },
+  {
+    "playerID": "jonesru01",
+    "nameFirst": "Ruppert",
+    "nameLast": "Jones",
+    "points": 2
+  },
+  {
+    "playerID": "jonessa02",
+    "nameFirst": "Sam",
+    "nameLast": "Jones",
+    "points": 2
+  },
+  {
+    "playerID": "jonessl01",
+    "nameFirst": "Slim",
+    "nameLast": "Jones",
+    "points": 2
+  },
+  {
+    "playerID": "joneswi01",
+    "nameFirst": "Willie",
+    "nameLast": "Jones",
+    "points": 2
+  },
+  {
+    "playerID": "joosted01",
+    "nameFirst": "Eddie",
+    "nameLast": "Joost",
+    "points": 2
+  },
+  {
+    "playerID": "kellmle01",
+    "nameFirst": "Leon",
+    "nameLast": "Kellman",
+    "points": 2
+  },
+  {
+    "playerID": "kellyro01",
+    "nameFirst": "Roberto",
+    "nameLast": "Kelly",
+    "points": 2
+  },
+  {
+    "playerID": "kenneve01",
+    "nameFirst": "Vern",
+    "nameLast": "Kennedy",
+    "points": 2
+  },
+  {
+    "playerID": "kipnija01",
+    "nameFirst": "Jason",
+    "nameLast": "Kipnis",
+    "points": 2
+  },
+  {
+    "playerID": "kneppbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Knepper",
+    "points": 2
+  },
+  {
+    "playerID": "knighra01",
+    "nameFirst": "Ray",
+    "nameLast": "Knight",
+    "points": 2
+  },
+  {
+    "playerID": "koosmje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Koosman",
+    "points": 2
+  },
+  {
+    "playerID": "labincl01",
+    "nameFirst": "Clem",
+    "nameLast": "Labine",
+    "points": 2
+  },
+  {
+    "playerID": "laniema01",
+    "nameFirst": "Max",
+    "nameLast": "Lanier",
+    "points": 2
+  },
+  {
+    "playerID": "lansfca01",
+    "nameFirst": "Carney",
+    "nameLast": "Lansford",
+    "points": 2
+  },
+  {
+    "playerID": "larocad01",
+    "nameFirst": "Adam",
+    "nameLast": "LaRoche",
+    "points": 2
+  },
+  {
+    "playerID": "larocda01",
+    "nameFirst": "Dave",
+    "nameLast": "LaRoche",
+    "points": 2
+  },
+  {
+    "playerID": "lavelga01",
+    "nameFirst": "Gary",
+    "nameLast": "Lavelle",
+    "points": 2
+  },
+  {
+    "playerID": "lawtoma02",
+    "nameFirst": "Matt",
+    "nameLast": "Lawton",
+    "points": 2
+  },
+  {
+    "playerID": "leebi02",
+    "nameFirst": "Bill",
+    "nameLast": "Lee",
+    "points": 2
+  },
+  {
+    "playerID": "leeth01",
+    "nameFirst": "Thornton",
+    "nameLast": "Lee",
+    "points": 2
+  },
+  {
+    "playerID": "leiteal01",
+    "nameFirst": "Al",
+    "nameLast": "Leiter",
+    "points": 2
+  },
+  {
+    "playerID": "leonaje01",
+    "nameFirst": "Jeffrey",
+    "nameLast": "Leonard",
+    "points": 2
+  },
+  {
+    "playerID": "lewisbu01",
+    "nameFirst": "Buddy",
+    "nameLast": "Lewis",
+    "points": 2
+  },
+  {
+    "playerID": "lewisru01",
+    "nameFirst": "Rufus",
+    "nameLast": "Lewis",
+    "points": 2
+  },
+  {
+    "playerID": "lidgebr01",
+    "nameFirst": "Brad",
+    "nameLast": "Lidge",
+    "points": 2
+  },
+  {
+    "playerID": "lillyte01",
+    "nameFirst": "Ted",
+    "nameLast": "Lilly",
+    "points": 2
+  },
+  {
+    "playerID": "linarro01",
+    "nameFirst": "Rogelio",
+    "nameLast": "Linares",
+    "points": 2
+  },
+  {
+    "playerID": "loaizes01",
+    "nameFirst": "Esteban",
+    "nameLast": "Loaiza",
+    "points": 2
+  },
+  {
+    "playerID": "lopatst01",
+    "nameFirst": "Stan",
+    "nameLast": "Lopata",
+    "points": 2
+  },
+  {
+    "playerID": "lopezfe01",
+    "nameFirst": "Felipe",
+    "nameLast": "Lopez",
+    "points": 2
+  },
+  {
+    "playerID": "lowede01",
+    "nameFirst": "Derek",
+    "nameLast": "Lowe",
+    "points": 2
+  },
+  {
+    "playerID": "ludwiry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Ludwick",
+    "points": 2
+  },
+  {
+    "playerID": "lundydi01",
+    "nameFirst": "Dick",
+    "nameLast": "Lundy",
+    "points": 2
+  },
+  {
+    "playerID": "lylesjo02",
+    "nameFirst": "John",
+    "nameLast": "Lyles",
+    "points": 2
+  },
+  {
+    "playerID": "maglisa01",
+    "nameFirst": "Sal",
+    "nameLast": "Maglie",
+    "points": 2
+  },
+  {
+    "playerID": "mahafar01",
+    "nameFirst": "Art",
+    "nameLast": "Mahaffey",
+    "points": 2
+  },
+  {
+    "playerID": "mancugu01",
+    "nameFirst": "Gus",
+    "nameLast": "Mancuso",
+    "points": 2
+  },
+  {
+    "playerID": "mannima02",
+    "nameFirst": "Max",
+    "nameLast": "Manning",
+    "points": 2
+  },
+  {
+    "playerID": "marquja01",
+    "nameFirst": "Jason",
+    "nameLast": "Marquis",
+    "points": 2
+  },
+  {
+    "playerID": "marqulu01",
+    "nameFirst": "Luis",
+    "nameLast": "M\u00e1rquez",
+    "points": 2
+  },
+  {
+    "playerID": "martira02",
+    "nameFirst": "Ramon",
+    "nameLast": "Martinez",
+    "points": 2
+  },
+  {
+    "playerID": "mastewa02",
+    "nameFirst": "Walt",
+    "nameLast": "Masterson",
+    "points": 2
+  },
+  {
+    "playerID": "matlole01",
+    "nameFirst": "Leroy",
+    "nameLast": "Matlock",
+    "points": 2
+  },
+  {
+    "playerID": "matsuhi01",
+    "nameFirst": "Hideki",
+    "nameLast": "Matsui",
+    "points": 2
+  },
+  {
+    "playerID": "maxwech01",
+    "nameFirst": "Charlie",
+    "nameLast": "Maxwell",
+    "points": 2
+  },
+  {
+    "playerID": "maybejo01",
+    "nameFirst": "John",
+    "nameLast": "Mayberry",
+    "points": 2
+  },
+  {
+    "playerID": "mayca01",
+    "nameFirst": "Carlos",
+    "nameLast": "May",
+    "points": 2
+  },
+  {
+    "playerID": "mayweed01",
+    "nameFirst": "Ed",
+    "nameLast": "Mayweather",
+    "points": 2
+  },
+  {
+    "playerID": "mccarti01",
+    "nameFirst": "Tim",
+    "nameLast": "McCarver",
+    "points": 2
+  },
+  {
+    "playerID": "mcculcl01",
+    "nameFirst": "Clyde",
+    "nameLast": "McCullough",
+    "points": 2
+  },
+  {
+    "playerID": "mcgratu01",
+    "nameFirst": "Tug",
+    "nameLast": "McGraw",
+    "points": 2
+  },
+  {
+    "playerID": "mchenhe01",
+    "nameFirst": "Henry",
+    "nameLast": "McHenry",
+    "points": 2
+  },
+  {
+    "playerID": "mckingr01",
+    "nameFirst": "Gready",
+    "nameLast": "McKinnis",
+    "points": 2
+  },
+  {
+    "playerID": "mclouna01",
+    "nameFirst": "Nate",
+    "nameLast": "McLouth",
+    "points": 2
+  },
+  {
+    "playerID": "menkede01",
+    "nameFirst": "Denis",
+    "nameLast": "Menke",
+    "points": 2
+  },
+  {
+    "playerID": "mesajo01",
+    "nameFirst": "Jose",
+    "nameLast": "Mesa",
+    "points": 2
+  },
+  {
+    "playerID": "michaca01",
+    "nameFirst": "Cass",
+    "nameLast": "Michaels",
+    "points": 2
+  },
+  {
+    "playerID": "minchdo01",
+    "nameFirst": "Don",
+    "nameLast": "Mincher",
+    "points": 2
+  },
+  {
+    "playerID": "mitchda01",
+    "nameFirst": "Dale",
+    "nameLast": "Mitchell",
+    "points": 2
+  },
+  {
+    "playerID": "mitchge01",
+    "nameFirst": "George",
+    "nameLast": "Mitchell",
+    "points": 2
+  },
+  {
+    "playerID": "molinbe01",
+    "nameFirst": "Bengie",
+    "nameLast": "Molina",
+    "points": 2
+  },
+  {
+    "playerID": "mondari01",
+    "nameFirst": "Rick",
+    "nameLast": "Monday",
+    "points": 2
+  },
+  {
+    "playerID": "montemi01",
+    "nameFirst": "Miguel",
+    "nameLast": "Montero",
+    "points": 2
+  },
+  {
+    "playerID": "morriba01",
+    "nameFirst": "Barney",
+    "nameLast": "Morris",
+    "points": 2
+  },
+  {
+    "playerID": "morrima01",
+    "nameFirst": "Matt",
+    "nameLast": "Morris",
+    "points": 2
+  },
+  {
+    "playerID": "mosebll01",
+    "nameFirst": "Lloyd",
+    "nameLast": "Moseby",
+    "points": 2
+  },
+  {
+    "playerID": "moseswa01",
+    "nameFirst": "Wally",
+    "nameLast": "Moses",
+    "points": 2
+  },
+  {
+    "playerID": "muelldo01",
+    "nameFirst": "Don",
+    "nameLast": "Mueller",
+    "points": 2
+  },
+  {
+    "playerID": "muldema01",
+    "nameFirst": "Mark",
+    "nameLast": "Mulder",
+    "points": 2
+  },
+  {
+    "playerID": "mullipa01",
+    "nameFirst": "Pat",
+    "nameLast": "Mullin",
+    "points": 2
+  },
+  {
+    "playerID": "myerbu01",
+    "nameFirst": "Buddy",
+    "nameLast": "Myer",
+    "points": 2
+  },
+  {
+    "playerID": "narlera01",
+    "nameFirst": "Ray",
+    "nameLast": "Narleski",
+    "points": 2
+  },
+  {
+    "playerID": "neaglde01",
+    "nameFirst": "Denny",
+    "nameLast": "Neagle",
+    "points": 2
+  },
+  {
+    "playerID": "neshepa01",
+    "nameFirst": "Pat",
+    "nameLast": "Neshek",
+    "points": 2
+  },
+  {
+    "playerID": "nokesma01",
+    "nameFirst": "Matt",
+    "nameLast": "Nokes",
+    "points": 2
+  },
+  {
+    "playerID": "nuxhajo01",
+    "nameFirst": "Joe",
+    "nameLast": "Nuxhall",
+    "points": 2
+  },
+  {
+    "playerID": "odellbi01",
+    "nameFirst": "Billy",
+    "nameLast": "O'Dell",
+    "points": 2
+  },
+  {
+    "playerID": "odombl01",
+    "nameFirst": "Blue Moon",
+    "nameLast": "Odom",
+    "points": 2
+  },
+  {
+    "playerID": "offerjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Offerman",
+    "points": 2
+  },
+  {
+    "playerID": "oroscje01",
+    "nameFirst": "Jesse",
+    "nameLast": "Orosco",
+    "points": 2
+  },
+  {
+    "playerID": "ortajo01",
+    "nameFirst": "Jorge",
+    "nameLast": "Orta",
+    "points": 2
+  },
+  {
+    "playerID": "pappami01",
+    "nameFirst": "Milt",
+    "nameLast": "Pappas",
+    "points": 2
+  },
+  {
+    "playerID": "parketo01",
+    "nameFirst": "Tom",
+    "nameLast": "Parker",
+    "points": 2
+  },
+  {
+    "playerID": "parneme01",
+    "nameFirst": "Mel",
+    "nameLast": "Parnell",
+    "points": 2
+  },
+  {
+    "playerID": "parnero01",
+    "nameFirst": "Roy",
+    "nameLast": "Parnell",
+    "points": 2
+  },
+  {
+    "playerID": "parrila01",
+    "nameFirst": "Larry",
+    "nameLast": "Parrish",
+    "points": 2
+  },
+  {
+    "playerID": "pearsmo01",
+    "nameFirst": "Monte",
+    "nameLast": "Pearson",
+    "points": 2
+  },
+  {
+    "playerID": "pennybr01",
+    "nameFirst": "Brad",
+    "nameLast": "Penny",
+    "points": 2
+  },
+  {
+    "playerID": "perezch01",
+    "nameFirst": "Chris",
+    "nameLast": "Perez",
+    "points": 2
+  },
+  {
+    "playerID": "perkibi01",
+    "nameFirst": "Bill",
+    "nameLast": "Perkins",
+    "points": 2
+  },
+  {
+    "playerID": "peterga01",
+    "nameFirst": "Gary",
+    "nameLast": "Peters",
+    "points": 2
+  },
+  {
+    "playerID": "petrori01",
+    "nameFirst": "Rico",
+    "nameLast": "Petrocelli",
+    "points": 2
+  },
+  {
+    "playerID": "pizarju01",
+    "nameFirst": "Juan",
+    "nameLast": "Pizarro",
+    "points": 2
+  },
+  {
+    "playerID": "radatdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Radatz",
+    "points": 2
+  },
+  {
+    "playerID": "rayjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Ray",
+    "points": 2
+  },
+  {
+    "playerID": "reduswi01",
+    "nameFirst": "Wilson",
+    "nameLast": "Redus",
+    "points": 2
+  },
+  {
+    "playerID": "reedri01",
+    "nameFirst": "Rick",
+    "nameLast": "Reed",
+    "points": 2
+  },
+  {
+    "playerID": "reesepo01",
+    "nameFirst": "Pokey",
+    "nameLast": "Reese",
+    "points": 2
+  },
+  {
+    "playerID": "reitzke01",
+    "nameFirst": "Ken",
+    "nameLast": "Reitz",
+    "points": 2
+  },
+  {
+    "playerID": "reussje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Reuss",
+    "points": 2
+  },
+  {
+    "playerID": "reynocr01",
+    "nameFirst": "Craig",
+    "nameLast": "Reynolds",
+    "points": 2
+  },
+  {
+    "playerID": "richepe01",
+    "nameFirst": "Pete",
+    "nameLast": "Richert",
+    "points": 2
+  },
+  {
+    "playerID": "riddlma01",
+    "nameFirst": "Marshall",
+    "nameLast": "Riddle",
+    "points": 2
+  },
+  {
+    "playerID": "righeda01",
+    "nameFirst": "Dave",
+    "nameLast": "Righetti",
+    "points": 2
+  },
+  {
+    "playerID": "riosal01",
+    "nameFirst": "Alex",
+    "nameLast": "Rios",
+    "points": 2
+  },
+  {
+    "playerID": "riverfe01",
+    "nameFirst": "Felipe",
+    "nameLast": "Vazquez",
+    "points": 2
+  },
+  {
+    "playerID": "roberbr01",
+    "nameFirst": "Brian",
+    "nameLast": "Roberts",
+    "points": 2
+  },
+  {
+    "playerID": "rodriel01",
+    "nameFirst": "Ellie",
+    "nameLast": "Rodriguez",
+    "points": 2
+  },
+  {
+    "playerID": "romanjo01",
+    "nameFirst": "John",
+    "nameLast": "Romano",
+    "points": 2
+  },
+  {
+    "playerID": "rosadjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Rosado",
+    "points": 2
+  },
+  {
+    "playerID": "rowanaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Rowand",
+    "points": 2
+  },
+  {
+    "playerID": "ruffile01",
+    "nameFirst": "Leon",
+    "nameLast": "Ruffin",
+    "points": 2
+  },
+  {
+    "playerID": "rushbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Rush",
+    "points": 2
+  },
+  {
+    "playerID": "russeje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Russell",
+    "points": 2
+  },
+  {
+    "playerID": "ruthvdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Ruthven",
+    "points": 2
+  },
+  {
+    "playerID": "ryanbj01",
+    "nameFirst": "B. J.",
+    "nameLast": "Ryan",
+    "points": 2
+  },
+  {
+    "playerID": "sasakka01",
+    "nameFirst": "Kazuhiro",
+    "nameLast": "Sasaki",
+    "points": 2
+  },
+  {
+    "playerID": "schmijo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Schmitz",
+    "points": 2
+  },
+  {
+    "playerID": "schumha02",
+    "nameFirst": "Hal",
+    "nameLast": "Schumacher",
+    "points": 2
+  },
+  {
+    "playerID": "sciosmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Scioscia",
+    "points": 2
+  },
+  {
+    "playerID": "scorehe01",
+    "nameFirst": "Herb",
+    "nameLast": "Score",
+    "points": 2
+  },
+  {
+    "playerID": "scottjo03",
+    "nameFirst": "Johnie",
+    "nameLast": "Scott",
+    "points": 2
+  },
+  {
+    "playerID": "seitzke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Seitzer",
+    "points": 2
+  },
+  {
+    "playerID": "seleaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Sele",
+    "points": 2
+  },
+  {
+    "playerID": "selkige01",
+    "nameFirst": "George",
+    "nameLast": "Selkirk",
+    "points": 2
+  },
+  {
+    "playerID": "serrebo01",
+    "nameFirst": "Bonnie",
+    "nameLast": "Serrell",
+    "points": 2
+  },
+  {
+    "playerID": "sexsori01",
+    "nameFirst": "Richie",
+    "nameLast": "Sexson",
+    "points": 2
+  },
+  {
+    "playerID": "shawje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Shaw",
+    "points": 2
+  },
+  {
+    "playerID": "shortch02",
+    "nameFirst": "Chris",
+    "nameLast": "Short",
+    "points": 2
+  },
+  {
+    "playerID": "siebeso01",
+    "nameFirst": "Sonny",
+    "nameLast": "Siebert",
+    "points": 2
+  },
+  {
+    "playerID": "singebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Singer",
+    "points": 2
+  },
+  {
+    "playerID": "skinnbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Skinner",
+    "points": 2
+  },
+  {
+    "playerID": "smilejo01",
+    "nameFirst": "John",
+    "nameLast": "Smiley",
+    "points": 2
+  },
+  {
+    "playerID": "smithal04",
+    "nameFirst": "Al",
+    "nameLast": "Smith",
+    "points": 2
+  },
+  {
+    "playerID": "smithda02",
+    "nameFirst": "Dave",
+    "nameLast": "Smith",
+    "points": 2
+  },
+  {
+    "playerID": "smithed04",
+    "nameFirst": "Eddie",
+    "nameLast": "Smith",
+    "points": 2
+  },
+  {
+    "playerID": "smitheu01",
+    "nameFirst": "Eugene",
+    "nameLast": "Smith",
+    "points": 2
+  },
+  {
+    "playerID": "smithha09",
+    "nameFirst": "Hal",
+    "nameLast": "Smith",
+    "points": 2
+  },
+  {
+    "playerID": "smithth01",
+    "nameFirst": "Theolic",
+    "nameLast": "Smith",
+    "points": 2
+  },
+  {
+    "playerID": "spearhe01",
+    "nameFirst": "Henry",
+    "nameLast": "Spearman",
+    "points": 2
+  },
+  {
+    "playerID": "stanlbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Stanley",
+    "points": 2
+  },
+  {
+    "playerID": "stanlmi02",
+    "nameFirst": "Mike",
+    "nameLast": "Stanley",
+    "points": 2
+  },
+  {
+    "playerID": "stirnsn01",
+    "nameFirst": "Snuffy",
+    "nameLast": "Stirnweiss",
+    "points": 2
+  },
+  {
+    "playerID": "streehu01",
+    "nameFirst": "Huston",
+    "nameLast": "Street",
+    "points": 2
+  },
+  {
+    "playerID": "sullifr01",
+    "nameFirst": "Frank",
+    "nameLast": "Sullivan",
+    "points": 2
+  },
+  {
+    "playerID": "tanakma01",
+    "nameFirst": "Masahiro",
+    "nameLast": "Tanaka",
+    "points": 2
+  },
+  {
+    "playerID": "thomada02",
+    "nameFirst": "Dave",
+    "nameLast": "Thomas",
+    "points": 2
+  },
+  {
+    "playerID": "thondi01",
+    "nameFirst": "Dickie",
+    "nameLast": "Thon",
+    "points": 2
+  },
+  {
+    "playerID": "tiantlu02",
+    "nameFirst": "Luis",
+    "nameLast": "Tiant",
+    "points": 2
+  },
+  {
+    "playerID": "troutdi01",
+    "nameFirst": "Dizzy",
+    "nameLast": "Trout",
+    "points": 2
+  },
+  {
+    "playerID": "truckvi01",
+    "nameFirst": "Virgil",
+    "nameLast": "Trucks",
+    "points": 2
+  },
+  {
+    "playerID": "urbinug01",
+    "nameFirst": "Ugueth",
+    "nameLast": "Urbina",
+    "points": 2
+  },
+  {
+    "playerID": "valenel01",
+    "nameFirst": "Ellis",
+    "nameLast": "Valentine",
+    "points": 2
+  },
+  {
+    "playerID": "vargate01",
+    "nameFirst": "Tetelo",
+    "nameLast": "Vargas",
+    "points": 2
+  },
+  {
+    "playerID": "vealebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Veale",
+    "points": 2
+  },
+  {
+    "playerID": "virgioz02",
+    "nameFirst": "Ozzie",
+    "nameLast": "Virgil",
+    "points": 2
+  },
+  {
+    "playerID": "wagneha01",
+    "nameFirst": "Hal",
+    "nameLast": "Wagner",
+    "points": 2
+  },
+  {
+    "playerID": "wagnele01",
+    "nameFirst": "Leon",
+    "nameLast": "Wagner",
+    "points": 2
+  },
+  {
+    "playerID": "walkeed02",
+    "nameFirst": "Edsall",
+    "nameLast": "Walker",
+    "points": 2
+  },
+  {
+    "playerID": "walkeha01",
+    "nameFirst": "Harry",
+    "nameLast": "Walker",
+    "points": 2
+  },
+  {
+    "playerID": "wardga01",
+    "nameFirst": "Gary",
+    "nameLast": "Ward",
+    "points": 2
+  },
+  {
+    "playerID": "washicl01",
+    "nameFirst": "Claudell",
+    "nameLast": "Washington",
+    "points": 2
+  },
+  {
+    "playerID": "washijo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Washington",
+    "points": 2
+  },
+  {
+    "playerID": "watsobo01",
+    "nameFirst": "Bob",
+    "nameLast": "Watson",
+    "points": 2
+  },
+  {
+    "playerID": "westrwe01",
+    "nameFirst": "Wes",
+    "nameLast": "Westrum",
+    "points": 2
+  },
+  {
+    "playerID": "whitebu01",
+    "nameFirst": "Burgess",
+    "nameLast": "Whitehead",
+    "points": 2
+  },
+  {
+    "playerID": "whitero01",
+    "nameFirst": "Roy",
+    "nameLast": "White",
+    "points": 2
+  },
+  {
+    "playerID": "wickmbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Wickman",
+    "points": 2
+  },
+  {
+    "playerID": "willido03",
+    "nameFirst": "Dontrelle",
+    "nameLast": "Willis",
+    "points": 2
+  },
+  {
+    "playerID": "williha03",
+    "nameFirst": "Harry",
+    "nameLast": "Williams",
+    "points": 2
+  },
+  {
+    "playerID": "willijo06",
+    "nameFirst": "Johnny",
+    "nameLast": "Williams",
+    "points": 2
+  },
+  {
+    "playerID": "willima09",
+    "nameFirst": "Marvin",
+    "nameLast": "Williams",
+    "points": 2
+  },
+  {
+    "playerID": "willimi03",
+    "nameFirst": "Mike",
+    "nameLast": "Williams",
+    "points": 2
+  },
+  {
+    "playerID": "wilsocj01",
+    "nameFirst": "C. J.",
+    "nameLast": "Wilson",
+    "points": 2
+  },
+  {
+    "playerID": "wilsoja02",
+    "nameFirst": "Jack",
+    "nameLast": "Wilson",
+    "points": 2
+  },
+  {
+    "playerID": "wilsoji01",
+    "nameFirst": "Jimmie",
+    "nameLast": "Wilson",
+    "points": 2
+  },
+  {
+    "playerID": "wiseri01",
+    "nameFirst": "Rick",
+    "nameLast": "Wise",
+    "points": 2
+  },
+  {
+    "playerID": "wittmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Witt",
+    "points": 2
+  },
+  {
+    "playerID": "woodke02",
+    "nameFirst": "Kerry",
+    "nameLast": "Wood",
+    "points": 2
+  },
+  {
+    "playerID": "wrighzo01",
+    "nameFirst": "Zollie",
+    "nameLast": "Wright",
+    "points": 2
+  },
+  {
+    "playerID": "wynegbu01",
+    "nameFirst": "Butch",
+    "nameLast": "Wynegar",
+    "points": 2
+  },
+  {
+    "playerID": "wyrosjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Wyrostek",
+    "points": 2
+  },
+  {
+    "playerID": "youngdm01",
+    "nameFirst": "Dmitri",
+    "nameLast": "Young",
+    "points": 2
+  },
+  {
+    "playerID": "younger01",
+    "nameFirst": "Eric",
+    "nameLast": "Young",
+    "points": 2
+  },
+  {
+    "playerID": "ziskri01",
+    "nameFirst": "Richie",
+    "nameLast": "Zisk",
+    "points": 2
+  },
+  {
+    "playerID": "aasedo01",
+    "nameFirst": "Don",
+    "nameLast": "Aase",
+    "points": 1
+  },
+  {
+    "playerID": "abernro01",
+    "nameFirst": "Robert",
+    "nameLast": "Abernathy",
+    "points": 1
+  },
+  {
+    "playerID": "adamsac01",
+    "nameFirst": "Ace",
+    "nameLast": "Adams",
+    "points": 1
+  },
+  {
+    "playerID": "adamsem01",
+    "nameFirst": "Emery",
+    "nameLast": "Adams",
+    "points": 1
+  },
+  {
+    "playerID": "adcocjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Adcock",
+    "points": 1
+  },
+  {
+    "playerID": "aguirha01",
+    "nameFirst": "Hank",
+    "nameLast": "Aguirre",
+    "points": 1
+  },
+  {
+    "playerID": "alexado01",
+    "nameFirst": "Doyle",
+    "nameLast": "Alexander",
+    "points": 1
+  },
+  {
+    "playerID": "allenjo02",
+    "nameFirst": "Johnny",
+    "nameLast": "Allen",
+    "points": 1
+  },
+  {
+    "playerID": "alomasa01",
+    "nameFirst": "Sandy",
+    "nameLast": "Alomar",
+    "points": 1
+  },
+  {
+    "playerID": "alonsyo01",
+    "nameFirst": "Yonder",
+    "nameLast": "Alonso",
+    "points": 1
+  },
+  {
+    "playerID": "alvarhe01",
+    "nameFirst": "Henderson",
+    "nameLast": "Alvarez",
+    "points": 1
+  },
+  {
+    "playerID": "alvarwi01",
+    "nameFirst": "Wilson",
+    "nameLast": "Alvarez",
+    "points": 1
+  },
+  {
+    "playerID": "amaroru01",
+    "nameFirst": "Ruben",
+    "nameLast": "Amaro",
+    "points": 1
+  },
+  {
+    "playerID": "andremi01",
+    "nameFirst": "Mike",
+    "nameLast": "Andrews",
+    "points": 1
+  },
+  {
+    "playerID": "andrena01",
+    "nameFirst": "Nate",
+    "nameLast": "Andrews",
+    "points": 1
+  },
+  {
+    "playerID": "appieke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Appier",
+    "points": 1
+  },
+  {
+    "playerID": "armstja01",
+    "nameFirst": "Jack",
+    "nameLast": "Armstrong",
+    "points": 1
+  },
+  {
+    "playerID": "arnolpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Arnold",
+    "points": 1
+  },
+  {
+    "playerID": "arnovmo01",
+    "nameFirst": "Morrie",
+    "nameLast": "Arnovich",
+    "points": 1
+  },
+  {
+    "playerID": "arrojro01",
+    "nameFirst": "Rolando",
+    "nameLast": "Arrojo",
+    "points": 1
+  },
+  {
+    "playerID": "atwelto01",
+    "nameFirst": "Toby",
+    "nameLast": "Atwell",
+    "points": 1
+  },
+  {
+    "playerID": "averyst01",
+    "nameFirst": "Steve",
+    "nameLast": "Avery",
+    "points": 1
+  },
+  {
+    "playerID": "azcuejo01",
+    "nameFirst": "Joe",
+    "nameLast": "Azcue",
+    "points": 1
+  },
+  {
+    "playerID": "baezda01",
+    "nameFirst": "Danys",
+    "nameLast": "Baez",
+    "points": 1
+  },
+  {
+    "playerID": "bakerge02",
+    "nameFirst": "Gene",
+    "nameLast": "Baker",
+    "points": 1
+  },
+  {
+    "playerID": "baldwja01",
+    "nameFirst": "James",
+    "nameLast": "Baldwin",
+    "points": 1
+  },
+  {
+    "playerID": "balfogr01",
+    "nameFirst": "Grant",
+    "nameLast": "Balfour",
+    "points": 1
+  },
+  {
+    "playerID": "bankhfr01",
+    "nameFirst": "Fred",
+    "nameLast": "Bankhead",
+    "points": 1
+  },
+  {
+    "playerID": "bannifl01",
+    "nameFirst": "Floyd",
+    "nameLast": "Bannister",
+    "points": 1
+  },
+  {
+    "playerID": "barbebu01",
+    "nameFirst": "Bud",
+    "nameLast": "Barbee",
+    "points": 1
+  },
+  {
+    "playerID": "barkele01",
+    "nameFirst": "Len",
+    "nameLast": "Barker",
+    "points": 1
+  },
+  {
+    "playerID": "barneda01",
+    "nameFirst": "Darwin",
+    "nameLast": "Barney",
+    "points": 1
+  },
+  {
+    "playerID": "barneve01",
+    "nameFirst": "Vet",
+    "nameLast": "Barnes",
+    "points": 1
+  },
+  {
+    "playerID": "barremi01",
+    "nameFirst": "Michael",
+    "nameLast": "Barrett",
+    "points": 1
+  },
+  {
+    "playerID": "barrere01",
+    "nameFirst": "Red",
+    "nameLast": "Barrett",
+    "points": 1
+  },
+  {
+    "playerID": "bartlja01",
+    "nameFirst": "Jason",
+    "nameLast": "Bartlett",
+    "points": 1
+  },
+  {
+    "playerID": "basske01",
+    "nameFirst": "Kevin",
+    "nameLast": "Bass",
+    "points": 1
+  },
+  {
+    "playerID": "bellbe01",
+    "nameFirst": "Beau",
+    "nameLast": "Bell",
+    "points": 1
+  },
+  {
+    "playerID": "belliro01",
+    "nameFirst": "Ronnie",
+    "nameLast": "Belliard",
+    "points": 1
+  },
+  {
+    "playerID": "benesan01",
+    "nameFirst": "Andy",
+    "nameLast": "Benes",
+    "points": 1
+  },
+  {
+    "playerID": "beniqju01",
+    "nameFirst": "Juan",
+    "nameLast": "Beniquez",
+    "points": 1
+  },
+  {
+    "playerID": "bennebr01",
+    "nameFirst": "Bradford",
+    "nameLast": "Bennett",
+    "points": 1
+  },
+  {
+    "playerID": "bereja01",
+    "nameFirst": "Jason",
+    "nameLast": "Bere",
+    "points": 1
+  },
+  {
+    "playerID": "bibbsra01",
+    "nameFirst": "Rainey",
+    "nameLast": "Bibbs",
+    "points": 1
+  },
+  {
+    "playerID": "bibbyji01",
+    "nameFirst": "Jim",
+    "nameLast": "Bibby",
+    "points": 1
+  },
+  {
+    "playerID": "bickfve01",
+    "nameFirst": "Vern",
+    "nameLast": "Bickford",
+    "points": 1
+  },
+  {
+    "playerID": "billich01",
+    "nameFirst": "Chad",
+    "nameLast": "Billingsley",
+    "points": 1
+  },
+  {
+    "playerID": "billija01",
+    "nameFirst": "Jack",
+    "nameLast": "Billingham",
+    "points": 1
+  },
+  {
+    "playerID": "biotch01",
+    "nameFirst": "Charlie",
+    "nameLast": "Biot",
+    "points": 1
+  },
+  {
+    "playerID": "blanche02",
+    "nameFirst": "Heberto",
+    "nameLast": "Blanco",
+    "points": 1
+  },
+  {
+    "playerID": "blasido01",
+    "nameFirst": "Don",
+    "nameLast": "Blasingame",
+    "points": 1
+  },
+  {
+    "playerID": "blassst01",
+    "nameFirst": "Steve",
+    "nameLast": "Blass",
+    "points": 1
+  },
+  {
+    "playerID": "bluegos01",
+    "nameFirst": "Ossie",
+    "nameLast": "Bluege",
+    "points": 1
+  },
+  {
+    "playerID": "bochtbr01",
+    "nameFirst": "Bruce",
+    "nameLast": "Bochte",
+    "points": 1
+  },
+  {
+    "playerID": "bonesri01",
+    "nameFirst": "Ricky",
+    "nameLast": "Bones",
+    "points": 1
+  },
+  {
+    "playerID": "booneaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Boone",
+    "points": 1
+  },
+  {
+    "playerID": "boonele01",
+    "nameFirst": "Lefty",
+    "nameLast": "Boone",
+    "points": 1
+  },
+  {
+    "playerID": "bordimi01",
+    "nameFirst": "Mike",
+    "nameLast": "Bordick",
+    "points": 1
+  },
+  {
+    "playerID": "bostoly02",
+    "nameFirst": "Lyman",
+    "nameLast": "Bostock",
+    "points": 1
+  },
+  {
+    "playerID": "bottari01",
+    "nameFirst": "Ricky",
+    "nameLast": "Bottalico",
+    "points": 1
+  },
+  {
+    "playerID": "botteke01",
+    "nameFirst": "Kent",
+    "nameLast": "Bottenfield",
+    "points": 1
+  },
+  {
+    "playerID": "boutoji01",
+    "nameFirst": "Jim",
+    "nameLast": "Bouton",
+    "points": 1
+  },
+  {
+    "playerID": "boyercl02",
+    "nameFirst": "Clete",
+    "nameLast": "Boyer",
+    "points": 1
+  },
+  {
+    "playerID": "bradlmi01",
+    "nameFirst": "Milton",
+    "nameLast": "Bradley",
+    "points": 1
+  },
+  {
+    "playerID": "bradlph01",
+    "nameFirst": "Phil",
+    "nameLast": "Bradley",
+    "points": 1
+  },
+  {
+    "playerID": "brantje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Brantley",
+    "points": 1
+  },
+  {
+    "playerID": "brenlbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Brenly",
+    "points": 1
+  },
+  {
+    "playerID": "bressed01",
+    "nameFirst": "Eddie",
+    "nameLast": "Bressoud",
+    "points": 1
+  },
+  {
+    "playerID": "brettke01",
+    "nameFirst": "Ken",
+    "nameLast": "Brett",
+    "points": 1
+  },
+  {
+    "playerID": "breweji01",
+    "nameFirst": "Jim",
+    "nameLast": "Brewer",
+    "points": 1
+  },
+  {
+    "playerID": "breweto01",
+    "nameFirst": "Tom",
+    "nameLast": "Brewer",
+    "points": 1
+  },
+  {
+    "playerID": "bridgro01",
+    "nameFirst": "Rocky",
+    "nameLast": "Bridges",
+    "points": 1
+  },
+  {
+    "playerID": "brisslo01",
+    "nameFirst": "Lou",
+    "nameLast": "Brissie",
+    "points": 1
+  },
+  {
+    "playerID": "brittge01",
+    "nameFirst": "George",
+    "nameLast": "Britt",
+    "points": 1
+  },
+  {
+    "playerID": "brownch02",
+    "nameFirst": "Chris",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "browndo01",
+    "nameFirst": "Domonic",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "brownje03",
+    "nameFirst": "Jesse",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "brownji03",
+    "nameFirst": "Jimmy",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "brownjo07",
+    "nameFirst": "John",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "brownma01",
+    "nameFirst": "Mace",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "browntj01",
+    "nameFirst": "T. J.",
+    "nameLast": "Brown",
+    "points": 1
+  },
+  {
+    "playerID": "brownto05",
+    "nameFirst": "Tom",
+    "nameLast": "Browning",
+    "points": 1
+  },
+  {
+    "playerID": "brunato01",
+    "nameFirst": "Tom",
+    "nameLast": "Brunansky",
+    "points": 1
+  },
+  {
+    "playerID": "brutoja01",
+    "nameFirst": "Jack",
+    "nameLast": "Bruton",
+    "points": 1
+  },
+  {
+    "playerID": "buckjo01",
+    "nameFirst": "John",
+    "nameLast": "Buck",
+    "points": 1
+  },
+  {
+    "playerID": "bucknbi01",
+    "nameFirst": "Bill",
+    "nameLast": "Buckner",
+    "points": 1
+  },
+  {
+    "playerID": "bufordo01",
+    "nameFirst": "Don",
+    "nameLast": "Buford",
+    "points": 1
+  },
+  {
+    "playerID": "buhlbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Buhl",
+    "points": 1
+  },
+  {
+    "playerID": "bumbral01",
+    "nameFirst": "Al",
+    "nameLast": "Bumbry",
+    "points": 1
+  },
+  {
+    "playerID": "burgmto01",
+    "nameFirst": "Tom",
+    "nameLast": "Burgmeier",
+    "points": 1
+  },
+  {
+    "playerID": "burketi01",
+    "nameFirst": "Tim",
+    "nameLast": "Burke",
+    "points": 1
+  },
+  {
+    "playerID": "burneaj01",
+    "nameFirst": "A. J.",
+    "nameLast": "Burnett",
+    "points": 1
+  },
+  {
+    "playerID": "burnije01",
+    "nameFirst": "Jeromy",
+    "nameLast": "Burnitz",
+    "points": 1
+  },
+  {
+    "playerID": "burnsbr01",
+    "nameFirst": "Britt",
+    "nameLast": "Burns",
+    "points": 1
+  },
+  {
+    "playerID": "busbyji01",
+    "nameFirst": "Jim",
+    "nameLast": "Busby",
+    "points": 1
+  },
+  {
+    "playerID": "butlebr01",
+    "nameFirst": "Brett",
+    "nameLast": "Butler",
+    "points": 1
+  },
+  {
+    "playerID": "byrdma01",
+    "nameFirst": "Marlon",
+    "nameLast": "Byrd",
+    "points": 1
+  },
+  {
+    "playerID": "byrdpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Byrd",
+    "points": 1
+  },
+  {
+    "playerID": "byrneto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Byrne",
+    "points": 1
+  },
+  {
+    "playerID": "cabreev01",
+    "nameFirst": "Everth",
+    "nameLast": "Cabrera",
+    "points": 1
+  },
+  {
+    "playerID": "cabreme01",
+    "nameFirst": "Melky",
+    "nameLast": "Cabrera",
+    "points": 1
+  },
+  {
+    "playerID": "caldeiv01",
+    "nameFirst": "Ivan",
+    "nameLast": "Calderon",
+    "points": 1
+  },
+  {
+    "playerID": "calhole01",
+    "nameFirst": "Lefty",
+    "nameLast": "Calhoun",
+    "points": 1
+  },
+  {
+    "playerID": "campbbi02",
+    "nameFirst": "Bill",
+    "nameLast": "Campbell",
+    "points": 1
+  },
+  {
+    "playerID": "candejo01",
+    "nameFirst": "John",
+    "nameLast": "Candelaria",
+    "points": 1
+  },
+  {
+    "playerID": "canizav01",
+    "nameFirst": "Avelino",
+    "nameLast": "Ca\u00f1izares",
+    "points": 1
+  },
+  {
+    "playerID": "cannawa01",
+    "nameFirst": "Walter",
+    "nameLast": "Cannady",
+    "points": 1
+  },
+  {
+    "playerID": "cannich01",
+    "nameFirst": "Chris",
+    "nameLast": "Cannizzaro",
+    "points": 1
+  },
+  {
+    "playerID": "cappsma01",
+    "nameFirst": "Matt",
+    "nameLast": "Capps",
+    "points": 1
+  },
+  {
+    "playerID": "caprabu01",
+    "nameFirst": "Buzz",
+    "nameLast": "Capra",
+    "points": 1
+  },
+  {
+    "playerID": "capuach01",
+    "nameFirst": "Chris",
+    "nameLast": "Capuano",
+    "points": 1
+  },
+  {
+    "playerID": "carmofa01",
+    "nameFirst": "Roberto",
+    "nameLast": "Hernandez",
+    "points": 1
+  },
+  {
+    "playerID": "cartela02",
+    "nameFirst": "Lance",
+    "nameLast": "Carter",
+    "points": 1
+  },
+  {
+    "playerID": "cartyri01",
+    "nameFirst": "Rico",
+    "nameLast": "Carty",
+    "points": 1
+  },
+  {
+    "playerID": "casanpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Casanova",
+    "points": 1
+  },
+  {
+    "playerID": "cashbi01",
+    "nameFirst": "Bill",
+    "nameLast": "Cash",
+    "points": 1
+  },
+  {
+    "playerID": "caudibi01",
+    "nameFirst": "Bill",
+    "nameLast": "Caudill",
+    "points": 1
+  },
+  {
+    "playerID": "cecilbr01",
+    "nameFirst": "Brett",
+    "nameLast": "Cecil",
+    "points": 1
+  },
+  {
+    "playerID": "cervbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Cerv",
+    "points": 1
+  },
+  {
+    "playerID": "chacosh01",
+    "nameFirst": "Shawn",
+    "nameLast": "Chacon",
+    "points": 1
+  },
+  {
+    "playerID": "chapmsa01",
+    "nameFirst": "Sam",
+    "nameLast": "Chapman",
+    "points": 1
+  },
+  {
+    "playerID": "charlno01",
+    "nameFirst": "Norm",
+    "nameLast": "Charlton",
+    "points": 1
+  },
+  {
+    "playerID": "chartba01",
+    "nameFirst": "Babe",
+    "nameLast": "Charter",
+    "points": 1
+  },
+  {
+    "playerID": "choosh01",
+    "nameFirst": "Shin-Soo",
+    "nameLast": "Choo",
+    "points": 1
+  },
+  {
+    "playerID": "chrisru01",
+    "nameFirst": "Russ",
+    "nameLast": "Christopher",
+    "points": 1
+  },
+  {
+    "playerID": "cimolgi01",
+    "nameFirst": "Gino",
+    "nameLast": "Cimoli",
+    "points": 1
+  },
+  {
+    "playerID": "clancji01",
+    "nameFirst": "Jim",
+    "nameLast": "Clancy",
+    "points": 1
+  },
+  {
+    "playerID": "clarkbo05",
+    "nameFirst": "Bob",
+    "nameLast": "Clarke",
+    "points": 1
+  },
+  {
+    "playerID": "clarkbu01",
+    "nameFirst": "Bus",
+    "nameLast": "Clarkson",
+    "points": 1
+  },
+  {
+    "playerID": "clarkto02",
+    "nameFirst": "Tony",
+    "nameLast": "Clark",
+    "points": 1
+  },
+  {
+    "playerID": "claytro01",
+    "nameFirst": "Royce",
+    "nameLast": "Clayton",
+    "points": 1
+  },
+  {
+    "playerID": "claytza01",
+    "nameFirst": "Zack",
+    "nameLast": "Clayton",
+    "points": 1
+  },
+  {
+    "playerID": "clemema01",
+    "nameFirst": "Matt",
+    "nameLast": "Clement",
+    "points": 1
+  },
+  {
+    "playerID": "clevedu01",
+    "nameFirst": "Duke",
+    "nameLast": "Cleveland",
+    "points": 1
+  },
+  {
+    "playerID": "cliftha01",
+    "nameFirst": "Harlond",
+    "nameLast": "Clift",
+    "points": 1
+  },
+  {
+    "playerID": "coateji01",
+    "nameFirst": "Jim",
+    "nameLast": "Coates",
+    "points": 1
+  },
+  {
+    "playerID": "cohenji01",
+    "nameFirst": "Jim",
+    "nameLast": "Cohen",
+    "points": 1
+  },
+  {
+    "playerID": "colboji01",
+    "nameFirst": "Jim",
+    "nameLast": "Colborn",
+    "points": 1
+  },
+  {
+    "playerID": "colemje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Coleman",
+    "points": 1
+  },
+  {
+    "playerID": "colemjo04",
+    "nameFirst": "Joe",
+    "nameLast": "Coleman",
+    "points": 1
+  },
+  {
+    "playerID": "colemjo05",
+    "nameFirst": "Joe",
+    "nameLast": "Coleman",
+    "points": 1
+  },
+  {
+    "playerID": "collipe01",
+    "nameFirst": "Peppy",
+    "nameLast": "Collins",
+    "points": 1
+  },
+  {
+    "playerID": "conigto01",
+    "nameFirst": "Tony",
+    "nameLast": "Conigliaro",
+    "points": 1
+  },
+  {
+    "playerID": "consusa01",
+    "nameFirst": "Sandy",
+    "nameLast": "Consuegra",
+    "points": 1
+  },
+  {
+    "playerID": "contrjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Contreras",
+    "points": 1
+  },
+  {
+    "playerID": "cookaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Cook",
+    "points": 1
+  },
+  {
+    "playerID": "cookry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Cook",
+    "points": 1
+  },
+  {
+    "playerID": "coomero01",
+    "nameFirst": "Ron",
+    "nameLast": "Coomer",
+    "points": 1
+  },
+  {
+    "playerID": "corajo01",
+    "nameFirst": "Joey",
+    "nameLast": "Cora",
+    "points": 1
+  },
+  {
+    "playerID": "corbedo01",
+    "nameFirst": "Doug",
+    "nameLast": "Corbett",
+    "points": 1
+  },
+  {
+    "playerID": "cordech01",
+    "nameFirst": "Chad",
+    "nameLast": "Cordero",
+    "points": 1
+  },
+  {
+    "playerID": "correke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Correia",
+    "points": 1
+  },
+  {
+    "playerID": "coscape01",
+    "nameFirst": "Pete",
+    "nameLast": "Coscarart",
+    "points": 1
+  },
+  {
+    "playerID": "cowanjo01",
+    "nameFirst": "Johnnie",
+    "nameLast": "Cowan",
+    "points": 1
+  },
+  {
+    "playerID": "cowenal01",
+    "nameFirst": "Al",
+    "nameLast": "Cowens",
+    "points": 1
+  },
+  {
+    "playerID": "cozarza01",
+    "nameFirst": "Zack",
+    "nameLast": "Cozart",
+    "points": 1
+  },
+  {
+    "playerID": "craigal01",
+    "nameFirst": "Allen",
+    "nameLast": "Craig",
+    "points": 1
+  },
+  {
+    "playerID": "crainje01",
+    "nameFirst": "Jesse",
+    "nameLast": "Crain",
+    "points": 1
+  },
+  {
+    "playerID": "crespal01",
+    "nameFirst": "Alejandro",
+    "nameLast": "Crespo",
+    "points": 1
+  },
+  {
+    "playerID": "crowaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Crow",
+    "points": 1
+  },
+  {
+    "playerID": "crowdal01",
+    "nameFirst": "General",
+    "nameLast": "Crowder",
+    "points": 1
+  },
+  {
+    "playerID": "cruzjo02",
+    "nameFirst": "Jose",
+    "nameLast": "Cruz",
+    "points": 1
+  },
+  {
+    "playerID": "cunnijo01",
+    "nameFirst": "Joe",
+    "nameLast": "Cunningham",
+    "points": 1
+  },
+  {
+    "playerID": "dahlgba01",
+    "nameFirst": "Babe",
+    "nameLast": "Dahlgren",
+    "points": 1
+  },
+  {
+    "playerID": "davisal01",
+    "nameFirst": "Alvin",
+    "nameLast": "Davis",
+    "points": 1
+  },
+  {
+    "playerID": "davisro02",
+    "nameFirst": "Ron",
+    "nameLast": "Davis",
+    "points": 1
+  },
+  {
+    "playerID": "davisro05",
+    "nameFirst": "Roosevelt",
+    "nameLast": "Davis",
+    "points": 1
+  },
+  {
+    "playerID": "davisst04",
+    "nameFirst": "Steel Arm",
+    "nameLast": "Davis",
+    "points": 1
+  },
+  {
+    "playerID": "dawlebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Dawley",
+    "points": 1
+  },
+  {
+    "playerID": "decuili01",
+    "nameFirst": "Lionel",
+    "nameLast": "Decuir",
+    "points": 1
+  },
+  {
+    "playerID": "delabst01",
+    "nameFirst": "Steve",
+    "nameLast": "Delabar",
+    "points": 1
+  },
+  {
+    "playerID": "demaejo01",
+    "nameFirst": "Joe",
+    "nameLast": "DeMaestri",
+    "points": 1
+  },
+  {
+    "playerID": "dernibo01",
+    "nameFirst": "Bob",
+    "nameLast": "Dernier",
+    "points": 1
+  },
+  {
+    "playerID": "dialslo01",
+    "nameFirst": "Lou",
+    "nameLast": "Dials",
+    "points": 1
+  },
+  {
+    "playerID": "diazfe02",
+    "nameFirst": "Fernando",
+    "nameLast": "D\u00edaz",
+    "points": 1
+  },
+  {
+    "playerID": "dicksja01",
+    "nameFirst": "Jason",
+    "nameLast": "Dickson",
+    "points": 1
+  },
+  {
+    "playerID": "dicksmu01",
+    "nameFirst": "Murry",
+    "nameLast": "Dickson",
+    "points": 1
+  },
+  {
+    "playerID": "dietzdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Dietz",
+    "points": 1
+  },
+  {
+    "playerID": "dillibo01",
+    "nameFirst": "Bob",
+    "nameLast": "Dillinger",
+    "points": 1
+  },
+  {
+    "playerID": "disarga01",
+    "nameFirst": "Gary",
+    "nameLast": "Disarcina",
+    "points": 1
+  },
+  {
+    "playerID": "dobsojo01",
+    "nameFirst": "Joe",
+    "nameLast": "Dobson",
+    "points": 1
+  },
+  {
+    "playerID": "dobsopa01",
+    "nameFirst": "Pat",
+    "nameLast": "Dobson",
+    "points": 1
+  },
+  {
+    "playerID": "donnebr01",
+    "nameFirst": "Brendan",
+    "nameLast": "Donnelly",
+    "points": 1
+  },
+  {
+    "playerID": "dotsori01",
+    "nameFirst": "Richard",
+    "nameLast": "Dotson",
+    "points": 1
+  },
+  {
+    "playerID": "downial01",
+    "nameFirst": "Al",
+    "nameLast": "Downing",
+    "points": 1
+  },
+  {
+    "playerID": "downibr01",
+    "nameFirst": "Brian",
+    "nameLast": "Downing",
+    "points": 1
+  },
+  {
+    "playerID": "draveda01",
+    "nameFirst": "Dave",
+    "nameLast": "Dravecky",
+    "points": 1
+  },
+  {
+    "playerID": "drewjd01",
+    "nameFirst": "J. D.",
+    "nameLast": "Drew",
+    "points": 1
+  },
+  {
+    "playerID": "dropowa01",
+    "nameFirst": "Walt",
+    "nameLast": "Dropo",
+    "points": 1
+  },
+  {
+    "playerID": "duanycl01",
+    "nameFirst": "Claro",
+    "nameLast": "Duany",
+    "points": 1
+  },
+  {
+    "playerID": "dukeza01",
+    "nameFirst": "Zach",
+    "nameLast": "Duke",
+    "points": 1
+  },
+  {
+    "playerID": "duncada01",
+    "nameFirst": "Dave",
+    "nameLast": "Duncan",
+    "points": 1
+  },
+  {
+    "playerID": "duncama01",
+    "nameFirst": "Mariano",
+    "nameLast": "Duncan",
+    "points": 1
+  },
+  {
+    "playerID": "dunlahe01",
+    "nameFirst": "Herman",
+    "nameLast": "Dunlap",
+    "points": 1
+  },
+  {
+    "playerID": "dunnal01",
+    "nameFirst": "Alphonse",
+    "nameLast": "Dunn",
+    "points": 1
+  },
+  {
+    "playerID": "dwighed01",
+    "nameFirst": "Eddie",
+    "nameLast": "Dwight",
+    "points": 1
+  },
+  {
+    "playerID": "earlyja01",
+    "nameFirst": "Jake",
+    "nameLast": "Early",
+    "points": 1
+  },
+  {
+    "playerID": "easlemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Easler",
+    "points": 1
+  },
+  {
+    "playerID": "eastelu01",
+    "nameFirst": "Luke",
+    "nameLast": "Easter",
+    "points": 1
+  },
+  {
+    "playerID": "ellisdo01",
+    "nameFirst": "Dock",
+    "nameLast": "Ellis",
+    "points": 1
+  },
+  {
+    "playerID": "ellissa01",
+    "nameFirst": "Sammy",
+    "nameLast": "Ellis",
+    "points": 1
+  },
+  {
+    "playerID": "ellswdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Ellsworth",
+    "points": 1
+  },
+  {
+    "playerID": "elstodo01",
+    "nameFirst": "Don",
+    "nameLast": "Elston",
+    "points": 1
+  },
+  {
+    "playerID": "engleda01",
+    "nameFirst": "Dave",
+    "nameLast": "Engle",
+    "points": 1
+  },
+  {
+    "playerID": "engliwo01",
+    "nameFirst": "Woody",
+    "nameLast": "English",
+    "points": 1
+  },
+  {
+    "playerID": "erskica01",
+    "nameFirst": "Carl",
+    "nameLast": "Erskine",
+    "points": 1
+  },
+  {
+    "playerID": "estessh01",
+    "nameFirst": "Shawn",
+    "nameLast": "Estes",
+    "points": 1
+  },
+  {
+    "playerID": "estrach01",
+    "nameFirst": "Chuck",
+    "nameLast": "Estrada",
+    "points": 1
+  },
+  {
+    "playerID": "estrama01",
+    "nameFirst": "Marco",
+    "nameLast": "Estrada",
+    "points": 1
+  },
+  {
+    "playerID": "ettenni01",
+    "nameFirst": "Nick",
+    "nameLast": "Etten",
+    "points": 1
+  },
+  {
+    "playerID": "evansfe01",
+    "nameFirst": "Felix",
+    "nameLast": "Evans",
+    "points": 1
+  },
+  {
+    "playerID": "farmeed01",
+    "nameFirst": "Ed",
+    "nameLast": "Farmer",
+    "points": 1
+  },
+  {
+    "playerID": "fettelo01",
+    "nameFirst": "Lou",
+    "nameLast": "Fette",
+    "points": 1
+  },
+  {
+    "playerID": "fickro01",
+    "nameFirst": "Robert",
+    "nameLast": "Fick",
+    "points": 1
+  },
+  {
+    "playerID": "fieldwi01",
+    "nameFirst": "Wilmer",
+    "nameLast": "Fields",
+    "points": 1
+  },
+  {
+    "playerID": "finnelo01",
+    "nameFirst": "Lou",
+    "nameLast": "Finney",
+    "points": 1
+  },
+  {
+    "playerID": "fisheed02",
+    "nameFirst": "Eddie",
+    "nameLast": "Fisher",
+    "points": 1
+  },
+  {
+    "playerID": "fletcda01",
+    "nameFirst": "Darrin",
+    "nameLast": "Fletcher",
+    "points": 1
+  },
+  {
+    "playerID": "fletcel01",
+    "nameFirst": "Elbie",
+    "nameLast": "Fletcher",
+    "points": 1
+  },
+  {
+    "playerID": "floydcl01",
+    "nameFirst": "Cliff",
+    "nameLast": "Floyd",
+    "points": 1
+  },
+  {
+    "playerID": "flynndo01",
+    "nameFirst": "Doug",
+    "nameLast": "Flynn",
+    "points": 1
+  },
+  {
+    "playerID": "foileha01",
+    "nameFirst": "Hank",
+    "nameLast": "Foiles",
+    "points": 1
+  },
+  {
+    "playerID": "fornimi01",
+    "nameFirst": "Mike",
+    "nameLast": "Fornieles",
+    "points": 1
+  },
+  {
+    "playerID": "foulkke01",
+    "nameFirst": "Keith",
+    "nameLast": "Foulke",
+    "points": 1
+  },
+  {
+    "playerID": "foxpe01",
+    "nameFirst": "Pete",
+    "nameLast": "Fox",
+    "points": 1
+  },
+  {
+    "playerID": "francje02",
+    "nameFirst": "Jeff",
+    "nameLast": "Francoeur",
+    "points": 1
+  },
+  {
+    "playerID": "francti01",
+    "nameFirst": "Tito",
+    "nameLast": "Francona",
+    "points": 1
+  },
+  {
+    "playerID": "frankfr02",
+    "nameFirst": "Fred",
+    "nameLast": "Frankhouse",
+    "points": 1
+  },
+  {
+    "playerID": "frankry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Franklin",
+    "points": 1
+  },
+  {
+    "playerID": "freesda01",
+    "nameFirst": "David",
+    "nameLast": "Freese",
+    "points": 1
+  },
+  {
+    "playerID": "frencla01",
+    "nameFirst": "Larry",
+    "nameLast": "French",
+    "points": 1
+  },
+  {
+    "playerID": "fukudko01",
+    "nameFirst": "Kosuke",
+    "nameLast": "Fukudome",
+    "points": 1
+  },
+  {
+    "playerID": "garcica01",
+    "nameFirst": "Carlos",
+    "nameLast": "Garcia",
+    "points": 1
+  },
+  {
+    "playerID": "garlajo01",
+    "nameFirst": "Jon",
+    "nameLast": "Garland",
+    "points": 1
+  },
+  {
+    "playerID": "garresc01",
+    "nameFirst": "Scott",
+    "nameLast": "Garrelts",
+    "points": 1
+  },
+  {
+    "playerID": "garrra01",
+    "nameFirst": "Ralph",
+    "nameLast": "Garr",
+    "points": 1
+  },
+  {
+    "playerID": "garvene01",
+    "nameFirst": "Ned",
+    "nameLast": "Garver",
+    "points": 1
+  },
+  {
+    "playerID": "gastoci01",
+    "nameFirst": "Cito",
+    "nameLast": "Gaston",
+    "points": 1
+  },
+  {
+    "playerID": "gennesc01",
+    "nameFirst": "Scooter",
+    "nameLast": "Gennett",
+    "points": 1
+  },
+  {
+    "playerID": "gilesge01",
+    "nameFirst": "George",
+    "nameLast": "Giles",
+    "points": 1
+  },
+  {
+    "playerID": "gilesma01",
+    "nameFirst": "Marcus",
+    "nameLast": "Giles",
+    "points": 1
+  },
+  {
+    "playerID": "gillipe01",
+    "nameFirst": "Pen",
+    "nameLast": "Gilliard",
+    "points": 1
+  },
+  {
+    "playerID": "gipsoal01",
+    "nameFirst": "Alvin",
+    "nameLast": "Gipson",
+    "points": 1
+  },
+  {
+    "playerID": "girarjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Girardi",
+    "points": 1
+  },
+  {
+    "playerID": "giustda01",
+    "nameFirst": "Dave",
+    "nameLast": "Giusti",
+    "points": 1
+  },
+  {
+    "playerID": "gloveto01",
+    "nameFirst": "Tom",
+    "nameLast": "Glover",
+    "points": 1
+  },
+  {
+    "playerID": "gonzaal02",
+    "nameFirst": "Alex",
+    "nameLast": "Gonzalez",
+    "points": 1
+  },
+  {
+    "playerID": "grababi01",
+    "nameFirst": "Billy",
+    "nameLast": "Grabarkewitz",
+    "points": 1
+  },
+  {
+    "playerID": "grayte01",
+    "nameFirst": "Ted",
+    "nameLast": "Gray",
+    "points": 1
+  },
+  {
+    "playerID": "greenle02",
+    "nameFirst": "Leslie",
+    "nameLast": "Green",
+    "points": 1
+  },
+  {
+    "playerID": "greenty01",
+    "nameFirst": "Tyler",
+    "nameLast": "Green",
+    "points": 1
+  },
+  {
+    "playerID": "greggha01",
+    "nameFirst": "Hal",
+    "nameLast": "Gregg",
+    "points": 1
+  },
+  {
+    "playerID": "grievbe01",
+    "nameFirst": "Ben",
+    "nameLast": "Grieve",
+    "points": 1
+  },
+  {
+    "playerID": "griffdo01",
+    "nameFirst": "Doug",
+    "nameLast": "Griffin",
+    "points": 1
+  },
+  {
+    "playerID": "grillja01",
+    "nameFirst": "Jason",
+    "nameLast": "Grilli",
+    "points": 1
+  },
+  {
+    "playerID": "grimbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Grim",
+    "points": 1
+  },
+  {
+    "playerID": "grimeos01",
+    "nameFirst": "Oscar",
+    "nameLast": "Grimes",
+    "points": 1
+  },
+  {
+    "playerID": "grimsro02",
+    "nameFirst": "Ross",
+    "nameLast": "Grimsley",
+    "points": 1
+  },
+  {
+    "playerID": "grissle01",
+    "nameFirst": "Lee",
+    "nameLast": "Grissom",
+    "points": 1
+  },
+  {
+    "playerID": "grissma01",
+    "nameFirst": "Marv",
+    "nameLast": "Grissom",
+    "points": 1
+  },
+  {
+    "playerID": "gromest01",
+    "nameFirst": "Steve",
+    "nameLast": "Gromek",
+    "points": 1
+  },
+  {
+    "playerID": "grosske01",
+    "nameFirst": "Kevin",
+    "nameLast": "Gross",
+    "points": 1
+  },
+  {
+    "playerID": "grosswa01",
+    "nameFirst": "Wayne",
+    "nameLast": "Gross",
+    "points": 1
+  },
+  {
+    "playerID": "groveor01",
+    "nameFirst": "Orval",
+    "nameLast": "Grove",
+    "points": 1
+  },
+  {
+    "playerID": "grubbjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Grubb",
+    "points": 1
+  },
+  {
+    "playerID": "gumpera01",
+    "nameFirst": "Randy",
+    "nameLast": "Gumpert",
+    "points": 1
+  },
+  {
+    "playerID": "gurala01",
+    "nameFirst": "Larry",
+    "nameLast": "Gura",
+    "points": 1
+  },
+  {
+    "playerID": "gutiefr01",
+    "nameFirst": "Franklin",
+    "nameLast": "Gutierrez",
+    "points": 1
+  },
+  {
+    "playerID": "guzmaju01",
+    "nameFirst": "Juan",
+    "nameLast": "Guzman",
+    "points": 1
+  },
+  {
+    "playerID": "haasbe01",
+    "nameFirst": "Bert",
+    "nameLast": "Haas",
+    "points": 1
+  },
+  {
+    "playerID": "hairssa01",
+    "nameFirst": "Sam",
+    "nameLast": "Hairston",
+    "points": 1
+  },
+  {
+    "playerID": "hallabi01",
+    "nameFirst": "Bill",
+    "nameLast": "Hallahan",
+    "points": 1
+  },
+  {
+    "playerID": "hammaat01",
+    "nameFirst": "Atlee",
+    "nameLast": "Hammaker",
+    "points": 1
+  },
+  {
+    "playerID": "hammoje01",
+    "nameFirst": "Jeffrey",
+    "nameLast": "Hammonds",
+    "points": 1
+  },
+  {
+    "playerID": "hannile01",
+    "nameFirst": "Leo",
+    "nameLast": "Hannibal",
+    "points": 1
+  },
+  {
+    "playerID": "hansero02",
+    "nameFirst": "Ron",
+    "nameLast": "Hansen",
+    "points": 1
+  },
+  {
+    "playerID": "hansoer01",
+    "nameFirst": "Erik",
+    "nameLast": "Hanson",
+    "points": 1
+  },
+  {
+    "playerID": "hargast01",
+    "nameFirst": "Steve",
+    "nameLast": "Hargan",
+    "points": 1
+  },
+  {
+    "playerID": "hargrmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Hargrove",
+    "points": 1
+  },
+  {
+    "playerID": "harnipe01",
+    "nameFirst": "Pete",
+    "nameLast": "Harnisch",
+    "points": 1
+  },
+  {
+    "playerID": "harpeto01",
+    "nameFirst": "Tommy",
+    "nameLast": "Harper",
+    "points": 1
+  },
+  {
+    "playerID": "harreke01",
+    "nameFirst": "Ken",
+    "nameLast": "Harrelson",
+    "points": 1
+  },
+  {
+    "playerID": "harrima01",
+    "nameFirst": "Matt",
+    "nameLast": "Harrison",
+    "points": 1
+  },
+  {
+    "playerID": "harrimi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Harris",
+    "points": 1
+  },
+  {
+    "playerID": "hartji01",
+    "nameFirst": "Jim Ray",
+    "nameLast": "Hart",
+    "points": 1
+  },
+  {
+    "playerID": "harvebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Harvey",
+    "points": 1
+  },
+  {
+    "playerID": "harveke01",
+    "nameFirst": "Ken",
+    "nameLast": "Harvey",
+    "points": 1
+  },
+  {
+    "playerID": "hasegsh01",
+    "nameFirst": "Shigetoshi",
+    "nameLast": "Hasegawa",
+    "points": 1
+  },
+  {
+    "playerID": "hattogr01",
+    "nameFirst": "Grady",
+    "nameLast": "Hatton",
+    "points": 1
+  },
+  {
+    "playerID": "hawpebr01",
+    "nameFirst": "Brad",
+    "nameLast": "Hawpe",
+    "points": 1
+  },
+  {
+    "playerID": "hayesjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Hayes",
+    "points": 1
+  },
+  {
+    "playerID": "hayesvo01",
+    "nameFirst": "Von",
+    "nameLast": "Hayes",
+    "points": 1
+  },
+  {
+    "playerID": "haynejo01",
+    "nameFirst": "Joe",
+    "nameLast": "Haynes",
+    "points": 1
+  },
+  {
+    "playerID": "haynesa01",
+    "nameFirst": "Sammy",
+    "nameLast": "Haynes",
+    "points": 1
+  },
+  {
+    "playerID": "haywobu01",
+    "nameFirst": "Buster",
+    "nameLast": "Haywood",
+    "points": 1
+  },
+  {
+    "playerID": "hearnji01",
+    "nameFirst": "Jim",
+    "nameLast": "Hearn",
+    "points": 1
+  },
+  {
+    "playerID": "heatone01",
+    "nameFirst": "Neal",
+    "nameLast": "Heaton",
+    "points": 1
+  },
+  {
+    "playerID": "heganmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Hegan",
+    "points": 1
+  },
+  {
+    "playerID": "hellije01",
+    "nameFirst": "Jeremy",
+    "nameLast": "Hellickson",
+    "points": 1
+  },
+  {
+    "playerID": "hendecu01",
+    "nameFirst": "Curtis",
+    "nameLast": "Henderson",
+    "points": 1
+  },
+  {
+    "playerID": "hendeda01",
+    "nameFirst": "Dave",
+    "nameLast": "Henderson",
+    "points": 1
+  },
+  {
+    "playerID": "hennemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Henneman",
+    "points": 1
+  },
+  {
+    "playerID": "henrybi01",
+    "nameFirst": "Bill",
+    "nameLast": "Henry",
+    "points": 1
+  },
+  {
+    "playerID": "henrypr01",
+    "nameFirst": "Preacher",
+    "nameLast": "Henry",
+    "points": 1
+  },
+  {
+    "playerID": "herbera01",
+    "nameFirst": "Ray",
+    "nameLast": "Herbert",
+    "points": 1
+  },
+  {
+    "playerID": "hernajo01",
+    "nameFirst": "Jose",
+    "nameLast": "Hernandez",
+    "points": 1
+  },
+  {
+    "playerID": "hernara02",
+    "nameFirst": "Ramon",
+    "nameLast": "Hernandez",
+    "points": 1
+  },
+  {
+    "playerID": "herrmed01",
+    "nameFirst": "Ed",
+    "nameLast": "Herrmann",
+    "points": 1
+  },
+  {
+    "playerID": "herrto01",
+    "nameFirst": "Tom",
+    "nameLast": "Herr",
+    "points": 1
+  },
+  {
+    "playerID": "hickmji02",
+    "nameFirst": "Jim",
+    "nameLast": "Hickman",
+    "points": 1
+  },
+  {
+    "playerID": "higuete01",
+    "nameFirst": "Teddy",
+    "nameLast": "Higuera",
+    "points": 1
+  },
+  {
+    "playerID": "hildeor01",
+    "nameFirst": "Oral",
+    "nameLast": "Hildebrand",
+    "points": 1
+  },
+  {
+    "playerID": "hillejo01",
+    "nameFirst": "John",
+    "nameLast": "Hiller",
+    "points": 1
+  },
+  {
+    "playerID": "hillke01",
+    "nameFirst": "Ken",
+    "nameLast": "Hill",
+    "points": 1
+  },
+  {
+    "playerID": "hillsa01",
+    "nameFirst": "Sam",
+    "nameLast": "Hill",
+    "points": 1
+  },
+  {
+    "playerID": "hintoch01",
+    "nameFirst": "Chuck",
+    "nameLast": "Hinton",
+    "points": 1
+  },
+  {
+    "playerID": "hoagmy01",
+    "nameFirst": "Myril",
+    "nameLast": "Hoag",
+    "points": 1
+  },
+  {
+    "playerID": "hoakdo01",
+    "nameFirst": "Don",
+    "nameLast": "Hoak",
+    "points": 1
+  },
+  {
+    "playerID": "hockeor01",
+    "nameFirst": "Oris",
+    "nameLast": "Hockett",
+    "points": 1
+  },
+  {
+    "playerID": "hoeftbi01",
+    "nameFirst": "Billy",
+    "nameLast": "Hoeft",
+    "points": 1
+  },
+  {
+    "playerID": "hoernjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Hoerner",
+    "points": 1
+  },
+  {
+    "playerID": "hollaal01",
+    "nameFirst": "Al",
+    "nameLast": "Holland",
+    "points": 1
+  },
+  {
+    "playerID": "hollabi03",
+    "nameFirst": "Bill",
+    "nameLast": "Holland",
+    "points": 1
+  },
+  {
+    "playerID": "hollida01",
+    "nameFirst": "Dave",
+    "nameLast": "Hollins",
+    "points": 1
+  },
+  {
+    "playerID": "hookele01",
+    "nameFirst": "Leniel",
+    "nameLast": "Hooker",
+    "points": 1
+  },
+  {
+    "playerID": "hootobu01",
+    "nameFirst": "Burt",
+    "nameLast": "Hooton",
+    "points": 1
+  },
+  {
+    "playerID": "hoppjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Hopp",
+    "points": 1
+  },
+  {
+    "playerID": "horlejo01",
+    "nameFirst": "Joe",
+    "nameLast": "Horlen",
+    "points": 1
+  },
+  {
+    "playerID": "hornebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Horner",
+    "points": 1
+  },
+  {
+    "playerID": "houghch01",
+    "nameFirst": "Charlie",
+    "nameLast": "Hough",
+    "points": 1
+  },
+  {
+    "playerID": "houttar01",
+    "nameFirst": "Art",
+    "nameLast": "Houtteman",
+    "points": 1
+  },
+  {
+    "playerID": "howarca02",
+    "nameFirst": "Carrenza",
+    "nameLast": "Howard",
+    "points": 1
+  },
+  {
+    "playerID": "howelro02",
+    "nameFirst": "Roy",
+    "nameLast": "Howell",
+    "points": 1
+  },
+  {
+    "playerID": "howest01",
+    "nameFirst": "Steve",
+    "nameLast": "Howe",
+    "points": 1
+  },
+  {
+    "playerID": "howsedi01",
+    "nameFirst": "Dick",
+    "nameLast": "Howser",
+    "points": 1
+  },
+  {
+    "playerID": "hrbekke01",
+    "nameFirst": "Kent",
+    "nameLast": "Hrbek",
+    "points": 1
+  },
+  {
+    "playerID": "hubbagl01",
+    "nameFirst": "Glenn",
+    "nameLast": "Hubbard",
+    "points": 1
+  },
+  {
+    "playerID": "hubbske01",
+    "nameFirst": "Ken",
+    "nameLast": "Hubbs",
+    "points": 1
+  },
+  {
+    "playerID": "hudekjo01",
+    "nameFirst": "John",
+    "nameLast": "Hudek",
+    "points": 1
+  },
+  {
+    "playerID": "hudsowi01",
+    "nameFirst": "Willie",
+    "nameLast": "Hudson",
+    "points": 1
+  },
+  {
+    "playerID": "huffau01",
+    "nameFirst": "Aubrey",
+    "nameLast": "Huff",
+    "points": 1
+  },
+  {
+    "playerID": "hugheph01",
+    "nameFirst": "Phil",
+    "nameLast": "Hughes",
+    "points": 1
+  },
+  {
+    "playerID": "humeto01",
+    "nameFirst": "Tom",
+    "nameLast": "Hume",
+    "points": 1
+  },
+  {
+    "playerID": "humphsm01",
+    "nameFirst": "S. M.",
+    "nameLast": "Humphries",
+    "points": 1
+  },
+  {
+    "playerID": "huntebe01",
+    "nameFirst": "Bert",
+    "nameLast": "Hunter",
+    "points": 1
+  },
+  {
+    "playerID": "huntebi03",
+    "nameFirst": "Billy",
+    "nameLast": "Hunter",
+    "points": 1
+  },
+  {
+    "playerID": "hurstbr01",
+    "nameFirst": "Bruce",
+    "nameLast": "Hurst",
+    "points": 1
+  },
+  {
+    "playerID": "hutchfr01",
+    "nameFirst": "Fred",
+    "nameLast": "Hutchinson",
+    "points": 1
+  },
+  {
+    "playerID": "ibanera01",
+    "nameFirst": "Raul",
+    "nameLast": "Ibanez",
+    "points": 1
+  },
+  {
+    "playerID": "infanom01",
+    "nameFirst": "Omar",
+    "nameLast": "Infante",
+    "points": 1
+  },
+  {
+    "playerID": "ingebr01",
+    "nameFirst": "Brandon",
+    "nameLast": "Inge",
+    "points": 1
+  },
+  {
+    "playerID": "iwakuhi01",
+    "nameFirst": "Hisashi",
+    "nameLast": "Iwakuma",
+    "points": 1
+  },
+  {
+    "playerID": "jablora01",
+    "nameFirst": "Ray",
+    "nameLast": "Jablonski",
+    "points": 1
+  },
+  {
+    "playerID": "jacksbo01",
+    "nameFirst": "Bo",
+    "nameLast": "Jackson",
+    "points": 1
+  },
+  {
+    "playerID": "jacksed01",
+    "nameFirst": "Edwin",
+    "nameLast": "Jackson",
+    "points": 1
+  },
+  {
+    "playerID": "jacksgr01",
+    "nameFirst": "Grant",
+    "nameLast": "Jackson",
+    "points": 1
+  },
+  {
+    "playerID": "jahajo01",
+    "nameFirst": "John",
+    "nameLast": "Jaha",
+    "points": 1
+  },
+  {
+    "playerID": "jayjo01",
+    "nameFirst": "Joey",
+    "nameLast": "Jay",
+    "points": 1
+  },
+  {
+    "playerID": "jeffrje01",
+    "nameFirst": "Jeremy",
+    "nameLast": "Jeffress",
+    "points": 1
+  },
+  {
+    "playerID": "jenkige01",
+    "nameFirst": "Geoff",
+    "nameLast": "Jenkins",
+    "points": 1
+  },
+  {
+    "playerID": "jimenub01",
+    "nameFirst": "Ubaldo",
+    "nameLast": "Jimenez",
+    "points": 1
+  },
+  {
+    "playerID": "johnsal01",
+    "nameFirst": "Alex",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "johnsbi03",
+    "nameFirst": "Billy",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "johnsco01",
+    "nameFirst": "Connie",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "johnsji04",
+    "nameFirst": "Jim",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "johnsji06",
+    "nameFirst": "Jimmy",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "johnsla03",
+    "nameFirst": "Lance",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "johnsme01",
+    "nameFirst": "Mex",
+    "nameLast": "Johnson",
+    "points": 1
+  },
+  {
+    "playerID": "jonesbo03",
+    "nameFirst": "Bobby",
+    "nameLast": "Jones",
+    "points": 1
+  },
+  {
+    "playerID": "jonescl01",
+    "nameFirst": "Cleon",
+    "nameLast": "Jones",
+    "points": 1
+  },
+  {
+    "playerID": "jonesto02",
+    "nameFirst": "Todd",
+    "nameLast": "Jones",
+    "points": 1
+  },
+  {
+    "playerID": "jordabr01",
+    "nameFirst": "Brian",
+    "nameLast": "Jordan",
+    "points": 1
+  },
+  {
+    "playerID": "jorgemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Jorgensen",
+    "points": 1
+  },
+  {
+    "playerID": "josefe01",
+    "nameFirst": "Felix",
+    "nameLast": "Jose",
+    "points": 1
+  },
+  {
+    "playerID": "josepdu01",
+    "nameFirst": "Duane",
+    "nameLast": "Josephson",
+    "points": 1
+  },
+  {
+    "playerID": "joynewa01",
+    "nameFirst": "Wally",
+    "nameLast": "Joyner",
+    "points": 1
+  },
+  {
+    "playerID": "juddos01",
+    "nameFirst": "Oscar",
+    "nameLast": "Judd",
+    "points": 1
+  },
+  {
+    "playerID": "jurrjja01",
+    "nameFirst": "Jair",
+    "nameLast": "Jurrjens",
+    "points": 1
+  },
+  {
+    "playerID": "karroer01",
+    "nameFirst": "Eric",
+    "nameLast": "Karros",
+    "points": 1
+  },
+  {
+    "playerID": "kaskoed01",
+    "nameFirst": "Eddie",
+    "nameLast": "Kasko",
+    "points": 1
+  },
+  {
+    "playerID": "kazaked01",
+    "nameFirst": "Eddie",
+    "nameLast": "Kazak",
+    "points": 1
+  },
+  {
+    "playerID": "keegabo01",
+    "nameFirst": "Bob",
+    "nameLast": "Keegan",
+    "points": 1
+  },
+  {
+    "playerID": "kellnal01",
+    "nameFirst": "Alex",
+    "nameLast": "Kellner",
+    "points": 1
+  },
+  {
+    "playerID": "kellypa01",
+    "nameFirst": "Pat",
+    "nameLast": "Kelly",
+    "points": 1
+  },
+  {
+    "playerID": "kempge01",
+    "nameFirst": "George",
+    "nameLast": "Kemp",
+    "points": 1
+  },
+  {
+    "playerID": "kempst01",
+    "nameFirst": "Steve",
+    "nameLast": "Kemp",
+    "points": 1
+  },
+  {
+    "playerID": "kendrho01",
+    "nameFirst": "Howie",
+    "nameLast": "Kendrick",
+    "points": 1
+  },
+  {
+    "playerID": "keougma02",
+    "nameFirst": "Matt",
+    "nameLast": "Keough",
+    "points": 1
+  },
+  {
+    "playerID": "kerrbu01",
+    "nameFirst": "Buddy",
+    "nameLast": "Kerr",
+    "points": 1
+  },
+  {
+    "playerID": "kimby01",
+    "nameFirst": "Byung-Hyun",
+    "nameLast": "Kim",
+    "points": 1
+  },
+  {
+    "playerID": "kincaha01",
+    "nameFirst": "Harry",
+    "nameLast": "Kincannon",
+    "points": 1
+  },
+  {
+    "playerID": "kittlro01",
+    "nameFirst": "Ron",
+    "nameLast": "Kittle",
+    "points": 1
+  },
+  {
+    "playerID": "kleskry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Klesko",
+    "points": 1
+  },
+  {
+    "playerID": "knowlda01",
+    "nameFirst": "Darold",
+    "nameLast": "Knowles",
+    "points": 1
+  },
+  {
+    "playerID": "kolbda01",
+    "nameFirst": "Danny",
+    "nameLast": "Kolb",
+    "points": 1
+  },
+  {
+    "playerID": "kralija01",
+    "nameFirst": "Jack",
+    "nameLast": "Kralick",
+    "points": 1
+  },
+  {
+    "playerID": "kraneed01",
+    "nameFirst": "Ed",
+    "nameLast": "Kranepool",
+    "points": 1
+  },
+  {
+    "playerID": "kransfl01",
+    "nameFirst": "Floyd",
+    "nameLast": "Kranson",
+    "points": 1
+  },
+  {
+    "playerID": "kreevmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Kreevich",
+    "points": 1
+  },
+  {
+    "playerID": "krukomi01",
+    "nameFirst": "Mike",
+    "nameLast": "Krukow",
+    "points": 1
+  },
+  {
+    "playerID": "kucksjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Kucks",
+    "points": 1
+  },
+  {
+    "playerID": "kuoho01",
+    "nameFirst": "Hung-Chih",
+    "nameLast": "Kuo",
+    "points": 1
+  },
+  {
+    "playerID": "laabsch01",
+    "nameFirst": "Chet",
+    "nameLast": "Laabs",
+    "points": 1
+  },
+  {
+    "playerID": "lackejo01",
+    "nameFirst": "John",
+    "nameLast": "Lackey",
+    "points": 1
+  },
+  {
+    "playerID": "lacosmi01",
+    "nameFirst": "Mike",
+    "nameLast": "LaCoss",
+    "points": 1
+  },
+  {
+    "playerID": "lahaibr01",
+    "nameFirst": "Bryan",
+    "nameLast": "LaHair",
+    "points": 1
+  },
+  {
+    "playerID": "lamanra01",
+    "nameFirst": "Ray",
+    "nameLast": "Lamanno",
+    "points": 1
+  },
+  {
+    "playerID": "lamarcl01",
+    "nameFirst": "Clarence",
+    "nameLast": "Lamar",
+    "points": 1
+  },
+  {
+    "playerID": "lamarji01",
+    "nameFirst": "Jim",
+    "nameLast": "LaMarque",
+    "points": 1
+  },
+  {
+    "playerID": "landrke01",
+    "nameFirst": "Ken",
+    "nameLast": "Landreaux",
+    "points": 1
+  },
+  {
+    "playerID": "lankfra01",
+    "nameFirst": "Ray",
+    "nameLast": "Lankford",
+    "points": 1
+  },
+  {
+    "playerID": "larkeno01",
+    "nameFirst": "Norm",
+    "nameLast": "Larker",
+    "points": 1
+  },
+  {
+    "playerID": "latmaba01",
+    "nameFirst": "Barry",
+    "nameLast": "Latman",
+    "points": 1
+  },
+  {
+    "playerID": "laudnti01",
+    "nameFirst": "Tim",
+    "nameLast": "Laudner",
+    "points": 1
+  },
+  {
+    "playerID": "lavalmi01",
+    "nameFirst": "Mike",
+    "nameLast": "LaValliere",
+    "points": 1
+  },
+  {
+    "playerID": "lawrebr01",
+    "nameFirst": "Brooks",
+    "nameLast": "Lawrence",
+    "points": 1
+  },
+  {
+    "playerID": "lawva01",
+    "nameFirst": "Vance",
+    "nameLast": "Law",
+    "points": 1
+  },
+  {
+    "playerID": "leach01",
+    "nameFirst": "Charlie",
+    "nameLast": "Lea",
+    "points": 1
+  },
+  {
+    "playerID": "leagubr01",
+    "nameFirst": "Brandon",
+    "nameLast": "League",
+    "points": 1
+  },
+  {
+    "playerID": "leakemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Leake",
+    "points": 1
+  },
+  {
+    "playerID": "learyti01",
+    "nameFirst": "Tim",
+    "nameLast": "Leary",
+    "points": 1
+  },
+  {
+    "playerID": "leebi03",
+    "nameFirst": "Bill",
+    "nameLast": "Lee",
+    "points": 1
+  },
+  {
+    "playerID": "leebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Lee",
+    "points": 1
+  },
+  {
+    "playerID": "lefebji01",
+    "nameFirst": "Jim",
+    "nameLast": "Lefebvre",
+    "points": 1
+  },
+  {
+    "playerID": "lefloro01",
+    "nameFirst": "Ron",
+    "nameLast": "LeFlore",
+    "points": 1
+  },
+  {
+    "playerID": "lemanda01",
+    "nameFirst": "Dave",
+    "nameLast": "Lemanczyk",
+    "points": 1
+  },
+  {
+    "playerID": "lemasde01",
+    "nameFirst": "Denny",
+    "nameLast": "Lemaster",
+    "points": 1
+  },
+  {
+    "playerID": "lemonji01",
+    "nameFirst": "Jim",
+    "nameLast": "Lemon",
+    "points": 1
+  },
+  {
+    "playerID": "leppedo02",
+    "nameFirst": "Don",
+    "nameLast": "Leppert",
+    "points": 1
+  },
+  {
+    "playerID": "lewisda01",
+    "nameFirst": "Darren",
+    "nameLast": "Lewis",
+    "points": 1
+  },
+  {
+    "playerID": "lezcasi01",
+    "nameFirst": "Sixto",
+    "nameLast": "Lezcano",
+    "points": 1
+  },
+  {
+    "playerID": "liebejo01",
+    "nameFirst": "Jon",
+    "nameLast": "Lieber",
+    "points": 1
+  },
+  {
+    "playerID": "limajo01",
+    "nameFirst": "Jose",
+    "nameLast": "Lima",
+    "points": 1
+  },
+  {
+    "playerID": "lindad01",
+    "nameFirst": "Adam",
+    "nameLast": "Lind",
+    "points": 1
+  },
+  {
+    "playerID": "lindejo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Lindell",
+    "points": 1
+  },
+  {
+    "playerID": "lindjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Lind",
+    "points": 1
+  },
+  {
+    "playerID": "liriafr01",
+    "nameFirst": "Francisco",
+    "nameLast": "Liriano",
+    "points": 1
+  },
+  {
+    "playerID": "litwhda01",
+    "nameFirst": "Danny",
+    "nameLast": "Litwhiler",
+    "points": 1
+  },
+  {
+    "playerID": "lockeje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Locke",
+    "points": 1
+  },
+  {
+    "playerID": "lockmwh01",
+    "nameFirst": "Whitey",
+    "nameLast": "Lockman",
+    "points": 1
+  },
+  {
+    "playerID": "loesbi01",
+    "nameFirst": "Billy",
+    "nameLast": "Loes",
+    "points": 1
+  },
+  {
+    "playerID": "longda02",
+    "nameFirst": "Dale",
+    "nameLast": "Long",
+    "points": 1
+  },
+  {
+    "playerID": "lopated01",
+    "nameFirst": "Eddie",
+    "nameLast": "Lopat",
+    "points": 1
+  },
+  {
+    "playerID": "lopezau01",
+    "nameFirst": "Aurelio",
+    "nameLast": "Lopez",
+    "points": 1
+  },
+  {
+    "playerID": "lopezca02",
+    "nameFirst": "Cando",
+    "nameLast": "L\u00f3pez",
+    "points": 1
+  },
+  {
+    "playerID": "lopezjo01",
+    "nameFirst": "Jose",
+    "nameLast": "Lopez",
+    "points": 1
+  },
+  {
+    "playerID": "lowrepe01",
+    "nameFirst": "Peanuts",
+    "nameLast": "Lowrey",
+    "points": 1
+  },
+  {
+    "playerID": "lumpeje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Lumpe",
+    "points": 1
+  },
+  {
+    "playerID": "lyonsgr01",
+    "nameFirst": "Granville",
+    "nameLast": "Lyons",
+    "points": 1
+  },
+  {
+    "playerID": "macdomi01",
+    "nameFirst": "Mike",
+    "nameLast": "MacDougal",
+    "points": 1
+  },
+  {
+    "playerID": "mackra01",
+    "nameFirst": "Ray",
+    "nameLast": "Mack",
+    "points": 1
+  },
+  {
+    "playerID": "malonji01",
+    "nameFirst": "Jim",
+    "nameLast": "Maloney",
+    "points": 1
+  },
+  {
+    "playerID": "mannife01",
+    "nameFirst": "Felix",
+    "nameLast": "Manning",
+    "points": 1
+  },
+  {
+    "playerID": "manniri01",
+    "nameFirst": "Rick",
+    "nameLast": "Manning",
+    "points": 1
+  },
+  {
+    "playerID": "mantife01",
+    "nameFirst": "Felix",
+    "nameLast": "Mantilla",
+    "points": 1
+  },
+  {
+    "playerID": "manwaki01",
+    "nameFirst": "Kirt",
+    "nameLast": "Manwaring",
+    "points": 1
+  },
+  {
+    "playerID": "marmoca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Marmol",
+    "points": 1
+  },
+  {
+    "playerID": "marreco01",
+    "nameFirst": "Connie",
+    "nameLast": "Marrero",
+    "points": 1
+  },
+  {
+    "playerID": "marshmi02",
+    "nameFirst": "Mike",
+    "nameLast": "Marshall",
+    "points": 1
+  },
+  {
+    "playerID": "martibi02",
+    "nameFirst": "Billy",
+    "nameLast": "Martin",
+    "points": 1
+  },
+  {
+    "playerID": "martihe01",
+    "nameFirst": "Hersh",
+    "nameLast": "Martin",
+    "points": 1
+  },
+  {
+    "playerID": "martist01",
+    "nameFirst": "Stu",
+    "nameLast": "Martin",
+    "points": 1
+  },
+  {
+    "playerID": "martiti01",
+    "nameFirst": "Tippy",
+    "nameLast": "Martinez",
+    "points": 1
+  },
+  {
+    "playerID": "masteju01",
+    "nameFirst": "Justin",
+    "nameLast": "Masterson",
+    "points": 1
+  },
+  {
+    "playerID": "matthga01",
+    "nameFirst": "Gary",
+    "nameLast": "Matthews",
+    "points": 1
+  },
+  {
+    "playerID": "matthga02",
+    "nameFirst": "Gary",
+    "nameLast": "Matthews",
+    "points": 1
+  },
+  {
+    "playerID": "maxvida01",
+    "nameFirst": "Dal",
+    "nameLast": "Maxvill",
+    "points": 1
+  },
+  {
+    "playerID": "mayda01",
+    "nameFirst": "Dave",
+    "nameLast": "May",
+    "points": 1
+  },
+  {
+    "playerID": "mayoed01",
+    "nameFirst": "Eddie",
+    "nameLast": "Mayo",
+    "points": 1
+  },
+  {
+    "playerID": "maypi01",
+    "nameFirst": "Merrill",
+    "nameLast": "May",
+    "points": 1
+  },
+  {
+    "playerID": "maysjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Mays",
+    "points": 1
+  },
+  {
+    "playerID": "mazzile01",
+    "nameFirst": "Lee",
+    "nameLast": "Mazzilli",
+    "points": 1
+  },
+  {
+    "playerID": "mcbriba01",
+    "nameFirst": "Bake",
+    "nameLast": "McBride",
+    "points": 1
+  },
+  {
+    "playerID": "mccoobi01",
+    "nameFirst": "Billy",
+    "nameLast": "McCool",
+    "points": 1
+  },
+  {
+    "playerID": "mcdanli01",
+    "nameFirst": "Lindy",
+    "nameLast": "McDaniel",
+    "points": 1
+  },
+  {
+    "playerID": "mcgloji01",
+    "nameFirst": "Jim",
+    "nameLast": "McGlothlin",
+    "points": 1
+  },
+  {
+    "playerID": "mcgloly01",
+    "nameFirst": "Lynn",
+    "nameLast": "McGlothen",
+    "points": 1
+  },
+  {
+    "playerID": "mcgresc01",
+    "nameFirst": "Scott",
+    "nameLast": "McGregor",
+    "points": 1
+  },
+  {
+    "playerID": "mclisca01",
+    "nameFirst": "Cal",
+    "nameLast": "McLish",
+    "points": 1
+  },
+  {
+    "playerID": "mcmahdo02",
+    "nameFirst": "Don",
+    "nameLast": "McMahon",
+    "points": 1
+  },
+  {
+    "playerID": "mechegi01",
+    "nameFirst": "Gil",
+    "nameLast": "Meche",
+    "points": 1
+  },
+  {
+    "playerID": "meekev01",
+    "nameFirst": "Evan",
+    "nameLast": "Meek",
+    "points": 1
+  },
+  {
+    "playerID": "meltobi01",
+    "nameFirst": "Bill",
+    "nameLast": "Melton",
+    "points": 1
+  },
+  {
+    "playerID": "meltocl01",
+    "nameFirst": "Cliff",
+    "nameLast": "Melton",
+    "points": 1
+  },
+  {
+    "playerID": "merriji01",
+    "nameFirst": "Jim",
+    "nameLast": "Merritt",
+    "points": 1
+  },
+  {
+    "playerID": "mesorde01",
+    "nameFirst": "Devin",
+    "nameLast": "Mesoraco",
+    "points": 1
+  },
+  {
+    "playerID": "metzgro01",
+    "nameFirst": "Roger",
+    "nameLast": "Metzger",
+    "points": 1
+  },
+  {
+    "playerID": "mientdo01",
+    "nameFirst": "Doug",
+    "nameLast": "Mientkiewicz",
+    "points": 1
+  },
+  {
+    "playerID": "milleda02",
+    "nameFirst": "Damian",
+    "nameLast": "Miller",
+    "points": 1
+  },
+  {
+    "playerID": "millehe01",
+    "nameFirst": "Henry",
+    "nameLast": "Miller",
+    "points": 1
+  },
+  {
+    "playerID": "milleri01",
+    "nameFirst": "Rick",
+    "nameLast": "Miller",
+    "points": 1
+  },
+  {
+    "playerID": "millest01",
+    "nameFirst": "Stu",
+    "nameLast": "Miller",
+    "points": 1
+  },
+  {
+    "playerID": "millwke01",
+    "nameFirst": "Kevin",
+    "nameLast": "Millwood",
+    "points": 1
+  },
+  {
+    "playerID": "milnaal01",
+    "nameFirst": "Al",
+    "nameLast": "Milnar",
+    "points": 1
+  },
+  {
+    "playerID": "miltoer01",
+    "nameFirst": "Eric",
+    "nameLast": "Milton",
+    "points": 1
+  },
+  {
+    "playerID": "mintogr01",
+    "nameFirst": "Greg",
+    "nameLast": "Minton",
+    "points": 1
+  },
+  {
+    "playerID": "mizelvi01",
+    "nameFirst": "Vinegar Bend",
+    "nameLast": "Mizell",
+    "points": 1
+  },
+  {
+    "playerID": "mongesi01",
+    "nameFirst": "Sid",
+    "nameLast": "Monge",
+    "points": 1
+  },
+  {
+    "playerID": "montawi01",
+    "nameFirst": "Willie",
+    "nameLast": "Montanez",
+    "points": 1
+  },
+  {
+    "playerID": "montejo01",
+    "nameFirst": "John",
+    "nameLast": "Montefusco",
+    "points": 1
+  },
+  {
+    "playerID": "moodybl01",
+    "nameFirst": "Blanch",
+    "nameLast": "Moody",
+    "points": 1
+  },
+  {
+    "playerID": "mooredo01",
+    "nameFirst": "Donnie",
+    "nameLast": "Moore",
+    "points": 1
+  },
+  {
+    "playerID": "moorege03",
+    "nameFirst": "Gene",
+    "nameLast": "Moore",
+    "points": 1
+  },
+  {
+    "playerID": "mooremi01",
+    "nameFirst": "Mike",
+    "nameLast": "Moore",
+    "points": 1
+  },
+  {
+    "playerID": "moorere01",
+    "nameFirst": "Red",
+    "nameLast": "Moore",
+    "points": 1
+  },
+  {
+    "playerID": "moralje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Morales",
+    "points": 1
+  },
+  {
+    "playerID": "moralke01",
+    "nameFirst": "Kendrys",
+    "nameLast": "Morales",
+    "points": 1
+  },
+  {
+    "playerID": "moranbi02",
+    "nameFirst": "Billy",
+    "nameLast": "Moran",
+    "points": 1
+  },
+  {
+    "playerID": "moranmi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Morandini",
+    "points": 1
+  },
+  {
+    "playerID": "morelna01",
+    "nameFirst": "Nate",
+    "nameLast": "Moreland",
+    "points": 1
+  },
+  {
+    "playerID": "morgami01",
+    "nameFirst": "Mike",
+    "nameLast": "Morgan",
+    "points": 1
+  },
+  {
+    "playerID": "morynwa01",
+    "nameFirst": "Walt",
+    "nameLast": "Moryn",
+    "points": 1
+  },
+  {
+    "playerID": "mosesje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Moses",
+    "points": 1
+  },
+  {
+    "playerID": "mossbr01",
+    "nameFirst": "Brandon",
+    "nameLast": "Moss",
+    "points": 1
+  },
+  {
+    "playerID": "mossido01",
+    "nameFirst": "Don",
+    "nameLast": "Mossi",
+    "points": 1
+  },
+  {
+    "playerID": "motama01",
+    "nameFirst": "Manny",
+    "nameLast": "Mota",
+    "points": 1
+  },
+  {
+    "playerID": "moyerja01",
+    "nameFirst": "Jamie",
+    "nameLast": "Moyer",
+    "points": 1
+  },
+  {
+    "playerID": "muellbi02",
+    "nameFirst": "Bill",
+    "nameLast": "Mueller",
+    "points": 1
+  },
+  {
+    "playerID": "muellra01",
+    "nameFirst": "Ray",
+    "nameLast": "Mueller",
+    "points": 1
+  },
+  {
+    "playerID": "mulcahu01",
+    "nameFirst": "Hugh",
+    "nameLast": "Mulcahy",
+    "points": 1
+  },
+  {
+    "playerID": "mulhote01",
+    "nameFirst": "Terry",
+    "nameLast": "Mulholland",
+    "points": 1
+  },
+  {
+    "playerID": "mumphje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Mumphrey",
+    "points": 1
+  },
+  {
+    "playerID": "muncrbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Muncrief",
+    "points": 1
+  },
+  {
+    "playerID": "napolmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Napoli",
+    "points": 1
+  },
+  {
+    "playerID": "navardi01",
+    "nameFirst": "Dioner",
+    "nameLast": "Navarro",
+    "points": 1
+  },
+  {
+    "playerID": "neilra01",
+    "nameFirst": "Ray",
+    "nameLast": "Neil",
+    "points": 1
+  },
+  {
+    "playerID": "nelsoau01",
+    "nameFirst": "Auburn",
+    "nameLast": "Nelson",
+    "points": 1
+  },
+  {
+    "playerID": "nelsocl01",
+    "nameFirst": "Clyde",
+    "nameLast": "Nelson",
+    "points": 1
+  },
+  {
+    "playerID": "nelsoda01",
+    "nameFirst": "Dave",
+    "nameLast": "Nelson",
+    "points": 1
+  },
+  {
+    "playerID": "nelsoje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Nelson",
+    "points": 1
+  },
+  {
+    "playerID": "nevinph01",
+    "nameFirst": "Phil",
+    "nameLast": "Nevin",
+    "points": 1
+  },
+  {
+    "playerID": "newmaje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Newman",
+    "points": 1
+  },
+  {
+    "playerID": "niekrjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Niekro",
+    "points": 1
+  },
+  {
+    "playerID": "nilssda01",
+    "nameFirst": "Dave",
+    "nameLast": "Nilsson",
+    "points": 1
+  },
+  {
+    "playerID": "nolanga01",
+    "nameFirst": "Gary",
+    "nameLast": "Nolan",
+    "points": 1
+  },
+  {
+    "playerID": "nomohi01",
+    "nameFirst": "Hideo",
+    "nameLast": "Nomo",
+    "points": 1
+  },
+  {
+    "playerID": "norenir01",
+    "nameFirst": "Irv",
+    "nameLast": "Noren",
+    "points": 1
+  },
+  {
+    "playerID": "norride01",
+    "nameFirst": "Derek",
+    "nameLast": "Norris",
+    "points": 1
+  },
+  {
+    "playerID": "nunezed02",
+    "nameFirst": "Eduardo",
+    "nameLast": "Nunez",
+    "points": 1
+  },
+  {
+    "playerID": "odeake01",
+    "nameFirst": "Ken",
+    "nameLast": "O'Dea",
+    "points": 1
+  },
+  {
+    "playerID": "odonojo01",
+    "nameFirst": "John",
+    "nameLast": "O'Donoghue",
+    "points": 1
+  },
+  {
+    "playerID": "odoulle01",
+    "nameFirst": "Lefty",
+    "nameLast": "O'Doul",
+    "points": 1
+  },
+  {
+    "playerID": "ogandal01",
+    "nameFirst": "Alexi",
+    "nameLast": "Ogando",
+    "points": 1
+  },
+  {
+    "playerID": "okajihi01",
+    "nameFirst": "Hideki",
+    "nameLast": "Okajima",
+    "points": 1
+  },
+  {
+    "playerID": "olivejo02",
+    "nameFirst": "John Henry",
+    "nameLast": "Oliver",
+    "points": 1
+  },
+  {
+    "playerID": "olsongr01",
+    "nameFirst": "Gregg",
+    "nameLast": "Olson",
+    "points": 1
+  },
+  {
+    "playerID": "olsongr02",
+    "nameFirst": "Greg",
+    "nameLast": "Olson",
+    "points": 1
+  },
+  {
+    "playerID": "omsal01",
+    "nameFirst": "Alejandro",
+    "nameLast": "Oms",
+    "points": 1
+  },
+  {
+    "playerID": "ontivst02",
+    "nameFirst": "Steve",
+    "nameLast": "Ontiveros",
+    "points": 1
+  },
+  {
+    "playerID": "ortizru01",
+    "nameFirst": "Russ",
+    "nameLast": "Ortiz",
+    "points": 1
+  },
+  {
+    "playerID": "osunaro01",
+    "nameFirst": "Roberto",
+    "nameLast": "Osuna",
+    "points": 1
+  },
+  {
+    "playerID": "otoolji01",
+    "nameFirst": "Jim",
+    "nameLast": "O'Toole",
+    "points": 1
+  },
+  {
+    "playerID": "owenssm01",
+    "nameFirst": "Smoky",
+    "nameLast": "Owens",
+    "points": 1
+  },
+  {
+    "playerID": "owingmi01",
+    "nameFirst": "Micah",
+    "nameLast": "Owings",
+    "points": 1
+  },
+  {
+    "playerID": "pacioto01",
+    "nameFirst": "Tom",
+    "nameLast": "Paciorek",
+    "points": 1
+  },
+  {
+    "playerID": "padilvi01",
+    "nameFirst": "Vicente",
+    "nameLast": "Padilla",
+    "points": 1
+  },
+  {
+    "playerID": "parkch01",
+    "nameFirst": "Chan Ho",
+    "nameLast": "Park",
+    "points": 1
+  },
+  {
+    "playerID": "partlro01",
+    "nameFirst": "Roy",
+    "nameLast": "Partlow",
+    "points": 1
+  },
+  {
+    "playerID": "pattima01",
+    "nameFirst": "Marty",
+    "nameLast": "Pattin",
+    "points": 1
+  },
+  {
+    "playerID": "pavanca01",
+    "nameFirst": "Carl",
+    "nameLast": "Pavano",
+    "points": 1
+  },
+  {
+    "playerID": "pavliro01",
+    "nameFirst": "Roger",
+    "nameLast": "Pavlik",
+    "points": 1
+  },
+  {
+    "playerID": "pearsal02",
+    "nameFirst": "Albie",
+    "nameLast": "Pearson",
+    "points": 1
+  },
+  {
+    "playerID": "perezca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Perez",
+    "points": 1
+  },
+  {
+    "playerID": "perezja01",
+    "nameFirst": "Javier",
+    "nameLast": "P\u00e9rez",
+    "points": 1
+  },
+  {
+    "playerID": "perezne01",
+    "nameFirst": "Neifi",
+    "nameLast": "Perez",
+    "points": 1
+  },
+  {
+    "playerID": "perezod01",
+    "nameFirst": "Odalis",
+    "nameLast": "Perez",
+    "points": 1
+  },
+  {
+    "playerID": "perezpa01",
+    "nameFirst": "Pascual",
+    "nameLast": "Perez",
+    "points": 1
+  },
+  {
+    "playerID": "perryge01",
+    "nameFirst": "Gerald",
+    "nameLast": "Perry",
+    "points": 1
+  },
+  {
+    "playerID": "peskyjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Pesky",
+    "points": 1
+  },
+  {
+    "playerID": "peterfr01",
+    "nameFirst": "Fritz",
+    "nameLast": "Peterson",
+    "points": 1
+  },
+  {
+    "playerID": "petryda01",
+    "nameFirst": "Dan",
+    "nameLast": "Petry",
+    "points": 1
+  },
+  {
+    "playerID": "pinielo01",
+    "nameFirst": "Lou",
+    "nameLast": "Piniella",
+    "points": 1
+  },
+  {
+    "playerID": "pocorbi01",
+    "nameFirst": "Biff",
+    "nameLast": "Pocoroba",
+    "points": 1
+  },
+  {
+    "playerID": "podsesc01",
+    "nameFirst": "Scott",
+    "nameLast": "Podsednik",
+    "points": 1
+  },
+  {
+    "playerID": "portebo01",
+    "nameFirst": "Bob",
+    "nameLast": "Porterfield",
+    "points": 1
+  },
+  {
+    "playerID": "portuma01",
+    "nameFirst": "Mark",
+    "nameLast": "Portugal",
+    "points": 1
+  },
+  {
+    "playerID": "powelbi02",
+    "nameFirst": "Bill",
+    "nameLast": "Powell",
+    "points": 1
+  },
+  {
+    "playerID": "pradoma01",
+    "nameFirst": "Martin",
+    "nameLast": "Prado",
+    "points": 1
+  },
+  {
+    "playerID": "preslji01",
+    "nameFirst": "Jim",
+    "nameLast": "Presley",
+    "points": 1
+  },
+  {
+    "playerID": "priorma01",
+    "nameFirst": "Mark",
+    "nameLast": "Prior",
+    "points": 1
+  },
+  {
+    "playerID": "puhlte01",
+    "nameFirst": "Terry",
+    "nameLast": "Puhl",
+    "points": 1
+  },
+  {
+    "playerID": "puigya01",
+    "nameFirst": "Yasiel",
+    "nameLast": "Puig",
+    "points": 1
+  },
+  {
+    "playerID": "putzjj01",
+    "nameFirst": "J. J.",
+    "nameLast": "Putz",
+    "points": 1
+  },
+  {
+    "playerID": "quantpa01",
+    "nameFirst": "Paul",
+    "nameLast": "Quantrill",
+    "points": 1
+  },
+  {
+    "playerID": "radclri01",
+    "nameFirst": "Rip",
+    "nameLast": "Radcliff",
+    "points": 1
+  },
+  {
+    "playerID": "radkebr01",
+    "nameFirst": "Brad",
+    "nameLast": "Radke",
+    "points": 1
+  },
+  {
+    "playerID": "raffeke01",
+    "nameFirst": "Ken",
+    "nameLast": "Raffensberger",
+    "points": 1
+  },
+  {
+    "playerID": "ramirra01",
+    "nameFirst": "Rafael",
+    "nameLast": "Ramirez",
+    "points": 1
+  },
+  {
+    "playerID": "ramospe01",
+    "nameFirst": "Pedro",
+    "nameLast": "Ramos",
+    "points": 1
+  },
+  {
+    "playerID": "rawlesh01",
+    "nameFirst": "Shane",
+    "nameLast": "Rawley",
+    "points": 1
+  },
+  {
+    "playerID": "raymocl01",
+    "nameFirst": "Claude",
+    "nameLast": "Raymond",
+    "points": 1
+  },
+  {
+    "playerID": "redmama01",
+    "nameFirst": "Mark",
+    "nameLast": "Redman",
+    "points": 1
+  },
+  {
+    "playerID": "reedro01",
+    "nameFirst": "Ron",
+    "nameLast": "Reed",
+    "points": 1
+  },
+  {
+    "playerID": "reevedo01",
+    "nameFirst": "Donald",
+    "nameLast": "Reeves",
+    "points": 1
+  },
+  {
+    "playerID": "reganph01",
+    "nameFirst": "Phil",
+    "nameLast": "Regan",
+    "points": 1
+  },
+  {
+    "playerID": "remlimi01",
+    "nameFirst": "Mike",
+    "nameLast": "Remlinger",
+    "points": 1
+  },
+  {
+    "playerID": "remyje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Remy",
+    "points": 1
+  },
+  {
+    "playerID": "renfrch01",
+    "nameFirst": "Chico",
+    "nameLast": "Renfroe",
+    "points": 1
+  },
+  {
+    "playerID": "repulri01",
+    "nameFirst": "Rip",
+    "nameLast": "Repulski",
+    "points": 1
+  },
+  {
+    "playerID": "reynosh01",
+    "nameFirst": "Shane",
+    "nameLast": "Reynolds",
+    "points": 1
+  },
+  {
+    "playerID": "rhodear01",
+    "nameFirst": "Arthur",
+    "nameLast": "Rhodes",
+    "points": 1
+  },
+  {
+    "playerID": "ricede01",
+    "nameFirst": "Del",
+    "nameLast": "Rice",
+    "points": 1
+  },
+  {
+    "playerID": "richajr01",
+    "nameFirst": "J. R.",
+    "nameLast": "Richard",
+    "points": 1
+  },
+  {
+    "playerID": "ricksbi01",
+    "nameFirst": "Bill",
+    "nameLast": "Ricks",
+    "points": 1
+  },
+  {
+    "playerID": "riddlel01",
+    "nameFirst": "Elmer",
+    "nameLast": "Riddle",
+    "points": 1
+  },
+  {
+    "playerID": "riggsle01",
+    "nameFirst": "Lew",
+    "nameLast": "Riggs",
+    "points": 1
+  },
+  {
+    "playerID": "rignebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Rigney",
+    "points": 1
+  },
+  {
+    "playerID": "rijojo01",
+    "nameFirst": "Jose",
+    "nameLast": "Rijo",
+    "points": 1
+  },
+  {
+    "playerID": "rivermi01",
+    "nameFirst": "Mickey",
+    "nameLast": "Rivers",
+    "points": 1
+  },
+  {
+    "playerID": "roberbi01",
+    "nameFirst": "Bip",
+    "nameLast": "Roberts",
+    "points": 1
+  },
+  {
+    "playerID": "robinaa01",
+    "nameFirst": "Aaron",
+    "nameLast": "Robinson",
+    "points": 1
+  },
+  {
+    "playerID": "robinbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Robinson",
+    "points": 1
+  },
+  {
+    "playerID": "rodriau01",
+    "nameFirst": "Aurelio",
+    "nameLast": "Rodriguez",
+    "points": 1
+  },
+  {
+    "playerID": "rodrihe01",
+    "nameFirst": "H\u00e9ctor",
+    "nameLast": "Rodr\u00edguez",
+    "points": 1
+  },
+  {
+    "playerID": "rodrihe02",
+    "nameFirst": "Henry",
+    "nameLast": "Rodriguez",
+    "points": 1
+  },
+  {
+    "playerID": "rolliri01",
+    "nameFirst": "Rich",
+    "nameLast": "Rollins",
+    "points": 1
+  },
+  {
+    "playerID": "rombybo01",
+    "nameFirst": "Bob",
+    "nameLast": "Romby",
+    "points": 1
+  },
+  {
+    "playerID": "romerri01",
+    "nameFirst": "Ricky",
+    "nameLast": "Romero",
+    "points": 1
+  },
+  {
+    "playerID": "rosengo01",
+    "nameFirst": "Goody",
+    "nameLast": "Rosen",
+    "points": 1
+  },
+  {
+    "playerID": "rosentr01",
+    "nameFirst": "Trevor",
+    "nameLast": "Rosenthal",
+    "points": 1
+  },
+  {
+    "playerID": "rossty01",
+    "nameFirst": "Tyson",
+    "nameLast": "Ross",
+    "points": 1
+  },
+  {
+    "playerID": "ruizca01",
+    "nameFirst": "Carlos",
+    "nameLast": "Ruiz",
+    "points": 1
+  },
+  {
+    "playerID": "ruizsi01",
+    "nameFirst": "Silvino",
+    "nameLast": "Ru\u00edz",
+    "points": 1
+  },
+  {
+    "playerID": "russead02",
+    "nameFirst": "Addison",
+    "nameLast": "Russell",
+    "points": 1
+  },
+  {
+    "playerID": "russeja01",
+    "nameFirst": "Jack",
+    "nameLast": "Russell",
+    "points": 1
+  },
+  {
+    "playerID": "russejo03",
+    "nameFirst": "John Henry",
+    "nameLast": "Russell",
+    "points": 1
+  },
+  {
+    "playerID": "russoma01",
+    "nameFirst": "Marius",
+    "nameLast": "Russo",
+    "points": 1
+  },
+  {
+    "playerID": "ryanco01",
+    "nameFirst": "Connie",
+    "nameLast": "Ryan",
+    "points": 1
+  },
+  {
+    "playerID": "saitota01",
+    "nameFirst": "Takashi",
+    "nameLast": "Saito",
+    "points": 1
+  },
+  {
+    "playerID": "salazda01",
+    "nameFirst": "Danny",
+    "nameLast": "Salazar",
+    "points": 1
+  },
+  {
+    "playerID": "salmoti01",
+    "nameFirst": "Tim",
+    "nameLast": "Salmon",
+    "points": 1
+  },
+  {
+    "playerID": "samarje01",
+    "nameFirst": "Jeff",
+    "nameLast": "Samardzija",
+    "points": 1
+  },
+  {
+    "playerID": "sambijo01",
+    "nameFirst": "Joe",
+    "nameLast": "Sambito",
+    "points": 1
+  },
+  {
+    "playerID": "sanchga01",
+    "nameFirst": "Gaby",
+    "nameLast": "Sanchez",
+    "points": 1
+  },
+  {
+    "playerID": "sandere02",
+    "nameFirst": "Reggie",
+    "nameLast": "Sanders",
+    "points": 1
+  },
+  {
+    "playerID": "sandesc01",
+    "nameFirst": "Scott",
+    "nameLast": "Sanderson",
+    "points": 1
+  },
+  {
+    "playerID": "sanfoja02",
+    "nameFirst": "Jack",
+    "nameLast": "Sanford",
+    "points": 1
+  },
+  {
+    "playerID": "santijo02",
+    "nameFirst": "Jose",
+    "nameLast": "Santiago",
+    "points": 1
+  },
+  {
+    "playerID": "saundjo01",
+    "nameFirst": "Joe",
+    "nameLast": "Saunders",
+    "points": 1
+  },
+  {
+    "playerID": "saundmi01",
+    "nameFirst": "Michael",
+    "nameLast": "Saunders",
+    "points": 1
+  },
+  {
+    "playerID": "scalege01",
+    "nameFirst": "George",
+    "nameLast": "Scales",
+    "points": 1
+  },
+  {
+    "playerID": "scantpa01",
+    "nameFirst": "Patricio",
+    "nameLast": "Scantlebury",
+    "points": 1
+  },
+  {
+    "playerID": "scarbra01",
+    "nameFirst": "Ray",
+    "nameLast": "Scarborough",
+    "points": 1
+  },
+  {
+    "playerID": "scheiri01",
+    "nameFirst": "Richie",
+    "nameLast": "Scheinblum",
+    "points": 1
+  },
+  {
+    "playerID": "schmibo02",
+    "nameFirst": "Bob",
+    "nameLast": "Schmidt",
+    "points": 1
+  },
+  {
+    "playerID": "schroke01",
+    "nameFirst": "Ken",
+    "nameLast": "Schrom",
+    "points": 1
+  },
+  {
+    "playerID": "schwado01",
+    "nameFirst": "Don",
+    "nameLast": "Schwall",
+    "points": 1
+  },
+  {
+    "playerID": "scutama01",
+    "nameFirst": "Marco",
+    "nameLast": "Scutaro",
+    "points": 1
+  },
+  {
+    "playerID": "segrajc01",
+    "nameFirst": "J. C.",
+    "nameLast": "Segraves",
+    "points": 1
+  },
+  {
+    "playerID": "seminan01",
+    "nameFirst": "Andy",
+    "nameLast": "Seminick",
+    "points": 1
+  },
+  {
+    "playerID": "sewellu01",
+    "nameFirst": "Luke",
+    "nameLast": "Sewell",
+    "points": 1
+  },
+  {
+    "playerID": "sharpmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Sharperson",
+    "points": 1
+  },
+  {
+    "playerID": "shawbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Shaw",
+    "points": 1
+  },
+  {
+    "playerID": "sheasp01",
+    "nameFirst": "Spec",
+    "nameLast": "Shea",
+    "points": 1
+  },
+  {
+    "playerID": "sherrge01",
+    "nameFirst": "George",
+    "nameLast": "Sherrill",
+    "points": 1
+  },
+  {
+    "playerID": "shielja02",
+    "nameFirst": "James",
+    "nameLast": "Shields",
+    "points": 1
+  },
+  {
+    "playerID": "siasge01",
+    "nameFirst": "George",
+    "nameLast": "Sias",
+    "points": 1
+  },
+  {
+    "playerID": "siebedi01",
+    "nameFirst": "Dick",
+    "nameLast": "Siebert",
+    "points": 1
+  },
+  {
+    "playerID": "simmswi01",
+    "nameFirst": "Willie",
+    "nameLast": "Simms",
+    "points": 1
+  },
+  {
+    "playerID": "simonal01",
+    "nameFirst": "Alfredo",
+    "nameLast": "Simon",
+    "points": 1
+  },
+  {
+    "playerID": "simpsha01",
+    "nameFirst": "Harry",
+    "nameLast": "Simpson",
+    "points": 1
+  },
+  {
+    "playerID": "simpswa01",
+    "nameFirst": "Wayne",
+    "nameLast": "Simpson",
+    "points": 1
+  },
+  {
+    "playerID": "sisledi01",
+    "nameFirst": "Dick",
+    "nameLast": "Sisler",
+    "points": 1
+  },
+  {
+    "playerID": "slatoji01",
+    "nameFirst": "Jim",
+    "nameLast": "Slaton",
+    "points": 1
+  },
+  {
+    "playerID": "slocuhe01",
+    "nameFirst": "Heathcliff",
+    "nameLast": "Slocumb",
+    "points": 1
+  },
+  {
+    "playerID": "smallro02",
+    "nameFirst": "Roy",
+    "nameLast": "Smalley",
+    "points": 1
+  },
+  {
+    "playerID": "smithal03",
+    "nameFirst": "Al",
+    "nameLast": "Smith",
+    "points": 1
+  },
+  {
+    "playerID": "smithbo07",
+    "nameFirst": "Bob",
+    "nameLast": "Smith",
+    "points": 1
+  },
+  {
+    "playerID": "smithfo01",
+    "nameFirst": "Ford",
+    "nameLast": "Smith",
+    "points": 1
+  },
+  {
+    "playerID": "smithlo01",
+    "nameFirst": "Lonnie",
+    "nameLast": "Smith",
+    "points": 1
+  },
+  {
+    "playerID": "smoakju01",
+    "nameFirst": "Justin",
+    "nameLast": "Smoak",
+    "points": 1
+  },
+  {
+    "playerID": "sorenla01",
+    "nameFirst": "Lary",
+    "nameLast": "Sorensen",
+    "points": 1
+  },
+  {
+    "playerID": "soriara01",
+    "nameFirst": "Rafael",
+    "nameLast": "Soriano",
+    "points": 1
+  },
+  {
+    "playerID": "sotoge01",
+    "nameFirst": "Geovany",
+    "nameLast": "Soto",
+    "points": 1
+  },
+  {
+    "playerID": "spencjo02",
+    "nameFirst": "Joe",
+    "nameLast": "Spencer",
+    "points": 1
+  },
+  {
+    "playerID": "spiveju01",
+    "nameFirst": "Junior",
+    "nameLast": "Spivey",
+    "points": 1
+  },
+  {
+    "playerID": "spraged02",
+    "nameFirst": "Ed",
+    "nameLast": "Sprague",
+    "points": 1
+  },
+  {
+    "playerID": "squirmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Squires",
+    "points": 1
+  },
+  {
+    "playerID": "stanhdo01",
+    "nameFirst": "Don",
+    "nameLast": "Stanhouse",
+    "points": 1
+  },
+  {
+    "playerID": "stanlne01",
+    "nameFirst": "Neck",
+    "nameLast": "Stanley",
+    "points": 1
+  },
+  {
+    "playerID": "stantmi02",
+    "nameFirst": "Mike",
+    "nameLast": "Stanton",
+    "points": 1
+  },
+  {
+    "playerID": "starrra01",
+    "nameFirst": "Ray",
+    "nameLast": "Starr",
+    "points": 1
+  },
+  {
+    "playerID": "stenhda01",
+    "nameFirst": "Dave",
+    "nameLast": "Stenhouse",
+    "points": 1
+  },
+  {
+    "playerID": "stephja02",
+    "nameFirst": "Jake",
+    "nameLast": "Stephens",
+    "points": 1
+  },
+  {
+    "playerID": "stewada01",
+    "nameFirst": "Dave",
+    "nameLast": "Stewart",
+    "points": 1
+  },
+  {
+    "playerID": "stigmdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Stigman",
+    "points": 1
+  },
+  {
+    "playerID": "stillku01",
+    "nameFirst": "Kurt",
+    "nameLast": "Stillwell",
+    "points": 1
+  },
+  {
+    "playerID": "stonebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Stoneman",
+    "points": 1
+  },
+  {
+    "playerID": "stonede01",
+    "nameFirst": "Dean",
+    "nameLast": "Stone",
+    "points": 1
+  },
+  {
+    "playerID": "stratmo01",
+    "nameFirst": "Monty",
+    "nameLast": "Stratton",
+    "points": 1
+  },
+  {
+    "playerID": "streesa01",
+    "nameFirst": "Sam",
+    "nameLast": "Streeter",
+    "points": 1
+  },
+  {
+    "playerID": "stuardi01",
+    "nameFirst": "Dick",
+    "nameLast": "Stuart",
+    "points": 1
+  },
+  {
+    "playerID": "suhrgu01",
+    "nameFirst": "Gus",
+    "nameLast": "Suhr",
+    "points": 1
+  },
+  {
+    "playerID": "surhobj01",
+    "nameFirst": "B. J.",
+    "nameLast": "Surhoff",
+    "points": 1
+  },
+  {
+    "playerID": "swindgr01",
+    "nameFirst": "Greg",
+    "nameLast": "Swindell",
+    "points": 1
+  },
+  {
+    "playerID": "swishni01",
+    "nameFirst": "Nick",
+    "nameLast": "Swisher",
+    "points": 1
+  },
+  {
+    "playerID": "swishst01",
+    "nameFirst": "Steve",
+    "nameLast": "Swisher",
+    "points": 1
+  },
+  {
+    "playerID": "tablepa01",
+    "nameFirst": "Pat",
+    "nameLast": "Tabler",
+    "points": 1
+  },
+  {
+    "playerID": "tartada01",
+    "nameFirst": "Danny",
+    "nameLast": "Tartabull",
+    "points": 1
+  },
+  {
+    "playerID": "tatumgo01",
+    "nameFirst": "Goose",
+    "nameLast": "Tatum",
+    "points": 1
+  },
+  {
+    "playerID": "taylojo05",
+    "nameFirst": "Johnny",
+    "nameLast": "Taylor",
+    "points": 1
+  },
+  {
+    "playerID": "taylole02",
+    "nameFirst": "LeRoy",
+    "nameLast": "Taylor",
+    "points": 1
+  },
+  {
+    "playerID": "tayloto02",
+    "nameFirst": "Tony",
+    "nameLast": "Taylor",
+    "points": 1
+  },
+  {
+    "playerID": "tekulke01",
+    "nameFirst": "Kent",
+    "nameLast": "Tekulve",
+    "points": 1
+  },
+  {
+    "playerID": "tenacge01",
+    "nameFirst": "Gene",
+    "nameLast": "Tenace",
+    "points": 1
+  },
+  {
+    "playerID": "terryra01",
+    "nameFirst": "Ralph",
+    "nameLast": "Terry",
+    "points": 1
+  },
+  {
+    "playerID": "tewksbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Tewksbury",
+    "points": 1
+  },
+  {
+    "playerID": "thigpbo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Thigpen",
+    "points": 1
+  },
+  {
+    "playerID": "thomago01",
+    "nameFirst": "Gorman",
+    "nameLast": "Thomas",
+    "points": 1
+  },
+  {
+    "playerID": "thomale03",
+    "nameFirst": "Lee",
+    "nameLast": "Thomas",
+    "points": 1
+  },
+  {
+    "playerID": "thompju02",
+    "nameFirst": "Justin",
+    "nameLast": "Thompson",
+    "points": 1
+  },
+  {
+    "playerID": "thornma01",
+    "nameFirst": "Matt",
+    "nameLast": "Thornton",
+    "points": 1
+  },
+  {
+    "playerID": "tillmch01",
+    "nameFirst": "Chris",
+    "nameLast": "Tillman",
+    "points": 1
+  },
+  {
+    "playerID": "tobinji01",
+    "nameFirst": "Jim",
+    "nameLast": "Tobin",
+    "points": 1
+  },
+  {
+    "playerID": "trachst01",
+    "nameFirst": "Steve",
+    "nameLast": "Trachsel",
+    "points": 1
+  },
+  {
+    "playerID": "travebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Travers",
+    "points": 1
+  },
+  {
+    "playerID": "treshmi01",
+    "nameFirst": "Mike",
+    "nameLast": "Tresh",
+    "points": 1
+  },
+  {
+    "playerID": "tucketh01",
+    "nameFirst": "Thurman",
+    "nameLast": "Tucker",
+    "points": 1
+  },
+  {
+    "playerID": "turnbde01",
+    "nameFirst": "Derrick",
+    "nameLast": "Turnbow",
+    "points": 1
+  },
+  {
+    "playerID": "turneji01",
+    "nameFirst": "Jim",
+    "nameLast": "Turner",
+    "points": 1
+  },
+  {
+    "playerID": "twitcwa01",
+    "nameFirst": "Wayne",
+    "nameLast": "Twitchell",
+    "points": 1
+  },
+  {
+    "playerID": "ueharko01",
+    "nameFirst": "Koji",
+    "nameLast": "Uehara",
+    "points": 1
+  },
+  {
+    "playerID": "valenjo02",
+    "nameFirst": "John",
+    "nameLast": "Valentin",
+    "points": 1
+  },
+  {
+    "playerID": "vargaja01",
+    "nameFirst": "Jason",
+    "nameLast": "Vargas",
+    "points": 1
+  },
+  {
+    "playerID": "vargaro01",
+    "nameFirst": "Roberto",
+    "nameLast": "Vargas",
+    "points": 1
+  },
+  {
+    "playerID": "vazquja01",
+    "nameFirst": "Javier",
+    "nameLast": "Vazquez",
+    "points": 1
+  },
+  {
+    "playerID": "ventejo01",
+    "nameFirst": "Jonny",
+    "nameLast": "Venters",
+    "points": 1
+  },
+  {
+    "playerID": "virdobi01",
+    "nameFirst": "Bill",
+    "nameLast": "Virdon",
+    "points": 1
+  },
+  {
+    "playerID": "vogelry01",
+    "nameFirst": "Ryan",
+    "nameLast": "Vogelsong",
+    "points": 1
+  },
+  {
+    "playerID": "voisebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Voiselle",
+    "points": 1
+  },
+  {
+    "playerID": "volqued01",
+    "nameFirst": "Edinson",
+    "nameLast": "Volquez",
+    "points": 1
+  },
+  {
+    "playerID": "vosmijo01",
+    "nameFirst": "Joe",
+    "nameLast": "Vosmik",
+    "points": 1
+  },
+  {
+    "playerID": "waitked01",
+    "nameFirst": "Eddie",
+    "nameLast": "Waitkus",
+    "points": 1
+  },
+  {
+    "playerID": "wakefdi01",
+    "nameFirst": "Dick",
+    "nameLast": "Wakefield",
+    "points": 1
+  },
+  {
+    "playerID": "wakefti01",
+    "nameFirst": "Tim",
+    "nameLast": "Wakefield",
+    "points": 1
+  },
+  {
+    "playerID": "waldejo01",
+    "nameFirst": "Jordan",
+    "nameLast": "Walden",
+    "points": 1
+  },
+  {
+    "playerID": "walkbo01",
+    "nameFirst": "Bob",
+    "nameLast": "Walk",
+    "points": 1
+  },
+  {
+    "playerID": "walkebi01",
+    "nameFirst": "Bill",
+    "nameLast": "Walker",
+    "points": 1
+  },
+  {
+    "playerID": "walkege02",
+    "nameFirst": "Gee",
+    "nameLast": "Walker",
+    "points": 1
+  },
+  {
+    "playerID": "walkeho01",
+    "nameFirst": "Hoss",
+    "nameLast": "Walker",
+    "points": 1
+  },
+  {
+    "playerID": "walkeje01",
+    "nameFirst": "Jerry",
+    "nameLast": "Walker",
+    "points": 1
+  },
+  {
+    "playerID": "walkene01",
+    "nameFirst": "Neil",
+    "nameLast": "Walker",
+    "points": 1
+  },
+  {
+    "playerID": "wallsle01",
+    "nameFirst": "Lee",
+    "nameLast": "Walls",
+    "points": 1
+  },
+  {
+    "playerID": "warddu01",
+    "nameFirst": "Duane",
+    "nameLast": "Ward",
+    "points": 1
+  },
+  {
+    "playerID": "weeksri01",
+    "nameFirst": "Rickie",
+    "nameLast": "Weeks",
+    "points": 1
+  },
+  {
+    "playerID": "weisswa01",
+    "nameFirst": "Walt",
+    "nameLast": "Weiss",
+    "points": 1
+  },
+  {
+    "playerID": "welmaro01",
+    "nameFirst": "Roy",
+    "nameLast": "Welmaker",
+    "points": 1
+  },
+  {
+    "playerID": "wertdo01",
+    "nameFirst": "Don",
+    "nameLast": "Wert",
+    "points": 1
+  },
+  {
+    "playerID": "werthja01",
+    "nameFirst": "Jayson",
+    "nameLast": "Werth",
+    "points": 1
+  },
+  {
+    "playerID": "westbja01",
+    "nameFirst": "Jake",
+    "nameLast": "Westbrook",
+    "points": 1
+  },
+  {
+    "playerID": "westlwa01",
+    "nameFirst": "Wally",
+    "nameLast": "Westlake",
+    "points": 1
+  },
+  {
+    "playerID": "westma02",
+    "nameFirst": "Max",
+    "nameLast": "West",
+    "points": 1
+  },
+  {
+    "playerID": "whatlda01",
+    "nameFirst": "David",
+    "nameLast": "Whatley",
+    "points": 1
+  },
+  {
+    "playerID": "whitero02",
+    "nameFirst": "Rondell",
+    "nameLast": "White",
+    "points": 1
+  },
+  {
+    "playerID": "whitesa02",
+    "nameFirst": "Sammy",
+    "nameLast": "White",
+    "points": 1
+  },
+  {
+    "playerID": "whitnpi01",
+    "nameFirst": "Pinky",
+    "nameLast": "Whitney",
+    "points": 1
+  },
+  {
+    "playerID": "whitsed01",
+    "nameFirst": "Ed",
+    "nameLast": "Whitson",
+    "points": 1
+  },
+  {
+    "playerID": "whitter01",
+    "nameFirst": "Ernie",
+    "nameLast": "Whitt",
+    "points": 1
+  },
+  {
+    "playerID": "wiggity01",
+    "nameFirst": "Ty",
+    "nameLast": "Wigginton",
+    "points": 1
+  },
+  {
+    "playerID": "wilkeji01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Wilkes",
+    "points": 1
+  },
+  {
+    "playerID": "willida03",
+    "nameFirst": "Davey",
+    "nameLast": "Williams",
+    "points": 1
+  },
+  {
+    "playerID": "williji05",
+    "nameFirst": "Jim",
+    "nameLast": "Williams",
+    "points": 1
+  },
+  {
+    "playerID": "williji06",
+    "nameFirst": "Jim",
+    "nameLast": "Willis",
+    "points": 1
+  },
+  {
+    "playerID": "willijo03",
+    "nameFirst": "Josh",
+    "nameLast": "Willingham",
+    "points": 1
+  },
+  {
+    "playerID": "willimi02",
+    "nameFirst": "Mitch",
+    "nameLast": "Williams",
+    "points": 1
+  },
+  {
+    "playerID": "willisc01",
+    "nameFirst": "Scott",
+    "nameLast": "Williamson",
+    "points": 1
+  },
+  {
+    "playerID": "willist02",
+    "nameFirst": "Stan",
+    "nameLast": "Williams",
+    "points": 1
+  },
+  {
+    "playerID": "williwo02",
+    "nameFirst": "Woody",
+    "nameLast": "Williams",
+    "points": 1
+  },
+  {
+    "playerID": "wilsoda01",
+    "nameFirst": "Dan",
+    "nameLast": "Wilson",
+    "points": 1
+  },
+  {
+    "playerID": "wilsodo01",
+    "nameFirst": "Don",
+    "nameLast": "Wilson",
+    "points": 1
+  },
+  {
+    "playerID": "wilsofr02",
+    "nameFirst": "Fred",
+    "nameLast": "Wilson",
+    "points": 1
+  },
+  {
+    "playerID": "wilsogl01",
+    "nameFirst": "Glenn",
+    "nameLast": "Wilson",
+    "points": 1
+  },
+  {
+    "playerID": "wilsopr01",
+    "nameFirst": "Preston",
+    "nameLast": "Wilson",
+    "points": 1
+  },
+  {
+    "playerID": "winebo01",
+    "nameFirst": "Bobby",
+    "nameLast": "Wine",
+    "points": 1
+  },
+  {
+    "playerID": "winnra01",
+    "nameFirst": "Randy",
+    "nameLast": "Winn",
+    "points": 1
+  },
+  {
+    "playerID": "wohlema01",
+    "nameFirst": "Mark",
+    "nameLast": "Wohlers",
+    "points": 1
+  },
+  {
+    "playerID": "wolfra02",
+    "nameFirst": "Randy",
+    "nameLast": "Wolf",
+    "points": 1
+  },
+  {
+    "playerID": "womacto01",
+    "nameFirst": "Tony",
+    "nameLast": "Womack",
+    "points": 1
+  },
+  {
+    "playerID": "woodeha01",
+    "nameFirst": "Hal",
+    "nameLast": "Woodeshick",
+    "points": 1
+  },
+  {
+    "playerID": "woodlge01",
+    "nameFirst": "Gene",
+    "nameLast": "Woodling",
+    "points": 1
+  },
+  {
+    "playerID": "woodtr01",
+    "nameFirst": "Travis",
+    "nameLast": "Wood",
+    "points": 1
+  },
+  {
+    "playerID": "wrighcl01",
+    "nameFirst": "Clyde",
+    "nameLast": "Wright",
+    "points": 1
+  },
+  {
+    "playerID": "wrighst01",
+    "nameFirst": "Steven",
+    "nameLast": "Wright",
+    "points": 1
+  },
+  {
+    "playerID": "wyattjo02",
+    "nameFirst": "John",
+    "nameLast": "Wyatt",
+    "points": 1
+  },
+  {
+    "playerID": "wyattra01",
+    "nameFirst": "Ralph",
+    "nameLast": "Wyatt",
+    "points": 1
+  },
+  {
+    "playerID": "wyseha01",
+    "nameFirst": "Hank",
+    "nameLast": "Wyse",
+    "points": 1
+  },
+  {
+    "playerID": "xiquele01",
+    "nameFirst": "Leovigildo",
+    "nameLast": "Xiqu\u00e9s",
+    "points": 1
+  },
+  {
+    "playerID": "yosted01",
+    "nameFirst": "Eddie",
+    "nameLast": "Yost",
+    "points": 1
+  },
+  {
+    "playerID": "youngch03",
+    "nameFirst": "Chris",
+    "nameLast": "Young",
+    "points": 1
+  },
+  {
+    "playerID": "youngch04",
+    "nameFirst": "Chris",
+    "nameLast": "Young",
+    "points": 1
+  },
+  {
+    "playerID": "youngjo02",
+    "nameFirst": "Joel",
+    "nameLast": "Youngblood",
+    "points": 1
+  },
+  {
+    "playerID": "youngma01",
+    "nameFirst": "Matt",
+    "nameLast": "Young",
+    "points": 1
+  },
+  {
+    "playerID": "zachrpa01",
+    "nameFirst": "Pat",
+    "nameLast": "Zachry",
+    "points": 1
+  },
+  {
+    "playerID": "zakfr01",
+    "nameFirst": "Frankie",
+    "nameLast": "Zak",
+    "points": 1
+  },
+  {
+    "playerID": "zarilal01",
+    "nameFirst": "Al",
+    "nameLast": "Zarilla",
+    "points": 1
+  },
+  {
+    "playerID": "zernigu01",
+    "nameFirst": "Gus",
+    "nameLast": "Zernial",
+    "points": 1
+  },
+  {
+    "playerID": "zimmedo01",
+    "nameFirst": "Don",
+    "nameLast": "Zimmer",
+    "points": 1
+  },
+  {
+    "playerID": "zimmeje02",
+    "nameFirst": "Jeff",
+    "nameLast": "Zimmerman",
+    "points": 1
+  }
+]

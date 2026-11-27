@@ -2,6 +2,7 @@ import type { SQLiteDatabase } from "expo-sqlite";
 
 import hofFreeTeams from "@/metadata/hof-free-teams.json";
 import managerFreeTeams from "@/metadata/manager-free-teams.json";
+import awardsStartTeams from "@/metadata/awards-start-teams.json";
 
 import type { TargetLookup } from "./target-lookups";
 
@@ -72,12 +73,6 @@ type TeamPoolEntry = {
   name: string;
 };
 
-type TeamRow = {
-  teamID: string;
-  yearID: number;
-  name: string;
-};
-
 // ---------------------------------------------------------------------------
 // Helpers
 // ---------------------------------------------------------------------------
@@ -98,29 +93,6 @@ function getJsonPool(pool: TeamPoolEntry[], mode: GameMode): StartingTeam[] {
     .map((t) => ({ teamID: t.teamID, yearID: t.yearID, teamName: t.name }));
 }
 
-// Teams with exactly one player selected to the 2025 All-Star Game. That
-// player is the "freebie": every team has at least two career All-Stars.
-const ONE_ALLSTAR_TEAMS_QUERY = `
-SELECT t.teamID, t.yearID, t.name
-FROM Teams t
-JOIN AllstarFull a ON a.teamID = t.teamID AND a.yearID = t.yearID
-WHERE t.yearID = ?
-GROUP BY t.teamID
-HAVING COUNT(DISTINCT a.playerID) = 1
-`;
-
-async function getAllStarPool(db: SQLiteDatabase): Promise<StartingTeam[]> {
-  const teams = await db.getAllAsync<TeamRow>(ONE_ALLSTAR_TEAMS_QUERY, [2025]);
-  if (teams.length === 0) {
-    throw new Error("No 2025 teams found with exactly 1 All-Star");
-  }
-  return teams.map((t) => ({
-    teamID: t.teamID,
-    yearID: t.yearID,
-    teamName: t.name,
-  }));
-}
-
 // ---------------------------------------------------------------------------
 // Public API
 // ---------------------------------------------------------------------------
@@ -135,8 +107,8 @@ export async function getEligibleTeams(
       return getJsonPool(hofFreeTeams as TeamPoolEntry[], mode);
     case "manager-free-teams":
       return getJsonPool(managerFreeTeams as TeamPoolEntry[], mode);
-    case "one-allstar-2025-teams":
-      return getAllStarPool(db);
+    case "awards-start-teams":
+      return getJsonPool(awardsStartTeams as TeamPoolEntry[], mode);
     default:
       throw new Error(`Unknown starting pool: ${mode.start.pool}`);
   }
