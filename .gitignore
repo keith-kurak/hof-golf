@@ -55,3 +55,5 @@ app-example
 .e2e/failures/
 .e2e/logs/
 .e2e/videos/
+# Agent PR test (.eas/agents/pr-test)
+agent-output/
