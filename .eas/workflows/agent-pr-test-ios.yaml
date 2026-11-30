@@ -81,7 +81,7 @@ jobs:
         1. Read the PR's diff in a sandbox. Create one sandbox: appId above, LINUX, MEDIUM, project source gitRef ${{ github.event.pull_request.head.sha || github.sha }}, maximum duration 5 minutes. With the sandbox exec tool run `git fetch --unshallow origin; git fetch origin main; git diff FETCH_HEAD...HEAD`. Then stop the sandbox.
            Pick one to three things a user can see that the PR changes. If the PR changes no app code, test that the app opens and each tab (Home, History, Browse) shows content.
         2. Start one iOS Simulator session with simulator_start: appId and build above, platform IOS, name "Agent PR test", maxDurationMinutes 10. Wait with simulator_get until it is IN_PROGRESS.
-        3. Test each thing as a user would, with the automation_* tools: find elements with automation_find_view, then tap, scroll, and type. The app starts on the Home tab, "Choose a game...". Take a screenshot with automation_take_screenshot after each important step.
+        3. Test each thing as a user would, with the automation_* tools: find elements with automation_find_view, then tap, scroll, and type. The app starts on the Home tab, "Choose a game...". Take a screenshot with automation_take_screenshot after each important step. Give each tap and screenshot a short note: reviewers see it in the session timeline.
         4. Stop the session with simulator_stop. Another job publishes the evidence page from it.
 
         Your final message is the report. Its first line must be "PASS: <one sentence>" or "FAIL: <one sentence>". Then, for each thing you tested, what you did, what you expected, and what you saw. If you could not test something, say so, and do not call it a pass.
@@ -126,12 +126,10 @@ jobs:
             const report = msgs.filter((m) => m.startsWith('Agent: ')).pop()?.slice(7).trim() ?? '';
             const ok = /^(PASS|FAIL)\b/.test(report);
             fs.writeFileSync('evidence/verdict.md', ok ? report + '\n' : `INCONCLUSIVE: the agent did not report a verdict.\n\n${report}\n`);
-            // The result that follows the simulator_start call has the session ID.
-            const start = msgs.findIndex((m) => m.startsWith('Tool call: mcp__expo__simulator_start'));
-            const result = msgs.slice(start + 1).find((m) => m.startsWith('Tool result: '));
-            let session = '';
-            try { const r = JSON.parse(result.slice(13)); session = r.simulatorSessionId ?? r.id ?? ''; } catch {}
-            console.log(start >= 0 ? session : '');
+            // The first result with a simulatorSessionId is the simulator_start result.
+            // (Do not take the next result after the call: results can arrive out of order.)
+            const session = msgs.join('\n').match(/"simulatorSessionId"\s*:\s*"([^"]+)"/);
+            console.log(session ? session[1] : '');
           })();
           EOF
           echo "Session: $(cat evidence/session-id)"
@@ -144,7 +142,7 @@ jobs:
           rm evidence/session-id
           npx --yes eas-simulator-evidence@latest run evidence --session "$SESSION_ID" --screenshots \
             --subject "PR #$PR" --verdict-file evidence/verdict.md --build-id "$BUILD_ID" \
-            --agent Claude --deploy-alias "pr-$PR"
+            --agent Claude --deploy-alias "pr-$PR" --url "https://hofgolf--pr-$PR.expo.app"
 
   comment:
     name: Comment on PR
