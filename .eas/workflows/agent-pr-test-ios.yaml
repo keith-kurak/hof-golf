@@ -68,8 +68,11 @@ jobs:
       prompt: |
         Test pull request ${{ github.event.pull_request.html_url || 'none (manual run)' }} at commit ${{ github.event.pull_request.head.sha || github.sha }} on a remote iOS Simulator.
 
+        This runs in CI. No person reads your messages until the end, so do not ask questions: use the values here.
+
         You have no local shell. Run every command below in one Expo sandbox. This is approved: the job sets the usage limits.
-        - Create one sandbox with the Expo tools: operating system LINUX, resource class MEDIUM, project source gitRef ${{ github.event.pull_request.head.sha || github.sha }}, maximum duration 25 minutes. Wait until it is ready.
+        - Expo project: appId ${{ app.id }} (@${{ account.name }}/${{ app.slug }}).
+        - Create one sandbox with the Expo tools: appId ${{ app.id }}, operating system LINUX, resource class MEDIUM, project source gitRef ${{ github.event.pull_request.head.sha || github.sha }}, maximum duration 25 minutes. Wait until it is ready.
         - Run each command with the sandbox exec tool, from the project directory. Write files there with shell commands.
         - Do not use the automation_* or simulator_* tools. Use the commands below.
         - If the sandbox cannot run a command (for example, no Expo login for eas-cli), report the exact error and stop.
