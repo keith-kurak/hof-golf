@@ -100,49 +100,10 @@ jobs:
       # eas-simulator-evidence reads the app config, which loads config plugins
       - uses: eas/install_node_modules
 
-      # The agent job has no text outputs. Read its final message (the report)
-      # and its simulator session ID from the agent run's log.
-      - name: Read the agent's report and session
-        run: |
-          mkdir -p evidence
-          node > evidence/session-id <<'EOF'
-          const zlib = require('zlib'), fs = require('fs');
-          (async () => {
-            const res = await fetch('https://api.expo.dev/graphql', {
-              method: 'POST',
-              headers: { 'content-type': 'application/json', authorization: `Bearer ${process.env.EXPO_TOKEN}` },
-              body: JSON.stringify({
-                query: 'query($id: ID!) { agentRuns { byId(agentRunId: $id) { turtleJobRun { logFileUrls } } } }',
-                variables: { id: process.env.AGENT_RUN_ID },
-              }),
-            });
-            const urls = (await res.json()).data.agentRuns.byId.turtleJobRun.logFileUrls;
-            let text = '';
-            for (const url of urls) {
-              const buf = Buffer.from(await (await fetch(url)).arrayBuffer());
-              try { text += zlib.brotliDecompressSync(buf).toString(); } catch { text += buf.toString(); }
-            }
-            const msgs = text.split('\n').map((l) => { try { return JSON.parse(l).msg ?? ''; } catch { return ''; } });
-            const report = msgs.filter((m) => m.startsWith('Agent: ')).pop()?.slice(7).trim() ?? '';
-            const ok = /^(PASS|FAIL)\b/.test(report);
-            fs.writeFileSync('evidence/verdict.md', ok ? report + '\n' : `INCONCLUSIVE: the agent did not report a verdict.\n\n${report}\n`);
-            // The first result with a simulatorSessionId is the simulator_start result.
-            // (Do not take the next result after the call: results can arrive out of order.)
-            const session = msgs.join('\n').match(/"simulatorSessionId"\s*:\s*"([^"]+)"/);
-            console.log(session ? session[1] : '');
-          })();
-          EOF
-          echo "Session: $(cat evidence/session-id)"
-          head -n 1 evidence/verdict.md
-
+      # The agent job has no text outputs. The script reads the agent's report
+      # and simulator session ID from the agent run's log, then publishes the page.
       - name: Publish the evidence page
-        run: |
-          SESSION_ID=$(cat evidence/session-id)
-          [ -n "$SESSION_ID" ] || { echo 'The agent started no simulator session.'; exit 1; }
-          rm evidence/session-id
-          npx --yes eas-simulator-evidence@latest run evidence --session "$SESSION_ID" --screenshots \
-            --subject "PR #$PR" --verdict-file evidence/verdict.md --build-id "$BUILD_ID" \
-            --agent Claude --deploy-alias "pr-$PR" --url "https://hofgolf--pr-$PR.expo.app"
+        run: node .eas/scripts/publish-agent-evidence.mjs
 
   comment:
     name: Comment on PR
