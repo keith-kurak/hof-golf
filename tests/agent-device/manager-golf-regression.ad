@@ -7,136 +7,145 @@
 # Elements are found by testID, so stats in row labels do not matter. The
 # scripts scroll to rows instead of typing in search fields. Before a scroll,
 # they wait for the data to load: roster-<year>-<team> on the team screen,
-# the season row on the player page (<batting|pitching>-season-<year>-<team>).
+# the first season row on the player page (<batting|pitching>-season-<year>-<team>).
 # After a scroll, they wait for the list to stop moving: on iOS, a tap while
 # the list still moves only stops the scroll.
 #
 #   agent-device replay tests/agent-device/manager-golf-regression.ad --platform ios \
 #     -e APP=com.keithkurak.hofgolf.preview --timeout 900000
 #
-# Route and expected points are generated from the Lahman database. Final score: 53.
+# Route and expected points are generated from the Lahman database. Final score: 58.
 
 open ${APP}
 wait text "Choose a game" 30000
 
-# Start Manager Golf on the 2025 New York Yankees, untimed
+# Start Manager Golf on the 1955 Philadelphia Phillies, untimed
 press 'id="mode-manager-golf-2026"'
 press 'id="start-choose"'
 press 'id="select-team"'
-scroll down 0.8 --until 'id="pick-team-2025-NYA"' --max-passes 80
+scroll down 0.8 --until 'id="pick-team-1955-PHI"' --max-passes 80
 wait stable 500 10000
-press 'id="pick-team-2025-NYA"'
+press 'id="pick-team-1955-PHI"'
 # The picker sheet has closed when the mode screen shows the team
-wait text "2025 New York Yankees" 20000
+wait text "1955 Philadelphia Phillies" 20000
 press 'id="timer-untimed"'
 press 'id="play"'
 wait text "Rd 1/9, 0 pts" 20000
-wait 'id="roster-2025-NYA"' 20000
+wait 'id="roster-1955-PHI"' 20000
 
-# Carlos Carrasco -> 2010 Cleveland Indians: 2 pts
-scroll down 0.8 --until 'id="player-carraca01"' --max-passes 40
+# Murry Dickson -> 1956 St. Louis Cardinals: 9 pts
+scroll down 0.8 --until 'id="player-dicksmu01"' --max-passes 40
 wait stable 500 10000
-press 'id="player-carraca01"'
-wait 'id="pitching-season-2010-CLE"' 20000
-scroll down 0.8 --until 'id="pitching-season-2010-CLE"' --max-passes 40
+press 'id="player-dicksmu01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1939-SLN"' 20000
+scroll down 0.8 --until 'id="pitching-season-1956-SLN"' --max-passes 40
 wait stable 500 10000
-press 'id="pitching-season-2010-CLE"'
-wait text "Rd 2/9, 2 pts" 20000
-wait 'id="roster-2010-CLE"' 20000
+press 'id="pitching-season-1956-SLN"'
+wait text "Rd 2/9, 9 pts" 20000
+wait 'id="roster-1956-SLN"' 20000
 
-# Justin Masterson -> 2008 Boston Red Sox: 6 pts
-scroll down 0.8 --until 'id="player-masteju01"' --max-passes 40
-wait stable 500 10000
-press 'id="player-masteju01"'
-wait 'id="pitching-season-2008-BOS"' 20000
-scroll down 0.8 --until 'id="pitching-season-2008-BOS"' --max-passes 40
-wait stable 500 10000
-press 'id="pitching-season-2008-BOS"'
-wait text "Rd 3/9, 6 pts" 20000
-wait 'id="roster-2008-BOS"' 20000
-
-# Manny Ramirez -> 1995 Cleveland Indians: 11 pts
-scroll down 0.8 --until 'id="player-ramirma02"' --max-passes 40
-wait stable 500 10000
-press 'id="player-ramirma02"'
-wait 'id="batting-season-1995-CLE"' 20000
-scroll down 0.8 --until 'id="batting-season-1995-CLE"' --max-passes 40
-wait stable 500 10000
-press 'id="batting-season-1995-CLE"'
-wait text "Rd 4/9, 11 pts" 20000
-wait 'id="roster-1995-CLE"' 20000
-
-# Dave Winfield -> 1982 New York Yankees: 18 pts
-scroll down 0.8 --until 'id="player-winfida01"' --max-passes 40
-wait stable 500 10000
-press 'id="player-winfida01"'
-wait 'id="batting-season-1982-NYA"' 20000
-scroll down 0.8 --until 'id="batting-season-1982-NYA"' --max-passes 40
-wait stable 500 10000
-press 'id="batting-season-1982-NYA"'
-wait text "Rd 5/9, 18 pts" 20000
-wait 'id="roster-1982-NYA"' 20000
-
-# Barry Foote -> 1977 Montreal Expos: 24 pts
-scroll down 0.8 --until 'id="player-footeba01"' --max-passes 40
-wait stable 500 10000
-press 'id="player-footeba01"'
-wait 'id="batting-season-1977-MON"' 20000
-scroll down 0.8 --until 'id="batting-season-1977-MON"' --max-passes 40
-wait stable 500 10000
-press 'id="batting-season-1977-MON"'
-wait text "Rd 6/9, 24 pts" 20000
-wait 'id="roster-1977-MON"' 20000
-
-# Tony Perez -> 1964 Cincinnati Reds: 30 pts
-scroll down 0.8 --until 'id="player-perezto01"' --max-passes 40
-wait stable 500 10000
-press 'id="player-perezto01"'
-wait 'id="batting-season-1964-CIN"' 20000
-scroll down 0.8 --until 'id="batting-season-1964-CIN"' --max-passes 40
-wait stable 500 10000
-press 'id="batting-season-1964-CIN"'
-wait text "Rd 7/9, 30 pts" 20000
-wait 'id="roster-1964-CIN"' 20000
-
-# Joey Jay -> 1959 Milwaukee Braves: 38 pts
-scroll down 0.8 --until 'id="player-jayjo01"' --max-passes 40
-wait stable 500 10000
-press 'id="player-jayjo01"'
-wait 'id="pitching-season-1959-ML1"' 20000
-scroll down 0.8 --until 'id="pitching-season-1959-ML1"' --max-passes 40
-wait stable 500 10000
-press 'id="pitching-season-1959-ML1"'
-wait text "Rd 8/9, 38 pts" 20000
-wait 'id="roster-1959-ML1"' 20000
-
-# Red Schoendienst -> 1956 St. Louis Cardinals: 46 pts
+# Red Schoendienst -> 1959 Milwaukee Braves: 16 pts
 scroll down 0.8 --until 'id="player-schoere01"' --max-passes 40
 wait stable 500 10000
 press 'id="player-schoere01"'
-wait 'id="batting-season-1956-SLN"' 20000
-scroll down 0.8 --until 'id="batting-season-1956-SLN"' --max-passes 40
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1945-SLN"' 20000
+scroll down 0.8 --until 'id="batting-season-1959-ML1"' --max-passes 40
 wait stable 500 10000
-press 'id="batting-season-1956-SLN"'
-wait text "Rd 9/9, 46 pts" 20000
-wait 'id="roster-1956-SLN"' 20000
+press 'id="batting-season-1959-ML1"'
+wait text "Rd 3/9, 16 pts" 20000
+wait 'id="roster-1959-ML1"' 20000
 
-# Wally Moon -> 1959 Los Angeles Dodgers: 53 pts
-scroll down 0.8 --until 'id="player-moonwa01"' --max-passes 40
+# Joey Jay -> 1964 Cincinnati Reds: 23 pts
+scroll down 0.8 --until 'id="player-jayjo01"' --max-passes 40
 wait stable 500 10000
-press 'id="player-moonwa01"'
-wait 'id="batting-season-1959-LAN"' 20000
-scroll down 0.8 --until 'id="batting-season-1959-LAN"' --max-passes 40
+press 'id="player-jayjo01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1953-ML1"' 20000
+scroll down 0.8 --until 'id="pitching-season-1964-CIN"' --max-passes 40
 wait stable 500 10000
-press 'id="batting-season-1959-LAN"'
-wait text "Rd 9/9, 53 pts" 20000
+press 'id="pitching-season-1964-CIN"'
+wait text "Rd 4/9, 23 pts" 20000
+wait 'id="roster-1964-CIN"' 20000
+
+# Pete Rose -> 1979 Philadelphia Phillies: 28 pts
+scroll down 0.8 --until 'id="player-rosepe01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-rosepe01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1963-CIN"' 20000
+scroll down 0.8 --until 'id="batting-season-1979-PHI"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1979-PHI"'
+wait text "Rd 5/9, 28 pts" 20000
+wait 'id="roster-1979-PHI"' 20000
+
+# Jim Kaat -> 1961 Minnesota Twins: 33 pts
+scroll down 0.8 --until 'id="player-kaatji01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-kaatji01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1959-WS1"' 20000
+scroll down 0.8 --until 'id="pitching-season-1961-MIN"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-1961-MIN"'
+wait text "Rd 6/9, 33 pts" 20000
+wait 'id="roster-1961-MIN"' 20000
+
+# Danny McDevitt -> 1959 Los Angeles Dodgers: 40 pts
+scroll down 0.8 --until 'id="player-mcdevda01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-mcdevda01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="pitching-season-1957-BRO"' 20000
+scroll down 0.8 --until 'id="pitching-season-1959-LAN"' --max-passes 40
+wait stable 500 10000
+press 'id="pitching-season-1959-LAN"'
+wait text "Rd 7/9, 40 pts" 20000
 wait 'id="roster-1959-LAN"' 20000
+
+# Tommy Davis -> 1976 Kansas City Royals: 45 pts
+scroll down 0.8 --until 'id="player-davisto02"' --max-passes 40
+wait stable 500 10000
+press 'id="player-davisto02"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1959-LAN"' 20000
+scroll down 0.8 --until 'id="batting-season-1976-KCA"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1976-KCA"'
+wait text "Rd 8/9, 45 pts" 20000
+wait 'id="roster-1976-KCA"' 20000
+
+# John Mayberry -> 1982 New York Yankees: 52 pts
+scroll down 0.8 --until 'id="player-maybejo01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-maybejo01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1968-HOU"' 20000
+scroll down 0.8 --until 'id="batting-season-1982-NYA"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1982-NYA"'
+wait text "Rd 9/9, 52 pts" 20000
+wait 'id="roster-1982-NYA"' 20000
+
+# Rodney Scott -> 1980 Montreal Expos: 58 pts
+scroll down 0.8 --until 'id="player-scottro01"' --max-passes 40
+wait stable 500 10000
+press 'id="player-scottro01"'
+# The first season row shows when the player's stats have loaded
+wait 'id="batting-season-1975-KCA"' 20000
+scroll down 0.8 --until 'id="batting-season-1980-MON"' --max-passes 40
+wait stable 500 10000
+press 'id="batting-season-1980-MON"'
+wait text "Rd 9/9, 58 pts" 20000
+wait 'id="roster-1980-MON"' 20000
 
 # The last pick ends the game
 wait text "Game complete!"
 press 'id="game-complete-continue"'
 wait 'id="final-score"' 20000
-is text 'id="final-score"' 53
+is text 'id="final-score"' 58
 
 # Back to the start screen
 press 'id="game-complete-done"'

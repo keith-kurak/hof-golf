@@ -227,11 +227,10 @@ export default function PlayerDetailScreen() {
     if (!canPick) return true;
     // Can't navigate to the current team
     if (row.teamID === currentTeamID) return true;
-    // Enforce the mode's pick year range (allow non-MLB leagues like negro leagues)
+    // Enforce the mode's pick year range in every league (Negro leagues too)
     if (gameMode?.picks && row.yearID != null) {
       const [minYear, maxYear] = gameMode.picks.yearRange;
-      const isMlb = row.lgID === "AL" || row.lgID === "NL";
-      if (isMlb && (row.yearID < minYear || row.yearID > maxYear)) return true;
+      if (row.yearID < minYear || row.yearID > maxYear) return true;
     }
     return false;
   };
@@ -299,16 +298,16 @@ export default function PlayerDetailScreen() {
     });
   };
 
-  const renderStatSection = (
+  const renderStatSection = <T,>(
     title: string,
     expanded: boolean,
     onToggle: () => void,
-    columns: readonly StatColumn<unknown>[],
+    columns: StatColumn<T>[],
     rows: RowData[],
   ) => {
     if (rows.length === 0) return null;
 
-    const statHeaders = columnHeaders(columns as StatColumn<unknown>[]);
+    const statHeaders = columnHeaders(columns);
     const statsWidth = columns.length * STAT_COL_WIDTH;
     const statStyle = expanded ? styles.statColFixed : styles.statCol;
     // Fitted mode: each column's share of the width follows its widest

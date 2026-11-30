@@ -1,6 +1,6 @@
 # HOF Golf
 
-A baseball trivia game played over 9 rounds. Jump from roster to roster through shared players, and collect Hall of Famers, All-Stars, or future managers on the teams you land on.
+A baseball trivia game played over 9 rounds. Jump from roster to roster through shared players, and collect Hall of Famers, award winners who never made the Hall, or future managers on the teams you land on.
 
 ## Start the dev server
 
@@ -17,7 +17,7 @@ npx eas-cli@latest workflow:run .eas/workflows/dev-builds.yaml
 
 ## Features
 
-- Three modes: HOF, All-Star, Manager Golf
+- Three modes: HOF, Awards, Manager Golf
 - Random or chosen starting team
 - Timed or untimed rounds
 - Resume a game in progress

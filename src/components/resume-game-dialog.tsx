@@ -10,7 +10,9 @@ import gameModes from "@/metadata/game-modes.json";
 import { abandonGame, currentRound$, game$ } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
 
-const activeModes = (gameModes as GameMode[]).filter((m) => m.active);
+// All modes, not only active ones: a game in progress can be from a mode
+// that has been retired since.
+const allModes = gameModes as GameMode[];
 
 type Props = {
   visible: boolean;
@@ -30,7 +32,7 @@ export function ResumeGameDialog({ visible }: Props) {
     return null;
   }
 
-  const mode = activeModes.find((m) => m.id === active.modeId);
+  const mode = allModes.find((m) => m.id === active.modeId);
   const currentRound = active.rounds[active.rounds.length - 1];
   const totalRounds = mode?.rounds ?? 0;
   // After the last pick the game is at the end of the last round, not a new

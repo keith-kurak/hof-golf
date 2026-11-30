@@ -21,9 +21,10 @@ import { useRoundTimer } from "@/hooks/use-round-timer";
 import { useTheme } from "@/hooks/use-theme";
 import gameModes from "@/metadata/game-modes.json";
 import twoWayPlayers from "@/metadata/two-way-players.json";
-import { endGame, game$ } from "@/store/game-store";
+import { endGame, game$, isPenalty } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
 import { divisionName } from "@/util/divisions";
+import { formatPoints } from "@/util/points";
 import { formatAvg, formatEra, formatIP, statVal } from "@/util/stats";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -288,6 +289,10 @@ function isBatterSection(title: string) {
 // ---------------------------------------------------------------------------
 
 export default function TeamRosterScreen() {
+  // The game store changes the active game in place (a pick pushes onto the
+  // same rounds array), so values that the React Compiler caches on `active`
+  // go stale and the screen does not follow the new round.
+  "use no memo";
   const {
     teamID: teamIDParam,
     teamName,
@@ -393,23 +398,20 @@ export default function TeamRosterScreen() {
   // Build target sets for highlighting
   const isActiveGame = active && active.rounds && !active.finished;
   const currentRound = isActiveGame ? (active.rounds?.at(-1) ?? null) : null;
-  const targetIDs = useMemo(() => {
-    if (!currentRound?.targetsFound) return new Set<string>();
-    return new Set(currentRound.targetsFound.map((t) => t.playerID));
-  }, [currentRound?.targetsFound]);
-  // The store pushes rounds onto the same array, so the memo also keys on
-  // the round count.
+  const targetIDs = new Set(
+    (currentRound?.targetsFound ?? []).map((t) => t.playerID),
+  );
   const roundCount = active?.rounds?.length ?? 0;
-  const seenBeforeIDs = useMemo(() => {
-    const seen = new Set<string>();
-    if (!isActiveGame) return seen;
+  const seenBeforeIDs = new Set<string>();
+  if (isActiveGame) {
     // Targets collected in earlier rounds. A timed-out round collects nothing.
     for (const round of active.rounds.slice(0, roundCount - 1)) {
       if (round.timedOut) continue;
-      for (const t of round.targetsFound) seen.add(t.playerID);
+      for (const t of round.targetsFound) {
+        if (!isPenalty(t)) seenBeforeIDs.add(t.playerID);
+      }
     }
-    return seen;
-  }, [isActiveGame, active?.rounds, roundCount]);
+  }
 
   const isNewTarget = (playerID: string) =>
     targetIDs.has(playerID) && !seenBeforeIDs.has(playerID);
@@ -417,18 +419,18 @@ export default function TeamRosterScreen() {
     targetIDs.has(playerID) && seenBeforeIDs.has(playerID);
 
   // Points lookup for badges
-  const targetPoints = useMemo(() => {
-    if (!currentRound?.targetsFound) return new Map<string, number>();
-    return new Map(
-      currentRound.targetsFound.map((t) => [t.playerID, t.points]),
-    );
-  }, [currentRound?.targetsFound]);
+  const targetPoints = new Map(
+    (currentRound?.targetsFound ?? []).map((t) => [t.playerID, t.points]),
+  );
 
   // Build game status bar hint with player names
-  const gameHint = useMemo(() => {
+  const buildGameHint = () => {
     if (!isActiveGame) return "";
 
-    const allTargets = currentRound?.targetsFound ?? [];
+    // Penalties first: the hint is cut at 3 lines
+    const allTargets = [...(currentRound?.targetsFound ?? [])].sort(
+      (a, b) => Number(isPenalty(b)) - Number(isPenalty(a)),
+    );
 
     if (isFinalRound) {
       const pts = currentRound?.pointsEarned ?? 0;
@@ -436,12 +438,13 @@ export default function TeamRosterScreen() {
         const names = allTargets.map((t) =>
           seenBeforeIDs.has(t.playerID)
             ? `${t.name} (+0)`
-            : `${t.name} +${t.points}`,
+            : `${t.name} ${formatPoints(t.points)}`,
         );
         return (
           <>
-            <Text style={hintStyles.action}>
-              +{pts} pts.{" "}
+            {/* The roster badges show every target: keep the bar short */}
+            <Text style={hintStyles.action} numberOfLines={3}>
+              {formatPoints(pts)} pts.{" "}
               <Text style={hintStyles.names}>({names.join(", ")})</Text>
             </Text>
             <Text style={hintStyles.action}>Game complete!</Text>
@@ -458,12 +461,13 @@ export default function TeamRosterScreen() {
       const names = allTargets.map((t) =>
         seenBeforeIDs.has(t.playerID)
           ? `${t.name} (+0)`
-          : `${t.name} +${t.points}`,
+          : `${t.name} ${formatPoints(t.points)}`,
       );
       return (
         <>
-          <Text style={hintStyles.action}>
-            +{currentRound?.pointsEarned ?? 0} pts.{" "}
+          {/* The roster badges show every target: keep the bar short */}
+          <Text style={hintStyles.action} numberOfLines={3}>
+            {formatPoints(currentRound?.pointsEarned ?? 0)} pts.{" "}
             <Text style={hintStyles.names}>({names.join(", ")})</Text>
           </Text>
           <Text style={hintStyles.action}>Pick your next player</Text>
@@ -471,14 +475,8 @@ export default function TeamRosterScreen() {
       );
     }
     return "No targets on this roster. Pick a player.";
-  }, [
-    isActiveGame,
-    isFinalRound,
-    isTimed,
-    timeLeft,
-    currentRound,
-    seenBeforeIDs,
-  ]);
+  };
+  const gameHint = buildGameHint();
 
   const timerTrailing =
     isTimed && isActiveGame && !isFinalRound ? (
@@ -567,6 +565,8 @@ export default function TeamRosterScreen() {
           const newTarget = isNewTarget(item.playerID);
           const seenTarget = isSeenTarget(item.playerID);
           const pts = targetPoints.get(item.playerID);
+          // A penalty (negative points) is never "seen": it counts every time
+          const penaltyTarget = pts != null && pts < 0;
           const isBatter = isBatterSection(section.title);
           const b = item as Batter;
           const p = item as Pitcher;
@@ -585,11 +585,13 @@ export default function TeamRosterScreen() {
                 statVal(p.SO),
                 statVal(p.SV),
               ];
-          const accent = newTarget
-            ? theme.success
-            : seenTarget
-              ? theme.warning
-              : undefined;
+          const accent = penaltyTarget
+            ? theme.danger
+            : newTarget
+              ? theme.success
+              : seenTarget
+                ? theme.warning
+                : undefined;
           return (
             <GroupedRow
               testID={`player-${item.playerID}`}
@@ -598,7 +600,8 @@ export default function TeamRosterScreen() {
               onPress={() => navigateToPlayer(item.playerID, name)}
               style={[
                 styles.playerRow,
-                newTarget && { backgroundColor: theme.successMuted },
+                penaltyTarget && { backgroundColor: theme.dangerMuted },
+                newTarget && !penaltyTarget && { backgroundColor: theme.successMuted },
                 seenTarget && { backgroundColor: theme.warningMuted },
               ]}
               separatorInset={Spacing.three + POS_WIDTH}
@@ -630,7 +633,7 @@ export default function TeamRosterScreen() {
                     ]}
                   >
                     <Text style={styles.pointsBadgeText}>
-                      +{seenTarget ? 0 : pts}
+                      {formatPoints(seenTarget ? 0 : pts)}
                     </Text>
                   </View>
                 )}

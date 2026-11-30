@@ -1,5 +1,6 @@
 import hallOfFamers from "@/metadata/hall-of-famers.json";
 import allStars from "@/metadata/all-stars.json";
+import awardWinners from "@/metadata/award-winners.json";
 import managersWhoPlayed from "@/metadata/managers-who-played.json";
 
 // ---------------------------------------------------------------------------
@@ -22,6 +23,11 @@ type AllStarEntry = {
   allStarSelections: number;
 };
 
+type AwardWinnerEntry = {
+  playerID: string;
+  points: number;
+};
+
 type ManagerEntry = {
   playerID: string;
 };
@@ -33,6 +39,14 @@ type ManagerEntry = {
 let hofLookup: TargetLookup | null = null;
 let allStarLookup: TargetLookup | null = null;
 let managerLookup: TargetLookup | null = null;
+let awardsLookup: TargetLookup | null = null;
+
+/**
+ * Points for each Hall of Famer on an Awards Golf roster. The penalty counts
+ * on every landing. lahman/awards-golf.py uses the same value (HOF_PENALTY)
+ * to choose the starting teams.
+ */
+export const AWARDS_HOF_PENALTY = -20;
 
 export function buildHofLookup(): TargetLookup {
   if (hofLookup) return hofLookup;
@@ -99,6 +113,25 @@ export function buildManagerLookup(): TargetLookup {
   return managerLookup;
 }
 
+// Award winners who are not Hall of Famers score their award points
+// (award-winners.json, capped). Hall of Famers score AWARDS_HOF_PENALTY.
+export function buildAwardsLookup(): TargetLookup {
+  if (awardsLookup) return awardsLookup;
+
+  const hof = buildHofLookup();
+  const map = new Map<string, number>();
+  for (const entry of awardWinners as AwardWinnerEntry[]) {
+    map.set(entry.playerID, entry.points);
+  }
+
+  awardsLookup = {
+    has: (id) => hof.has(id) || map.has(id),
+    pointsFor: (id) => (hof.has(id) ? AWARDS_HOF_PENALTY : (map.get(id) ?? 0)),
+    label: "Award winner",
+  };
+  return awardsLookup;
+}
+
 // ---------------------------------------------------------------------------
 // Mode → lookup resolver
 // ---------------------------------------------------------------------------
@@ -111,6 +144,8 @@ export function getLookupForMode(scoringType: string): TargetLookup {
       return buildAllStarLookup();
     case "manager":
       return buildManagerLookup();
+    case "awards":
+      return buildAwardsLookup();
     default:
       throw new Error(`Unknown scoring type: ${scoringType}`);
   }

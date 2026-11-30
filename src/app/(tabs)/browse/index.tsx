@@ -76,15 +76,21 @@ export default function BrowseScreen() {
     });
   }, [db, year]);
 
+  const trimmedQuery = query.trim();
   useEffect(() => {
-    if (query.trim().length === 0) {
-      setResults([]);
-      return;
-    }
-    db.getAllAsync<PlayerResult>(SEARCH_QUERY, [`%${query.trim()}%`]).then(
-      setResults,
+    if (trimmedQuery.length === 0) return;
+    let cancelled = false;
+    db.getAllAsync<PlayerResult>(SEARCH_QUERY, [`%${trimmedQuery}%`]).then(
+      (rows) => {
+        if (!cancelled) setResults(rows);
+      },
     );
-  }, [db, query]);
+    return () => {
+      cancelled = true;
+    };
+  }, [db, trimmedQuery]);
+  // An empty query shows no results
+  const shownResults = trimmedQuery.length > 0 ? results : [];
 
   const searching = focused || query.length > 0;
 
@@ -105,7 +111,7 @@ export default function BrowseScreen() {
 
       {searching ? (
         <FlatList
-          data={results}
+          data={shownResults}
           contentInsetAdjustmentBehavior="automatic"
           keyExtractor={(item) => item.playerID}
           keyboardShouldPersistTaps="handled"
@@ -124,7 +130,7 @@ export default function BrowseScreen() {
           renderItem={({ item, index }) => (
             <GroupedRow
               index={index}
-              count={results.length}
+              count={shownResults.length}
               chevron
               onPress={() =>
                 router.push({

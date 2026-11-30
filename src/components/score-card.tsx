@@ -1,6 +1,7 @@
 import { Image } from "expo-image";
 import { StyleSheet, Text, View } from "react-native";
 
+import { Colors } from "@/constants/theme";
 import gameModes from "@/metadata/game-modes.json";
 import type { SavedGame } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
@@ -95,7 +96,11 @@ export function ScoreCard({ game }: { game: SavedGame }) {
           {holes.map((h, i) => (
             <View key={i} style={styles.cell}>
               <Text
-                style={[styles.cellText, h.points > 0 && styles.cellScored]}
+                style={[
+                  styles.cellText,
+                  h.points > 0 && styles.cellScored,
+                  h.points < 0 && styles.cellLost,
+                ]}
               >
                 {h.points}
               </Text>
@@ -241,6 +246,10 @@ const styles = StyleSheet.create({
   },
   cellScored: {
     color: INK,
+    fontWeight: "800",
+  },
+  cellLost: {
+    color: Colors.light.danger,
     fontWeight: "800",
   },
   totalCell: {

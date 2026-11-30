@@ -28,6 +28,7 @@ export const Colors = {
     warning: '#B7791F',
     warningMuted: 'rgba(234, 179, 8, 0.14)',
     danger: '#E5484D',
+    dangerMuted: 'rgba(229, 72, 77, 0.12)',
   },
   dark: {
     text: '#ffffff',
@@ -45,6 +46,7 @@ export const Colors = {
     warning: '#FFD60A',
     warningMuted: 'rgba(255, 214, 10, 0.14)',
     danger: '#FF6369',
+    dangerMuted: 'rgba(255, 99, 105, 0.16)',
   },
 } as const;
 

@@ -4,7 +4,8 @@ import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { Radius, Spacing } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
-import type { GameRound } from "@/store/game-store";
+import { isPenalty, type GameRound } from "@/store/game-store";
+import { formatPoints } from "@/util/points";
 
 type Props = {
   rounds: GameRound[];
@@ -19,16 +20,19 @@ export function GameRoundsTimeline({ rounds, targetSet, totalRounds }: Props) {
   return (
     <>
       {rounds.map((round, i) => {
+        // Penalties count every time, so they are never "seen"
         const newTargets = round.targetsFound.filter(
-          (t) => !seenBefore.has(t.playerID),
+          (t) => isPenalty(t) || !seenBefore.has(t.playerID),
         );
-        const seenTargets = round.targetsFound.filter((t) =>
-          seenBefore.has(t.playerID),
+        const seenTargets = round.targetsFound.filter(
+          (t) => !isPenalty(t) && seenBefore.has(t.playerID),
         );
 
         for (const t of round.targetsFound) {
-          if (!round.timedOut) seenBefore.add(t.playerID);
+          if (!round.timedOut && !isPenalty(t)) seenBefore.add(t.playerID);
         }
+        const scored = !round.timedOut && round.pointsEarned !== 0;
+        const lost = scored && round.pointsEarned < 0;
 
         const label = i >= totalRounds ? "Final Team" : `Round ${i + 1}`;
 
@@ -46,8 +50,9 @@ export function GameRoundsTimeline({ rounds, targetSet, totalRounds }: Props) {
                 style={[
                   styles.pointsPill,
                   {
-                    backgroundColor:
-                      round.pointsEarned > 0 && !round.timedOut
+                    backgroundColor: lost
+                      ? theme.dangerMuted
+                      : scored
                         ? theme.successMuted
                         : theme.fill,
                   },
@@ -57,14 +62,15 @@ export function GameRoundsTimeline({ rounds, targetSet, totalRounds }: Props) {
                   style={[
                     styles.pointsPillText,
                     {
-                      color:
-                        round.pointsEarned > 0 && !round.timedOut
+                      color: lost
+                        ? theme.danger
+                        : scored
                           ? theme.success
                           : theme.textSecondary,
                     },
                   ]}
                 >
-                  {round.timedOut ? "0" : `+${round.pointsEarned}`} pts
+                  {round.timedOut ? "0" : formatPoints(round.pointsEarned)} pts
                 </Text>
               </View>
             </View>
@@ -98,12 +104,26 @@ export function GameRoundsTimeline({ rounds, targetSet, totalRounds }: Props) {
               <View style={styles.targetList}>
                 {newTargets.map((t) => (
                   <View key={t.playerID} style={styles.targetRow}>
-                    <View style={[styles.dot, { backgroundColor: theme.success }]} />
+                    <View
+                      style={[
+                        styles.dot,
+                        {
+                          backgroundColor: isPenalty(t)
+                            ? theme.danger
+                            : theme.success,
+                        },
+                      ]}
+                    />
                     <ThemedText type="small" style={styles.targetName}>
                       {t.name}
                     </ThemedText>
-                    <ThemedText type="smallBold" style={{ color: theme.success }}>
-                      +{t.points}
+                    <ThemedText
+                      type="smallBold"
+                      style={{
+                        color: isPenalty(t) ? theme.danger : theme.success,
+                      }}
+                    >
+                      {formatPoints(t.points)}
                     </ThemedText>
                   </View>
                 ))}
