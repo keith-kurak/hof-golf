@@ -8,6 +8,7 @@
 //
 // Environment (all set by the aggregate job):
 //   EXPO_TOKEN, APP_ID, WORKFLOW_RUN_ID, REPORT_NAME, BUILD_ID, AGENT_STATUS,
+//   PLAN_JOB_STATUS,
 //   PLAN_STATUS, PLAN_SELECTED (comma list), PLAN_HEAD, PLAN_BASE,
 //   PLAN_DIFF_SHA256, PLAN_STARTED_AT, PLAN_UNSUPPORTED
 //
@@ -78,6 +79,11 @@ const SANDBOXES = `
 async function main() {
   const status = env.PLAN_STATUS ?? '';
   const selected = (env.PLAN_SELECTED ?? '').split(',').filter(Boolean);
+
+  // Outputs of a plan job that failed part way can look valid. Use none of them.
+  if (env.PLAN_JOB_STATUS !== 'success') {
+    return incomplete(`The plan job did not complete successfully (status "${env.PLAN_JOB_STATUS || 'unknown'}").`);
+  }
 
   if (status === 'NEEDS_HUMAN') {
     return finish({

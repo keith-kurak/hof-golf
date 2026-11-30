@@ -198,6 +198,7 @@ jobs:
       REPORT_NAME: pr-test-ios-${{ workflow.id }}.json
       BUILD_ID: ${{ after.repack_ios.outputs.build_id || after.build_ios.outputs.build_id || '' }}
       AGENT_STATUS: ${{ after.test_ios.status }}
+      PLAN_JOB_STATUS: ${{ after.plan.status }}
       PLAN_STATUS: ${{ after.plan.outputs.status || '' }}
       PLAN_SELECTED: ${{ after.plan.outputs.selected || '' }}
       PLAN_HEAD: ${{ after.plan.outputs.head || '' }}
