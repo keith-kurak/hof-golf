@@ -99,7 +99,7 @@ async function main() {
     return finish({
       verdict: 'PASS',
       ios: 'SKIPPED',
-      reason: 'The trusted policy accepted that no device test is necessary. No device assertion ran.',
+      reason: 'Not tested on the simulator: this PR changes no app files (only docs, CI, tests, or web-only files, per .eas/agents/pr-test/policy.json).',
     });
   }
   if (status !== 'DEVICE' || selected.length === 0) {
