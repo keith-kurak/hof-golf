@@ -1,8 +1,14 @@
 name: Agent PR test (iOS)
 
 # On each PR push, an Agent Session reads the PR, tests the change on a
-# remote iOS EAS Simulator with agent-device, and writes a short report.
-# The workflow then comments the result on the PR.
+# remote iOS EAS Simulator with agent-device, and writes a short report. It
+# publishes an evidence page to EAS Hosting with eas-simulator-evidence
+# (https://github.com/jacobhammerle/eas-simulator-evidence). The workflow then
+# comments the result on the PR.
+#
+# The page is public: anyone with the link can see it. EAS Hosting needs a
+# preview subdomain before the first deploy (`npx eas-cli@latest deploy` once,
+# by hand).
 #
 # Needs Agent Sessions and EAS Simulator access, and a Claude Code agent
 # provider connection on the account.
@@ -67,10 +73,13 @@ jobs:
            npx --yes eas-cli@latest simulator:start --platform ios --type agent-device --build-id <build id> --max-duration-minutes 10 --non-interactive
         3. Control it with: npx --yes eas-cli@latest simulator:exec npx --yes agent-device@latest <command> --platform ios
            Open the app with `open com.keithkurak.hofgolf.preview`. It starts on the Home tab, "Choose a game...". Use `snapshot -i` to find elements, and run it again after each action.
-        4. Test each thing as a user would. Take screenshots.
-        5. Stop the session: npx --yes eas-cli@latest simulator:stop --non-interactive
+        4. Test each thing as a user would. Save screenshots in the evidence folder, in order: `screenshot evidence/1-home.png`, `screenshot evidence/2-<name>.png`, and so on.
+        5. Write evidence/verdict.md. Line 1 is "PASS: <one sentence>" or "FAIL: <one sentence>". Then, for each thing you tested, what you did, what you expected, and what you saw. If you could not test something, say so. Do not call it a pass.
+        6. Stop the session and publish the evidence page with one command. Do not stop the session before this. The URL is the last line of the output:
+           npx --yes eas-simulator-evidence@0.2.4 run evidence --stop --subject "PR #${{ github.event.pull_request.number || 'manual' }}" --verdict-file evidence/verdict.md --build-id <build id> --agent Claude --deploy-alias pr-${{ github.event.pull_request.number || 'manual' }}-agent-test
+           If it fails, run `npx --yes eas-cli@latest simulator:stop --non-interactive` and report the error.
 
-        End with a short report: PASS or FAIL on the first line, then for each thing you tested, what you did, what you expected, and what you saw. If you could not test something, say so. Do not call it a pass.
+        End with the contents of evidence/verdict.md and the evidence page URL.
 
   comment:
     name: Comment on PR
@@ -81,4 +90,4 @@ jobs:
       payload: |
         ## Agent PR test (iOS): `${{ after.test_ios.status }}`
 
-        An agent tested this PR on an EAS iOS Simulator. Its report and the simulator session are on the [workflow run](${{ workflow.url }}).
+        An agent tested this PR on an EAS iOS Simulator. Its report and the link to its evidence page (screenshots, each tap, performance, and the recording) are on the [workflow run](${{ workflow.url }}).
