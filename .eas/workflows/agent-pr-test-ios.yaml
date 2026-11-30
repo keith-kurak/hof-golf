@@ -6,9 +6,9 @@ name: Agent PR test (iOS)
 # (https://github.com/jacobhammerle/eas-simulator-evidence). The workflow then
 # comments the result on the PR.
 #
-# The page is public: anyone with the link can see it. EAS Hosting needs a
-# preview subdomain before the first deploy (`npx eas-cli@latest deploy` once,
-# by hand).
+# The page is public: anyone with the link can see it. Its URL is
+# https://hofgolf--pr-<number>-agent-test.expo.app (`hofgolf` is the project's
+# EAS Hosting subdomain). Each run replaces the page of its PR.
 #
 # Needs Agent Sessions and EAS Simulator access, and a Claude Code agent
 # provider connection on the account.
@@ -90,4 +90,7 @@ jobs:
       payload: |
         ## Agent PR test (iOS): `${{ after.test_ios.status }}`
 
-        An agent tested this PR on an EAS iOS Simulator. Its report and the link to its evidence page (screenshots, each tap, performance, and the recording) are on the [workflow run](${{ workflow.url }}).
+        An agent tested this PR on an EAS iOS Simulator.
+
+        - [Evidence page](https://hofgolf--pr-${{ github.event.pull_request.number }}-agent-test.expo.app): the verdict, the report, screenshots, each tap, performance, and the recording
+        - [Workflow run](${{ workflow.url }})
