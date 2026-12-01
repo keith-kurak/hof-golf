@@ -1,4 +1,5 @@
 import { useSelector } from "@legendapp/state/react";
+import { ObserveInteractiveMarker } from "expo-observe";
 import { useIsFocused, useRouter } from "expo-router";
 import { SymbolView } from "expo-symbols";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
@@ -102,6 +103,7 @@ export default function GameScreen() {
         ))}
       </ScrollView>
       <ResumeGameDialog visible={hasActiveGame && isFocused} />
+      <ObserveInteractiveMarker />
     </ThemedView>
   );
 }

@@ -38,6 +38,7 @@
           "path": "./lahman/db/database.sqlite"
         }
       ],
+      "expo-observe",
       "expo-sharing",
       "expo-font",
       "expo-image",
