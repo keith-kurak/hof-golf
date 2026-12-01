@@ -7,7 +7,7 @@ set -euo pipefail
 
 case "$2" in
   device) tools='Read,Glob,Grep,Write,Bash(npx --yes eas-cli@latest simulator:exec npx --yes agent-device@latest *),Bash(npx --yes -p @swmansion/argent@latest argent *)' ;;
-  change) tools='Read,Glob,Grep,Edit,Write,Bash(npx tsc --noEmit)' ;;
+  change) tools='Read,Glob,Grep,Edit,Write,Bash(npx tsc --noEmit),Bash(npx expo install *)' ;;
   *)
     echo "Unknown mode \"$2\". Use device or change." >&2
     exit 1
