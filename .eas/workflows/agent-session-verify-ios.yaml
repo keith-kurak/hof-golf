@@ -1,26 +1,25 @@
-name: Agent PR test (iOS)
+name: Agent Session verify (iOS)
 
-# On each PR push, an Agent Session reads the PR and tests the change on a
-# remote iOS EAS Simulator with the Expo tools. Then a normal job publishes an
-# evidence page to EAS Hosting with eas-simulator-evidence
-# (https://github.com/jacobhammerle/eas-simulator-evidence): the agent's
-# verdict and report, screenshots, each tap, performance, and the recording.
-# The workflow then comments the result on the PR.
+# A managed Agent Session (`type: agent`, Claude Code) reads the PR and tests
+# the change on a remote iOS EAS Simulator with the Expo tools. The agent
+# notes each tap and screenshot in the simulator session timeline. Its final
+# message is the report (PASS or FAIL). The workflow then comments on the PR.
 #
-# The agent has no shell, and its sandbox has no Expo login, so the agent
-# cannot run eas-simulator-evidence. The evidence job reads the agent's final
-# message and its simulator session ID from the agent run's log instead.
+# Compare: agent-script-verify-ios.yaml builds the same check by hand, with a
+# shell script that runs the Claude Code CLI, and publishes an evidence page.
 #
-# The page is public: anyone with the link can see it. Its URL is
-# https://hofgolf--pr-<number>.expo.app (`hofgolf` is the project's
-# EAS Hosting subdomain). Each run replaces the page of its PR.
+# Does not run on every push. It starts when a PR gets the
+# `agent-session-verify` label. The workflow removes the label when it ends,
+# so add it again to rerun.
+# To run it by hand:
+#   npx eas-cli@latest workflow:run .eas/workflows/agent-session-verify-ios.yaml
 #
 # Needs Agent Sessions and EAS Simulator access, and a Claude Code agent
 # provider connection on the account.
 
 on:
-  pull_request:
-    types: ['opened', 'reopened', 'synchronize']
+  pull_request_labeled:
+    labels: ['agent-session-verify']
   workflow_dispatch: {}
 
 concurrency:
@@ -82,39 +81,31 @@ jobs:
            Pick one to three things a user can see that the PR changes. If the PR changes no app code, test that the app opens and each tab (Home, History, Browse) shows content.
         2. Start one iOS Simulator session with simulator_start: appId and build above, platform IOS, name "Agent PR test", maxDurationMinutes 10. Wait with simulator_get until it is IN_PROGRESS.
         3. Test each thing as a user would, with the automation_* tools: find elements with automation_find_view, then tap, scroll, and type. The app starts on the Home tab, "Choose a game...". Take a screenshot with automation_take_screenshot after each important step. Give each tap and screenshot a short note: reviewers see it in the session timeline.
-        4. Stop the session with simulator_stop. Another job publishes the evidence page from it.
+        4. Stop the session with simulator_stop.
 
         Your final message is the report. Its first line must be "PASS: <one sentence>" or "FAIL: <one sentence>". Then, for each thing you tested, what you did, what you expected, and what you saw. If you could not test something, say so, and do not call it a pass.
 
-  evidence:
-    name: Publish the evidence page
-    after: [test_ios]
-    if: ${{ after.test_ios.outputs.agent_run_id }}
-    env:
-      AGENT_RUN_ID: ${{ after.test_ios.outputs.agent_run_id }}
-      BUILD_ID: ${{ after.repack_ios.outputs.build_id || after.build_ios.outputs.build_id }}
-      PR: ${{ github.event.pull_request.number || 'manual' }}
-    steps:
-      - uses: eas/checkout
-
-      # eas-simulator-evidence reads the app config, which loads config plugins
-      - uses: eas/install_node_modules
-
-      # The agent job has no text outputs. The script reads the agent's report
-      # and simulator session ID from the agent run's log, then publishes the page.
-      - name: Publish the evidence page
-        run: node .eas/scripts/publish-agent-evidence.mjs
-
   comment:
     name: Comment on PR
-    after: [test_ios, evidence]
+    after: [test_ios]
     if: ${{ github.event.pull_request.number }}
     type: github-comment
     params:
       payload: |
-        ## Agent PR test (iOS)
+        ## Agent Session verify (iOS): `${{ after.test_ios.status }}`
 
-        An agent tested this PR on an EAS iOS Simulator. Agent job: `${{ after.test_ios.status }}`. Evidence page: `${{ after.evidence.status }}`.
+        A managed Agent Session tested this PR on an EAS iOS Simulator. The agent's report (PASS or FAIL) is its final message in the agent job. Each tap and screenshot is in the simulator session timeline.
 
-        - [Evidence page](https://hofgolf--pr-${{ github.event.pull_request.number }}.expo.app): the verdict, the report, screenshots, each tap, performance, and the recording
-        - [Workflow run](${{ workflow.url }})
+        - [Workflow run](${{ workflow.url }}): open the agent job for the report and the simulator session
+
+  # Remove the label, so adding it again starts a new run
+  remove_label:
+    name: Remove the agent-session-verify label
+    after: [test_ios, comment]
+    if: ${{ github.event.pull_request.number }}
+    environment: preview # GH_TOKEN
+    steps:
+      - uses: eas/checkout
+      - uses: ./.eas/functions/remove-pr-label
+        with:
+          label: agent-session-verify
