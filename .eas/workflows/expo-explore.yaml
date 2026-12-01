@@ -64,10 +64,8 @@ jobs:
     env:
       EXPLORE_VERSION: 0.23.0
       REPOSITORY: ${{ github.repository || 'keith-kurak/hof-golf' }}
-      PR_NUMBER: ${{ github.event.pull_request.number }}
-      PR_BASE_REF: ${{ github.event.pull_request.base.ref }}
-      INPUT_HEAD: ${{ inputs.head || github.event.pull_request.head.sha || github.sha }}
-      INPUT_BASE: ${{ inputs.base }}
+      INPUT_HEAD: ${{ inputs.head || github.event.pull_request.head.sha || github.sha || '' }}
+      INPUT_BASE: ${{ inputs.base || '' }}
       SCOPE: ${{ inputs.scope || 'changes' }}
     outputs:
       report_url: ${{ steps.capture.outputs.report_url }}
@@ -83,6 +81,10 @@ jobs:
         id: refs
         run: |
           set -euo pipefail
+          # Read here, not in env: on a manual run these are empty, and the PR
+          # number is a number (env values must be strings)
+          PR_NUMBER='${{ github.event.pull_request.number || '' }}'
+          PR_BASE_REF='${{ github.event.pull_request.base.ref || '' }}'
           if [ -z "$INPUT_HEAD" ]; then
             echo "No head commit. Start the run with --ref <branch>, or pass -F head=<ref>." >&2
             exit 1
