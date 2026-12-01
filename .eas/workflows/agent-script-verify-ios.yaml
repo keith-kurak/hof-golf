@@ -1,0 +1,180 @@
+name: Agent script verify (iOS)
+
+# Agent verification built by hand, from the Agentic CI guide
+# (https://docs.expo.dev/agentic-workflows/agentic-ci/) and its project setup
+# (https://docs.expo.dev/agentic-workflows/setup/). A normal job starts an EAS
+# Simulator session, runs the Claude Code CLI with agent-device, and then
+# publishes an evidence page with eas-simulator-evidence
+# (https://github.com/jacobhammerle/eas-simulator-evidence): the verdict, the
+# report, screenshots, each tap, performance, and the recording.
+#
+# Compare: agent-session-verify-ios.yaml does the same check with a managed
+# Agent Session (`type: agent`) and no evidence page.
+#
+# Files:
+#   .eas/agents/start-session.sh  starts the session, writes agent-output/device.md
+#   .eas/agents/run-agent.sh      runs Claude Code without a person
+#   .eas/agents/check-pr.md       the prompt
+#   .eas/agents/app-facts.md      facts about the app, added to the prompt
+#
+# Does not run on every push. It starts when a PR gets the
+# `agent-script-verify` label. The workflow removes the label when it ends,
+# so add it again to rerun.
+# To run it by hand:
+#   npx eas-cli@latest workflow:run .eas/workflows/agent-script-verify-ios.yaml
+#
+# Secrets in the preview environment:
+#   EXPO_TOKEN_SIMULATOR (else EXPO_TOKEN)  starts the session, deploys the page
+#   CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY  for Claude Code
+# The agent can read each variable of the preview environment. The job removes
+# the tokens it knows about from the agent's environment.
+#
+# The evidence page is public: anyone with the link can see it. Its URL is
+# https://hofgolf--pr-<number>-script.expo.app (`hofgolf` is the project's
+# EAS Hosting subdomain). Each run replaces the page of its PR.
+
+on:
+  pull_request_labeled:
+    labels: ['agent-script-verify']
+  workflow_dispatch: {}
+
+concurrency:
+  cancel_in_progress: true
+  group: ${{ workflow.filename }}-${{ github.ref }}
+
+jobs:
+  # A release build of the preview variant with this commit's JS. Repack a
+  # build with the same native fingerprint (fast), or make a new one.
+  fingerprint:
+    type: fingerprint
+    environment: preview
+
+  get_build:
+    needs: [fingerprint]
+    type: get-build
+    params:
+      fingerprint_hash: ${{ needs.fingerprint.outputs.ios_fingerprint_hash }}
+      platform: ios
+      profile: e2e-ios-simulator
+
+  repack_ios:
+    needs: [get_build]
+    if: ${{ needs.get_build.outputs.build_id }}
+    type: repack
+    params:
+      build_id: ${{ needs.get_build.outputs.build_id }}
+
+  build_ios:
+    needs: [get_build]
+    if: ${{ !needs.get_build.outputs.build_id }}
+    type: build
+    params:
+      platform: ios
+      profile: e2e-ios-simulator
+
+  check:
+    name: Agent tests the PR on an iOS Simulator
+    after: [repack_ios, build_ios]
+    if: ${{ after.repack_ios.status == 'success' || after.build_ios.status == 'success' }}
+    image: sdk-58
+    environment: preview
+    env:
+      BUILD_ID: ${{ after.repack_ios.outputs.build_id || after.build_ios.outputs.build_id }}
+      PR: ${{ github.event.pull_request.number || 'manual' }}
+      PR_TITLE: ${{ github.event.pull_request.title || 'Manual run' }}
+      PR_BODY: ${{ github.event.pull_request.body || 'The pull request has no description.' }}
+    outputs:
+      verdict: ${{ steps.check.outputs.verdict }}
+      session_url: ${{ steps.check.outputs.session_url }}
+      evidence_url: ${{ steps.check.outputs.evidence_url }}
+      commit: ${{ steps.check.outputs.commit }}
+    steps:
+      - uses: eas/checkout
+
+      # npx expo config and eas-simulator-evidence read the app config, which
+      # loads config plugins from node_modules
+      - uses: eas/install_node_modules
+
+      - id: check
+        name: Test the PR and publish the evidence page
+        run: |
+          set -euo pipefail
+          source .eas/agents/start-session.sh ios "$BUILD_ID" "Agent script verify PR $PR" agent-script-verify
+
+          # The PR's diff, for the agent. Empty on a manual run.
+          git fetch --unshallow origin > /dev/null 2>&1 || true
+          git fetch origin main > /dev/null 2>&1 || true
+          git diff FETCH_HEAD...HEAD > agent-output/pr.diff 2> /dev/null || : > agent-output/pr.diff
+
+          {
+            cat .eas/agents/check-pr.md
+            printf '\n## Pull request\n\n%s\n\n%s\n\n' "$PR_TITLE" "$PR_BODY"
+            cat agent-output/device.md
+          } > agent-output/prompt.md
+
+          env -u EXPO_TOKEN -u EXPO_TOKEN_SIMULATOR -u GITHUB_TOKEN -u GH_TOKEN -u E2E_OAUTH_CREDENTIALS \
+            timeout 20m bash .eas/agents/run-agent.sh agent-output/prompt.md device || true
+
+          VERDICT_FILE=agent-output/evidence/verdict.md
+          if [ ! -s "$VERDICT_FILE" ]; then
+            echo 'FAIL: The agent did not write a verdict.' > "$VERDICT_FILE"
+          fi
+          set-output verdict "$(head -n 1 "$VERDICT_FILE")"
+          set-output session_url "$(node -p 'require("/tmp/session.json").deviceRunSessionUrl')"
+          set-output commit "$(git rev-parse --short HEAD)"
+
+          # --stop: the tool stops the session (it reads the session ID from
+          # .env.eas-simulator first), collects the recording, events, and
+          # metrics, builds the page, and deploys it. The URL is the last line.
+          URL=$(npx --yes eas-simulator-evidence@0.3.0 run agent-output/evidence --stop \
+            --subject "PR #$PR" --verdict-file "$VERDICT_FILE" --build-id "$BUILD_ID" \
+            --agent 'Claude Code' --deploy-alias "pr-$PR-script" \
+            --url "https://hofgolf--pr-$PR-script.expo.app" | tail -n 1) || URL=''
+          trap - EXIT
+          echo "Evidence page: $URL"
+          set-output evidence_url "$URL"
+
+      # The agent log, the prompt, the screenshots, and the evidence page
+      - uses: eas/upload_artifact
+        if: ${{ always() }}
+        with:
+          type: other
+          name: agent-script-verify-evidence
+          path: agent-output/**/*
+
+  comment:
+    name: Comment on PR
+    after: [check]
+    if: ${{ github.event.pull_request.number }}
+    type: github-comment
+    params:
+      payload: |
+        ## Agent script verify (iOS)
+
+        **Verdict:** ${{ after.check.outputs.verdict || 'FAIL: The check job did not finish. See the workflow run.' }}
+
+        **Commit:** ${{ after.check.outputs.commit || 'unknown' }}
+
+        - [Evidence page](${{ after.check.outputs.evidence_url || workflow.url }}): the verdict, the report, screenshots, each tap, performance, and the recording
+        - [Session recording](${{ after.check.outputs.session_url || workflow.url }})
+        - [Agent log and screenshots](${{ workflow.url }}) (workflow artifacts)
+
+  result:
+    after: [check]
+    if: ${{ !startsWith(after.check.outputs.verdict, 'PASS') }}
+    steps:
+      - run: |
+          echo "The verdict of the agent is not PASS. See the comment on the pull request."
+          exit 1
+
+  # Remove the label, so adding it again starts a new run
+  remove_label:
+    name: Remove the agent-script-verify label
+    after: [check, comment]
+    if: ${{ github.event.pull_request.number }}
+    environment: preview # GH_TOKEN
+    steps:
+      - uses: eas/checkout
+      - uses: ./.eas/functions/remove-pr-label
+        with:
+          label: agent-script-verify
