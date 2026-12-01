@@ -1,0 +1,3 @@
+- The app is the preview variant of HOF Golf, a baseball trivia game. It opens on the Home tab, with the text "Choose a game...".
+- The tabs are Home, History, and Browse.
+- Many elements have a testID, such as `mode-*`, `pick-team-*`, `player-*`, `start-choose`, and `timer-untimed`.
