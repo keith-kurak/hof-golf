@@ -41,6 +41,14 @@
         "simulator": true
       }
     },
+    "explore": {
+      "extends": "preview",
+      "channel": "explore",
+      "ios": {
+        "simulator": true
+      },
+      "environment": "explore"
+    },
     "production": {
       "extends": "base",
       "autoIncrement": true,

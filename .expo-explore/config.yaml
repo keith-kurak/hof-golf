@@ -1,0 +1,35 @@
+mode: deterministic
+app:
+  name: HOF-PREVIEW
+  platform: ios
+  bundleId: com.keithkurak.hofgolf.preview
+  easProfile: explore
+  scheme: hofgolf
+navigation:
+  provider: expo-router
+device:
+  name: iPhone 17
+exploration:
+  scope: changes
+capture:
+  maxMinutes: 30
+  maxActions: 500
+  appearance: auto
+  launch: screenshot
+  reset: root-link
+  unattributed: publish
+# Real values from the bundled Lahman database and src/metadata/game-modes.json.
+# Team and player screens open in browse mode (no `game` parameter).
+parameters:
+  /game/[modeId]:
+    modeId: hof-golf-2026
+  /team/[teamID]:
+    teamID: DET
+    teamName: Detroit Tigers
+    year: "1997"
+  /player/[playerID]:
+    playerID: jeterde01
+    playerName: Derek Jeter
+    year: "2014"
+  /game/pick-team:
+    modeId: hof-golf-2026

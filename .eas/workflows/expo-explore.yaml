@@ -1,0 +1,176 @@
+name: Expo Explore review (iOS)
+
+# Runs Expo Explore (https://github.com/expo/explore) on an EAS worker: it
+# builds a base and a head commit on EAS Build, captures the screens the
+# change can affect on EAS Simulator sessions, compares them before and after,
+# and hosts the report on EAS Hosting. On a PR, it comments the report link.
+#
+# Explore's own CI setup is for GitHub Actions. This workflow runs its local
+# command (`expo-explore capture`) instead, with the same config:
+# .expo-explore/config.yaml (deterministic mode, no model) and the `explore`
+# build profile in eas.json.
+#
+# Starts when a PR gets the `expo-explore` label. The workflow removes the
+# label when it ends, so add it again to rerun. Base: where the PR branch left
+# its base branch. Head: the PR's head commit.
+#
+# To run it on demand (head defaults to the commit of --ref; base defaults to
+# where head left the default branch):
+#   npx eas-cli@latest workflow:run .eas/workflows/expo-explore.yaml --ref <branch>
+#   npx eas-cli@latest workflow:run .eas/workflows/expo-explore.yaml --ref main \
+#     -F base=v1.0.0 -F head=my-branch -F scope=all
+#
+# Explore runs both commits' code (installs, app config, bundling) with
+# EXPO_TOKEN. Label only PRs whose code you trust.
+#
+# Needs: EXPO_TOKEN (EXPO_TOKEN_SIMULATOR if set) in the preview environment,
+# with EAS Simulator access and permission to create the EAS Hosting project
+# for the report (hof-golf-explore by default). GH_TOKEN to remove the label.
+
+on:
+  pull_request_labeled:
+    labels: ['expo-explore']
+  workflow_dispatch:
+    inputs:
+      head:
+        type: string
+        required: false
+        description: 'Branch, tag, or commit to review. Default: the commit the run started from (--ref).'
+      base:
+        type: string
+        required: false
+        description: 'Branch, tag, or commit to compare against. Default: where head left the default branch.'
+      scope:
+        type: choice
+        options:
+          - changes
+          - all
+        default: changes
+        description: 'changes: only screens whose source changed. all: every screen.'
+
+concurrency:
+  cancel_in_progress: true
+  group: ${{ workflow.filename }}-${{ github.event.pull_request.number || github.ref }}
+
+defaults:
+  tools:
+    node: '24' # Explore needs Node.js 24.12 or newer
+
+jobs:
+  explore:
+    name: Capture and compare screens
+    image: sdk-58
+    environment: preview # EXPO_TOKEN, EXPO_TOKEN_SIMULATOR
+    env:
+      EXPLORE_VERSION: 0.23.0
+      REPOSITORY: ${{ github.repository || 'keith-kurak/hof-golf' }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      PR_BASE_REF: ${{ github.event.pull_request.base.ref }}
+      INPUT_HEAD: ${{ inputs.head || github.event.pull_request.head.sha || github.sha }}
+      INPUT_BASE: ${{ inputs.base }}
+      SCOPE: ${{ inputs.scope || 'changes' }}
+    outputs:
+      report_url: ${{ steps.capture.outputs.report_url }}
+      base_sha: ${{ steps.refs.outputs.base_sha }}
+      head_sha: ${{ steps.refs.outputs.head_sha }}
+    steps:
+      - uses: eas/checkout
+
+      # eas/checkout is a shallow clone, and runs from `eas workflow:run`
+      # without --ref have no Git history. Explore checks out base and head as
+      # worktrees, so make a full clone of the (public) repository.
+      - name: Clone the repository with history
+        id: refs
+        run: |
+          set -euo pipefail
+          if [ -z "$INPUT_HEAD" ]; then
+            echo "No head commit. Start the run with --ref <branch>, or pass -F head=<ref>." >&2
+            exit 1
+          fi
+          SRC="$HOME/explore-src/hof-golf"
+          rm -rf "$SRC"
+          git clone --quiet --filter=blob:none "https://github.com/$REPOSITORY.git" "$SRC"
+          cd "$SRC"
+          if [ -n "$PR_NUMBER" ]; then
+            # Also reaches the head commit of a PR from a fork
+            git fetch --quiet origin "+refs/pull/$PR_NUMBER/head:refs/remotes/origin/pr-head"
+          fi
+          HEAD_SHA=$(git rev-parse --verify "$INPUT_HEAD^{commit}" 2>/dev/null ||
+            git rev-parse --verify "origin/$INPUT_HEAD^{commit}")
+          if [ -n "$INPUT_BASE" ]; then
+            BASE_SHA=$(git rev-parse --verify "$INPUT_BASE^{commit}" 2>/dev/null ||
+              git rev-parse --verify "origin/$INPUT_BASE^{commit}")
+          else
+            BASE_BRANCH="${PR_BASE_REF:-$(git symbolic-ref --short refs/remotes/origin/HEAD | sed 's|^origin/||')}"
+            BASE_SHA=$(git merge-base "origin/$BASE_BRANCH" "$HEAD_SHA")
+          fi
+          if [ "$BASE_SHA" = "$HEAD_SHA" ]; then
+            echo "Base and head are the same commit ($HEAD_SHA). Nothing to compare." >&2
+            exit 1
+          fi
+          git checkout --quiet --detach "$HEAD_SHA"
+          echo "Base: $BASE_SHA"
+          echo "Head: $HEAD_SHA"
+          echo "Scope: $SCOPE"
+          set-output base_sha "$BASE_SHA"
+          set-output head_sha "$HEAD_SHA"
+
+      # Optional: lets Explore time the splash screen from a recording
+      - name: Install ffmpeg
+        run: |
+          command -v ffmpeg >/dev/null ||
+            (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) ||
+            echo "warning: could not install ffmpeg; the splash is observed from screenshots only"
+
+      - name: Capture with Expo Explore
+        id: capture
+        run: |
+          set -uo pipefail
+          export EXPO_TOKEN="${EXPO_TOKEN_SIMULATOR:-$EXPO_TOKEN}"
+          OUT="$PWD/explore-output"
+          rm -rf "$OUT" && mkdir -p "$OUT"
+          cd "$HOME/explore-src/hof-golf"
+          npx --yes "@expo/explore@$EXPLORE_VERSION" capture \
+            --base "${{ steps.refs.outputs.base_sha }}" \
+            --head "${{ steps.refs.outputs.head_sha }}" \
+            --scope "$SCOPE" \
+            --output "$OUT/report" \
+            --upload --no-open 2>&1 | tee "$OUT/explore.log"
+          STATUS=${PIPESTATUS[0]}
+          URL=$(grep -oE 'https://[A-Za-z0-9.-]+\.expo\.app/p/[A-Za-z0-9_-]+[^[:space:]")]*' "$OUT/explore.log" | tail -n 1 || true)
+          echo "Report: ${URL:-none}"
+          set-output report_url "$URL"
+          exit "$STATUS"
+
+      - name: Upload the report and log
+        if: ${{ always() }}
+        uses: eas/upload_artifact
+        with:
+          type: other
+          name: explore-report
+          path: explore-output/**/*
+
+  comment:
+    name: Comment on PR
+    after: [explore]
+    if: ${{ github.event.pull_request.number }}
+    type: github-comment
+    params:
+      payload: |
+        ## Expo Explore (iOS): `${{ after.explore.status }}`
+
+        Screens this PR can affect, before (`${{ after.explore.outputs.base_sha }}`) and after (`${{ after.explore.outputs.head_sha }}`), captured on EAS Simulator.
+
+        **[Open the Explore report](${{ after.explore.outputs.report_url }})** · [Workflow run](${{ workflow.url }}) (the `explore-report` artifact has the report files and the log)
+
+  # Remove the label, so adding it again starts a new run
+  remove_label:
+    name: Remove the expo-explore label
+    after: [explore, comment]
+    if: ${{ github.event.pull_request.number }}
+    environment: preview # GH_TOKEN
+    steps:
+      - uses: eas/checkout
+      - uses: ./.eas/functions/remove-pr-label
+        with:
+          label: expo-explore
