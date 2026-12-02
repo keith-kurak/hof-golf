@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Stack } from "expo-router";
 import { Platform, PlatformColor } from "react-native";
 
@@ -8,14 +9,21 @@ import { useTheme } from "@/hooks/use-theme";
  * Scroll views in these screens use contentInsetAdjustmentBehavior="automatic"
  * so their content starts below the header.
  */
-export function TabStack({ title }: { title: string }) {
+export function TabStack({
+  title,
+  headerTitle,
+}: {
+  title: string;
+  /** A custom title; it replaces the large title, which is native and cannot be tapped */
+  headerTitle?: () => ReactNode;
+}) {
   const theme = useTheme();
   const ios = Platform.OS === "ios";
 
   return (
     <Stack
       screenOptions={{
-        headerLargeTitle: ios,
+        headerLargeTitle: ios && !headerTitle,
         headerTransparent: ios,
         headerShadowVisible: false,
         headerLargeTitleShadowVisible: false,
@@ -28,7 +36,7 @@ export function TabStack({ title }: { title: string }) {
         headerLargeTitleStyle: ios ? { color: PlatformColor("label") } : undefined,
       }}
     >
-      <Stack.Screen name="index" options={{ title }} />
+      <Stack.Screen name="index" options={{ title, headerTitle }} />
     </Stack>
   );
 }
