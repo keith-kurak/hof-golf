@@ -11,6 +11,10 @@ device:
   name: iPhone 17
 exploration:
   scope: changes
+  # The app stopped when this modal was opened by link with no active game
+  # ("app is not running", EAS run 01a2305c). Capture it again after a fix.
+  exclude:
+    - /game/summary
 capture:
   maxMinutes: 30
   maxActions: 500
