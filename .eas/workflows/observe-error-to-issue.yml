@@ -1,0 +1,32 @@
+name: Observe error to issue
+run_name: 'New ${{ observe.event.severity }} error: ${{ observe.event.exception.type }}'
+
+# Runs when Expo Observe detects a new error group (new fingerprint in an
+# environment). Add `environments`, `platforms`, or `if` to filter.
+on:
+  observe:
+    new_error: {}
+
+jobs:
+  open_issue:
+    name: Open a GitHub issue
+    # GITHUB_TOKEN and GITHUB_REPOSITORY are in the preview environment.
+    environment: preview
+    # The event values come from the app. Pass them as environment variables,
+    # not in a shell command.
+    env:
+      OBSERVE_ERROR_ID: ${{ observe.event.id }}
+      OBSERVE_OCCURRED_AT: ${{ observe.event.occurredAt }}
+      OBSERVE_FINGERPRINT: ${{ observe.event.fingerprint.value }}
+      OBSERVE_SEVERITY: ${{ observe.event.severity }}
+      OBSERVE_ENVIRONMENT: ${{ observe.event.environment }}
+      OBSERVE_PLATFORM: ${{ observe.event.platform }}
+      OBSERVE_DEVICE_OS: ${{ observe.event.deviceOs }}
+      OBSERVE_EXCEPTION_TYPE: ${{ observe.event.exception.type }}
+      OBSERVE_EXCEPTION_MESSAGE: ${{ observe.event.exception.message }}
+      OBSERVE_DASHBOARD_URL: https://expo.dev/accounts/${{ account.name }}/projects/${{ app.slug }}/observe/errors
+      WORKFLOW_URL: ${{ workflow.url }}
+    steps:
+      - uses: eas/checkout
+      - name: Open an issue for the error
+        run: node .eas/agents/github.mjs observe-error-issue

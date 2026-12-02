@@ -82,9 +82,67 @@ switch (command) {
     console.log(`${user.id}+${user.login}@users.noreply.github.com`);
     break;
   }
+  case 'observe-error-issue': {
+    // Opens an issue for a new Expo Observe error group. The values come from
+    // the observe.event context (see .eas/workflows/observe-error-to-issue.yml).
+    const e = name => process.env[name] || '';
+    const fingerprint = e('OBSERVE_FINGERPRINT');
+    const label = 'observe-error';
+    // The same fingerprint can start a run in each environment. Comment on the
+    // open issue for it instead of opening a second one.
+    const marker = `<!-- observe-fingerprint: ${fingerprint} -->`;
+    const open = await request(
+      'GET',
+      `${repo}/issues?state=open&labels=${label}&per_page=100`
+    );
+    const existing = open.find(issue => issue.body?.includes(marker));
+    const details = [
+      `- Severity: ${e('OBSERVE_SEVERITY') || 'unknown'}`,
+      `- Environment: ${e('OBSERVE_ENVIRONMENT') || 'unknown'}`,
+      `- Platform: ${e('OBSERVE_PLATFORM') || 'unknown'}${e('OBSERVE_DEVICE_OS') ? ` (${e('OBSERVE_DEVICE_OS')})` : ''}`,
+      `- First occurrence: ${e('OBSERVE_OCCURRED_AT')} (ID \`${e('OBSERVE_ERROR_ID')}\`)`,
+      `- Fingerprint: \`${fingerprint}\``,
+    ].join('\n');
+    const links = [
+      `[Expo Observe errors](${e('OBSERVE_DASHBOARD_URL')}) (stack trace and occurrences)`,
+      e('WORKFLOW_URL') && `[Workflow run](${e('WORKFLOW_URL')})`,
+    ]
+      .filter(Boolean)
+      .join(' · ');
+    if (existing) {
+      await request('POST', `${repo}/issues/${existing.number}/comments`, {
+        body: `The same error is new in another environment.\n\n${details}\n\n${links}`,
+      });
+      console.log(existing.html_url);
+      break;
+    }
+    const type = e('OBSERVE_EXCEPTION_TYPE') || 'Error';
+    const message = e('OBSERVE_EXCEPTION_MESSAGE');
+    const summary = message ? `${type}: ${message}` : type;
+    const title = summary.length > 200 ? `${summary.slice(0, 199)}…` : summary;
+    const body = [
+      marker,
+      'Expo Observe found a new error group.',
+      '',
+      '```',
+      summary,
+      '```',
+      '',
+      details,
+      '',
+      links,
+    ].join('\n');
+    const issue = await request('POST', `${repo}/issues`, {
+      title,
+      body,
+      labels: [label],
+    });
+    console.log(issue.html_url);
+    break;
+  }
   default:
     console.error(
-      `Unknown command "${command}". Use issue, comment, open-pull-request, or author-email.`
+      `Unknown command "${command}". Use issue, comment, open-pull-request, author-email, or observe-error-issue.`
     );
     process.exit(1);
 }
