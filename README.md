@@ -27,7 +27,7 @@ npx eas-cli@latest workflow:run .eas/workflows/dev-builds.yaml
 - Search players and view career stats
 - Player awards (MVP, Cy Young, Rookie of the Year, Gold Glove, All-Star) by season; each game mode can show or hide them
 - Offline Lahman database (SQLite)
-- Expo Observe: error reporting, startup and navigation metrics, and a `game.start` event
+- Expo Observe: error reporting, startup and navigation metrics, and a `game.start` event; a new error opens a GitHub issue
 - Native look: large titles, native header search, inset grouped lists, SF Symbols / Material icons, brand tint, light and dark mode
 
 ## TODO
