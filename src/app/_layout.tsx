@@ -68,6 +68,7 @@ function RootLayout() {
           }}
         >
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen name="dev" options={{ title: "Developer" }} />
           <Stack.Screen name="team/[teamID]" options={{ title: "Roster" }} />
           <Stack.Screen
             name="player/[playerID]"
