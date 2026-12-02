@@ -4,6 +4,7 @@ import {
   ThemeProvider,
 } from "expo-router/react-navigation";
 import { Stack } from "expo-router";
+import { Observe, ObserveRoot } from "expo-observe";
 import React from "react";
 import {
   Platform,
@@ -45,7 +46,10 @@ const navigationThemes = {
   },
 };
 
-export default function RootLayout() {
+// Per-route render and interactive timings from Expo Router
+Observe.configure({ integrations: { "expo-router": true } });
+
+function RootLayout() {
   const colorScheme = useColorScheme();
   const titleColor =
     Platform.OS === "ios"
@@ -115,6 +119,8 @@ export default function RootLayout() {
     </View>
   );
 }
+
+export default ObserveRoot.wrap(RootLayout);
 
 const webStyles = StyleSheet.create({
   outer: {

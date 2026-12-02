@@ -1,4 +1,5 @@
 import { useSelector } from "@legendapp/state/react";
+import { Observe } from "expo-observe";
 import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useCallback, useEffect, useState } from "react";
@@ -114,8 +115,18 @@ export default function ModeDetailScreen() {
         teamL: teamWL?.L ?? 0,
       });
       pendingTeamPick$.set(null);
+      Observe.logEvent("game.start", {
+        attributes: {
+          modeId: mode.id,
+          startingTeam: startingTeam.teamID,
+          startingYear: startingTeam.yearID,
+          chosenTeam: chooseTeam && !!pendingPick,
+          timed,
+        },
+      });
       setCountdown(3);
     } catch (e) {
+      Observe.reportError(e);
       console.error("Failed to start game:", e);
       setLoading(false);
     }
