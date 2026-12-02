@@ -8,9 +8,10 @@ name: Agent Session verify (iOS)
 # Compare: agent-script-verify-ios.yaml builds the same check by hand, with a
 # shell script that runs the Claude Code CLI, and publishes an evidence page.
 #
-# Does not run on every push. It starts when a PR gets the
-# `agent-session-verify` label. The workflow removes the label when it ends,
-# so add it again to rerun.
+# Runs on each commit to a PR (opened, reopened, or new commits pushed). A
+# new commit cancels a run that is still in progress for the same PR.
+# It also starts when a PR gets the `agent-session-verify` label. The workflow
+# removes the label when it ends, so add it again to rerun without a commit.
 # To run it by hand:
 #   npx eas-cli@latest workflow:run .eas/workflows/agent-session-verify-ios.yaml
 #
@@ -18,6 +19,7 @@ name: Agent Session verify (iOS)
 # provider connection on the account.
 
 on:
+  pull_request: {}
   pull_request_labeled:
     labels: ['agent-session-verify']
   workflow_dispatch: {}
