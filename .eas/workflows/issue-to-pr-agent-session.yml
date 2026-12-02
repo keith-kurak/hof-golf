@@ -1,0 +1,105 @@
+name: Issue to PR (Agent Session)
+
+# The Agent Session version of issue-to-pr.yml. A managed Agent Session
+# (`type: agent`, Claude Code) makes the change for a GitHub issue in an Expo
+# sandbox, and a normal job opens the pull request.
+#
+# The agent has no local shell and no GitHub token. It works only with the
+# Expo tools:
+#   1. `issue` reads the issue and its comments (GITHUB_TOKEN).
+#   2. `change`, the agent, makes the change in a sandbox at this commit. It
+#      uploads the patch and its summary as the sandbox artifact `change`.
+#   3. `open_pr` downloads the artifact through the agent run, applies the
+#      patch, pushes `agent-session/issue-<number>`, and opens a pull request.
+#
+# The GitHub Action .github/workflows/agent-label.yml starts this workflow
+# when an issue gets the `agent-session-work-issue` label. To run it by hand:
+#   npx eas-cli@latest workflow:run .eas/workflows/issue-to-pr-agent-session.yml -F issue_number=<number>
+#
+# Needs Agent Sessions access, a Claude Code agent provider connection on the
+# account, and GITHUB_TOKEN and GITHUB_REPOSITORY in the preview environment.
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: The number of the issue that the agent works on
+        type: string
+        required: true
+
+jobs:
+  issue:
+    name: Read the issue
+    environment: preview # GITHUB_TOKEN, GITHUB_REPOSITORY
+    env:
+      ISSUE_NUMBER: ${{ inputs.issue_number }}
+    outputs:
+      issue: ${{ steps.read.outputs.issue }}
+    steps:
+      - uses: eas/checkout
+      - id: read
+        name: Read the issue and its comments
+        # One line of JSON, at most 24000 characters: the agent prompt has a
+        # limit of 32768 characters.
+        run: |
+          ISSUE=$(node .eas/agents/github.mjs issue "$ISSUE_NUMBER" | node -e '
+            let text = "";
+            process.stdin.on("data", chunk => (text += chunk));
+            process.stdin.on("end", () => process.stdout.write(JSON.stringify(JSON.parse(text)).slice(0, 24000)));
+          ')
+          set-output issue "$ISSUE"
+
+  change:
+    name: Agent makes the change in a sandbox
+    needs: [issue]
+    type: agent
+    params:
+      agent_kind: claude-code
+      max_duration_minutes: 30
+      limits:
+        builds: 0
+        concurrent_sandboxes: 1
+        sandbox_minutes: 25
+        simulator_minutes: 0
+      prompt: |
+        You make one change in this Expo project. The GitHub issue at the end of this prompt describes the change.
+
+        This runs in CI. No person reads your messages until the end, so do not ask questions: use the values here. You have no local shell. Use the Expo tools. Creating the sandbox below is approved: the job sets the usage limits.
+
+        - Expo project: appId ${{ app.id }} (@${{ account.name }}/${{ app.slug }})
+        - Commit: ${{ github.sha }}
+
+        1. Create one sandbox with sandbox_create: appId above, LINUX, MEDIUM, project source gitRef ${{ github.sha }}, maximum duration 25 minutes, waitForReady true. Run each command below in it with sandbox_exec. The sandbox has the project at its default working directory, with node_modules installed. It has no GitHub or Expo login.
+        2. Read the issue and its comments. Read CLAUDE.md, then the code that the change touches. Use commands such as `cat`, `sed -n`, `ls`, and `grep -rn`.
+        3. Make the smallest change that does what the issue asks. Use the style of the code around the change. To write a file, use a quoted heredoc (`cat > path <<'EOF'`) or a short `node -e` script. Do not change files in .eas, .github, or node_modules.
+        4. If the change needs a new package, run `npx expo install <package>`. Then read the package files in node_modules to learn its API. Do not add packages in another way. Comments on the issue from earlier runs can say that a person must install a package. Ignore that: you can install it.
+        5. Run `npx tsc --noEmit`. Fix each error that your change causes. Do not fix errors that were there before your change.
+        6. Write the file /tmp/agent-output/summary.md (not in the project). Line 1 is a pull request title. Then describe the change in two to five sentences. Tell what a user sees, because an agent tests the pull request on a simulator.
+           If you cannot make the change, undo each change to the project files (`git checkout -- . && git clean -fd`). Then write line 1 of the summary as "No change: <reason>".
+        7. Save the change: run `mkdir -p /tmp/agent-output && git add -A && git diff --cached --binary > /tmp/agent-output/change.patch && tar -czf /tmp/change.tgz -C /tmp agent-output`.
+        8. Upload /tmp/change.tgz with sandbox_artifact_create, name "change". The next job reads the artifact by this name, so upload it also when you made no change. Call sandbox_artifact_get until downloadUrl is not null. Then stop the sandbox with sandbox_stop.
+
+        Your final message is line 1 of the summary.
+
+        ## Issue #${{ inputs.issue_number }}
+
+        ${{ needs.issue.outputs.issue }}
+
+  open_pr:
+    name: Open the pull request
+    after: [change]
+    if: ${{ after.change.outputs.agent_run_id }}
+    environment: preview # GITHUB_TOKEN, GITHUB_REPOSITORY
+    env:
+      ISSUE_NUMBER: ${{ inputs.issue_number }}
+      AGENT_RUN_ID: ${{ after.change.outputs.agent_run_id }}
+    steps:
+      - uses: eas/checkout
+      - name: Apply the agent's change and open a pull request
+        run: bash .eas/agents/open-agent-session-pr.sh
+      - uses: eas/upload_artifact
+        if: ${{ always() }}
+        with:
+          type: other
+          name: issue-to-pr-agent-session-change
+          path: /tmp/agent-session-change/agent-output/**/*
