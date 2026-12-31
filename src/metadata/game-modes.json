@@ -19,7 +19,7 @@
       "yearRange": [1947, 2025]
     },
     "picks": {
-      "yearRange": [1947, 2025]
+      "yearRange": [1947, 2026]
     },
     "showAwards": false,
     "bonuses": {
@@ -43,7 +43,7 @@
       "bullets": [
         "311 collectible Hall of Famers (players inducted as Player).",
         "Starting rosters span 1947 to 2025.",
-        "Picks go to seasons from 1947 to 2025, in every league."
+        "Picks go to seasons from 1947 to 2026, in every league."
       ]
     }
   },
@@ -108,7 +108,7 @@
       "yearRange": [1947, 1979]
     },
     "picks": {
-      "yearRange": [1947, 2025]
+      "yearRange": [1947, 2026]
     },
     "showAwards": false,
     "bonuses": null,
@@ -122,9 +122,9 @@
         "Repeat for 9 rounds. Each manager-player only counts once per game."
       ],
       "bullets": [
-        "766 collectible players who became managers.",
+        "769 collectible players who became managers.",
         "Players count if they appear on the roster as a player, not as a manager.",
-        "Starting rosters span 1947 to 1979. Picks go to seasons from 1947 to 2025, in every league."
+        "Starting rosters span 1947 to 1979. Picks go to seasons from 1947 to 2026, in every league."
       ]
     }
   },

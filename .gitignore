@@ -43,6 +43,8 @@ app-example
 /android
 
 /lahman/csvs/**
+/lahman/.cache/
+/lahman/**/*.partial
 # EAS simulator session
 .env.eas-simulator
 # e2e (.e2e/cache/ is committed: recorded agent steps replay without a model)

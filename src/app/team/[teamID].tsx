@@ -20,6 +20,7 @@ import { useHeaderInset } from "@/hooks/use-header-inset";
 import { useRoundTimer } from "@/hooks/use-round-timer";
 import { useTheme } from "@/hooks/use-theme";
 import gameModes from "@/metadata/game-modes.json";
+import latestSeason from "@/metadata/latest-season.json";
 import twoWayPlayers from "@/metadata/two-way-players.json";
 import { endGame, game$, isPenalty } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
@@ -307,7 +308,7 @@ export default function TeamRosterScreen() {
   const db = useSQLiteContext();
   const router = useRouter();
   const headerInset = useHeaderInset();
-  const [browseYear, setYear] = useState(yearParam ? Number(yearParam) : 2025);
+  const [browseYear, setYear] = useState(yearParam ? Number(yearParam) : latestSeason.year);
   const [roster, setRoster] = useState<LoadedRoster | null>(null);
 
   const insets = useSafeAreaInsets();

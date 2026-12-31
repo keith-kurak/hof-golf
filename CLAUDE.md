@@ -9,7 +9,7 @@ Baseball Hall of Fame guessing/trivia game built with Expo and React Native. Ear
 - **Framework**: Expo SDK 58 (preview) with Expo Router (file-based routing)
 - **Language**: TypeScript (strict mode)
 - **UI**: React Native 0.88, React 19.3, react-native-reanimated, react-native-gesture-handler
-- **Data**: Lahman Baseball Database (CSV files converted to SQLite via Python/pandas)
+- **Data**: Lahman Baseball Database (SQLite) plus layers from other sources (2026 from Retrosheet). `python3 lahman/build.py` builds `lahman/db/database.sqlite` and the player lists in `src/metadata`. Never edit the built files. Read `lahman/README.md` before you change data or add a Lahman release
   - `plugins/with-lahman-database.js` embeds `lahman/db/database.sqlite` in the native binary (iOS bundle resource, Android asset) under a hashed name. `src/components/lahman-database-provider.tsx` copies it into the SQLite directory on first launch. Web still imports it as a Metro asset. After a database update, make new builds: the fingerprint changes.
 - **Package Manager**: Bun (`bun.lock` present)
 
@@ -28,10 +28,13 @@ src/
   hooks/            # Custom hooks (useColorScheme, useTheme)
   global.css        # Web font CSS variables
 lahman/
-  install.sh        # Setup script (installs python3, pandas)
-  csv-to-sqlite.py  # Converts CSV files in csvs/ to db/database.sqlite
-  csvs/             # Lahman CSV data files
-  db/               # SQLite database output
+  README.md         # How the layers work, and how to add a Lahman release
+  base/lahman.sqlite  # Unchanged Lahman release
+  layers/<name>/    # CSV rows from other sources, in Lahman columns, keyed by retroID
+  build.py          # Base + layers -> db/database.sqlite, then the src/metadata scripts
+  retrosheet.py     # Makes layers/retrosheet-<year>/ from retrosheet.org
+  csv-to-sqlite.py  # Converts Lahman CSV files in csvs/ to base/lahman.sqlite (pandas)
+  db/               # Built database (the app embeds it)
 assets/             # Images, icons, splash screen
 ```
 
@@ -83,6 +86,10 @@ EAS project owner: `keithco`.
 
 Keep `README.md` in this order: description, start the dev server, Features (short bullets), TODO (next major goals).
 When a change adds a feature or completes a goal, update Features and TODO in the same change.
+
+## README data credit
+
+The Retrosheet statement on the home screen and in `README.md` is a license condition. Keep its words unchanged while the app has a Retrosheet layer.
 
 ## Key Conventions
 

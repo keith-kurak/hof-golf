@@ -4338,5 +4338,215 @@
     "franchID": "WSN",
     "lgID": "NL",
     "name": "Washington Nationals"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "ARI",
+    "franchID": "ARI",
+    "lgID": "NL",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "ATH",
+    "franchID": "OAK",
+    "lgID": "AL",
+    "name": "Athletics"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "ATL",
+    "franchID": "ATL",
+    "lgID": "NL",
+    "name": "Atlanta Braves"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "BAL",
+    "franchID": "BAL",
+    "lgID": "AL",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "BOS",
+    "franchID": "BOS",
+    "lgID": "AL",
+    "name": "Boston Red Sox"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "CHA",
+    "franchID": "CHW",
+    "lgID": "AL",
+    "name": "Chicago White Sox"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "CHN",
+    "franchID": "CHC",
+    "lgID": "NL",
+    "name": "Chicago Cubs"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "CIN",
+    "franchID": "CIN",
+    "lgID": "NL",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "CLE",
+    "franchID": "CLE",
+    "lgID": "AL",
+    "name": "Cleveland Guardians"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "COL",
+    "franchID": "COL",
+    "lgID": "NL",
+    "name": "Colorado Rockies"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "DET",
+    "franchID": "DET",
+    "lgID": "AL",
+    "name": "Detroit Tigers"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "HOU",
+    "franchID": "HOU",
+    "lgID": "AL",
+    "name": "Houston Astros"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "KCA",
+    "franchID": "KCR",
+    "lgID": "AL",
+    "name": "Kansas City Royals"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "LAA",
+    "franchID": "ANA",
+    "lgID": "AL",
+    "name": "Los Angeles Angels of Anaheim"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "LAN",
+    "franchID": "LAD",
+    "lgID": "NL",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "MIA",
+    "franchID": "FLA",
+    "lgID": "NL",
+    "name": "Miami Marlins"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "MIL",
+    "franchID": "MIL",
+    "lgID": "NL",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "MIN",
+    "franchID": "MIN",
+    "lgID": "AL",
+    "name": "Minnesota Twins"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "NYA",
+    "franchID": "NYY",
+    "lgID": "AL",
+    "name": "New York Yankees"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "NYN",
+    "franchID": "NYM",
+    "lgID": "NL",
+    "name": "New York Mets"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "PHI",
+    "franchID": "PHI",
+    "lgID": "NL",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "PIT",
+    "franchID": "PIT",
+    "lgID": "NL",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "SDN",
+    "franchID": "SDP",
+    "lgID": "NL",
+    "name": "San Diego Padres"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "SEA",
+    "franchID": "SEA",
+    "lgID": "AL",
+    "name": "Seattle Mariners"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "SFN",
+    "franchID": "SFG",
+    "lgID": "NL",
+    "name": "San Francisco Giants"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "SLN",
+    "franchID": "STL",
+    "lgID": "NL",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "TBA",
+    "franchID": "TBD",
+    "lgID": "AL",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "TEX",
+    "franchID": "TEX",
+    "lgID": "AL",
+    "name": "Texas Rangers"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "TOR",
+    "franchID": "TOR",
+    "lgID": "AL",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "yearID": 2026,
+    "teamID": "WAS",
+    "franchID": "WSN",
+    "lgID": "NL",
+    "name": "Washington Nationals"
   }
 ]
