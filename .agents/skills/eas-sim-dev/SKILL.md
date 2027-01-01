@@ -23,7 +23,7 @@ The script:
 2. Computes the local iOS fingerprint and selects the latest finished `development-simulator` build with that fingerprint. If none matches, it uses the latest `development-simulator` build and prints `fingerprint:compare`. Override with `BUILD_ID=<id>`.
 3. Starts Metro on the first free port from 8091: `EXPO_UNSTABLE_TUNNEL_V2=1 npx expo start --dev-client --tunnel`. Log, port, and tunnel host go to `.expo/eas-sim/`.
 4. Runs `simulator:start` with `--build-id`, the dev-menu launch args, and `--open-url <scheme>://expo-development-client/?url=https://<host>`. Metro must be up first, because the URL opens during startup.
-5. Waits for `iOS Bundled` in the Metro log, then attaches agent-device with `open <bundle-id> --foreground`.
+5. Waits for `iOS Bundled` in the Metro log, then attaches agent-device with `open <bundle-id>`.
 
 The script prints a web preview URL and the session page URL. Give them to the user. Never open the web preview URL on the simulator.
 

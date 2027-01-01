@@ -7,7 +7,6 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { AboutButton } from "@/components/about-button";
 import { ResumeGameDialog } from "@/components/resume-game-dialog";
 import { ThemedText } from "@/components/themed-text";
-import { ThemedView } from "@/components/themed-view";
 import { Radius, Spacing } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
 import gameModes from "@/metadata/game-modes.json";
@@ -86,8 +85,7 @@ export default function GameScreen() {
   const isFocused = useIsFocused();
 
   return (
-    <ThemedView style={styles.container}>
-      <AboutButton />
+    <>
       <ScrollView
         contentInsetAdjustmentBehavior="automatic"
         contentContainerStyle={styles.scrollContent}
@@ -104,16 +102,14 @@ export default function GameScreen() {
           <ModeCard key={mode.id} mode={mode} bestScore={bestScores[mode.id]} />
         ))}
       </ScrollView>
+      <AboutButton />
       <ResumeGameDialog visible={hasActiveGame && isFocused} />
       <ObserveInteractiveMarker />
-    </ThemedView>
+    </>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
   scrollContent: {
     padding: Spacing.three,
     paddingBottom: Spacing.six,

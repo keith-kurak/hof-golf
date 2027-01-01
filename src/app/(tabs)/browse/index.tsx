@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { FlatList, SectionList, StyleSheet } from "react-native";
 
 import { ThemedText } from "@/components/themed-text";
-import { ThemedView } from "@/components/themed-view";
 import { GroupedHeader, GroupedRow } from "@/components/ui/section";
 import { YearPicker } from "@/components/year-picker";
 import { Spacing } from "@/constants/theme";
@@ -96,7 +95,7 @@ export default function BrowseScreen() {
   const searching = focused || query.length > 0;
 
   return (
-    <ThemedView style={styles.container}>
+    <>
       <Stack.SearchBar
         placeholder="Search players"
         autoCapitalize="words"
@@ -194,14 +193,11 @@ export default function BrowseScreen() {
           )}
         />
       )}
-    </ThemedView>
+    </>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
   list: {
     paddingHorizontal: Spacing.three,
     paddingBottom: Spacing.six,
