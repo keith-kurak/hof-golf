@@ -42,6 +42,7 @@ export default function GameCompleteScreen() {
   }
 
   const mode = activeModes.find((m) => m.id === game.modeId);
+  const bonusReason = mode?.bonuses?.gameBonus?.reason;
   const isNewBest = game.totalPoints === (bestScores?.[game.modeId] ?? 0);
   const duration = formatDuration(game.finishedAt - game.startedAt);
 
@@ -65,8 +66,13 @@ export default function GameCompleteScreen() {
           </Text>
           <ThemedText themeColor="textSecondary">points</ThemedText>
           {game.bonusPoints > 0 && (
-            <ThemedText type="small" themeColor="textSecondary">
-              (includes +{game.bonusPoints} bonus)
+            <ThemedText
+              type="small"
+              themeColor="textSecondary"
+              style={styles.bonus}
+            >
+              Includes +{game.bonusPoints} bonus
+              {bonusReason ? `: ${bonusReason}` : ""}
             </ThemedText>
           )}
         </View>
@@ -163,6 +169,9 @@ const styles = StyleSheet.create({
     fontWeight: "800",
     lineHeight: 96,
     fontVariant: ["tabular-nums"],
+  },
+  bonus: {
+    textAlign: "center",
   },
   newBest: {
     flexDirection: "row",

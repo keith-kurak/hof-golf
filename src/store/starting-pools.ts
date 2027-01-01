@@ -19,6 +19,8 @@ export type ScoringOverride = {
 export type GameBonus = {
   label: string;
   description: string;
+  /** Why the player got the bonus, shown with the final score */
+  reason: string;
   points: number;
   condition: string;
 };

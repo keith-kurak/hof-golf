@@ -43,14 +43,13 @@ export default function PickTeamScreen() {
   }, [db, mode]);
 
   const sections = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    const matches = q
-      ? teams.filter(
-          (t) =>
-            t.teamName.toLowerCase().includes(q) ||
-            String(t.yearID).includes(q),
-        )
-      : teams;
+    // Each word must match the year or the name: "1997 Detroit Tigers",
+    // "tigers 1997" and "97 det" all find the same team.
+    const words = search.toLowerCase().split(/\s+/).filter(Boolean);
+    const matches = teams.filter((t) => {
+      const label = `${t.yearID} ${t.teamName}`.toLowerCase();
+      return words.every((word) => label.includes(word));
+    });
     const byYear = new Map<number, StartingTeam[]>();
     for (const t of matches) {
       const list = byYear.get(t.yearID) ?? [];

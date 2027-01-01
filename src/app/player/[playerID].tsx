@@ -58,6 +58,7 @@ type RowData = {
   teamID: string;
   /** Display abbreviation (Baseball-Reference), e.g. NYY for NYA */
   teamAbbr: string;
+  franchID: string | null;
   yearID: number | null;
   lgID: string | null;
   cells: string[];
@@ -95,6 +96,7 @@ function buildRows<T>(
     teamID: string;
     lgID: string;
     teamAbbr: string | null;
+    franchID: string | null;
   })[],
   career: T | null,
   columns: StatColumn<T>[],
@@ -104,6 +106,7 @@ function buildRows<T>(
     year: String(s.yearID),
     teamID: s.teamID,
     teamAbbr: s.teamAbbr ?? s.teamID,
+    franchID: s.franchID,
     yearID: s.yearID,
     lgID: s.lgID,
     cells: formatCells(columns, s),
@@ -115,6 +118,7 @@ function buildRows<T>(
       year: "TOT",
       teamID: "",
       teamAbbr: "",
+      franchID: null,
       yearID: null,
       lgID: null,
       cells: formatCells(columns, career),
@@ -218,15 +222,24 @@ export default function PlayerDetailScreen() {
   const showAwards = inGame ? !!gameMode?.showAwards : true;
   // Picks stop once the final round is reached
   const canPick = inGame && !isFinalRound;
-  const currentTeamID = canPick
-    ? (active?.rounds?.at(-1)?.teamID ?? null)
-    : null;
+  // The player is on the current roster, so one of their seasons is with the
+  // current team. That season gives the current franchise.
+  const currentRound = canPick ? active?.rounds?.at(-1) : undefined;
+  const currentFranchID =
+    [...battingSeasons, ...pitchingSeasons].find(
+      (s) =>
+        s.teamID === currentRound?.teamID && s.yearID === currentRound?.yearID,
+    )?.franchID ?? null;
 
   const isRowDisabled = (row: RowData) => {
     if (!inGame) return false;
     if (!canPick) return true;
-    // Can't navigate to the current team
-    if (row.teamID === currentTeamID) return true;
+    // Can't stay in the current franchise, also if it moved or changed its
+    // name (1965 Milwaukee Braves and 1967 Atlanta Braves). The franchise is
+    // null only until the seasons have loaded.
+    if (currentFranchID === null || row.franchID === currentFranchID) {
+      return true;
+    }
     // Enforce the mode's pick year range in every league (Negro leagues too)
     if (gameMode?.picks && row.yearID != null) {
       const [minYear, maxYear] = gameMode.picks.yearRange;
