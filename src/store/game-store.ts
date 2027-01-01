@@ -46,6 +46,8 @@ export type ActiveGame = {
   totalPoints: number;
   finished: boolean;
   timed: boolean;
+  /** Disable players with no legal pick on the roster. Absent in older games. */
+  disableDeadEnds?: boolean;
   bonusPoints: number;
 };
 
@@ -144,7 +146,12 @@ export function startGame(
   mode: GameMode,
   startingTeam: StartingTeam,
   targets: RosterTarget[],
-  options: { timed: boolean; teamW: number; teamL: number },
+  options: {
+    timed: boolean;
+    disableDeadEnds: boolean;
+    teamW: number;
+    teamL: number;
+  },
 ) {
   const seenTargets = targets
     .filter((t) => !isPenalty(t))
@@ -173,6 +180,7 @@ export function startGame(
     totalPoints: pointsEarned,
     finished: false,
     timed: options.timed,
+    disableDeadEnds: options.disableDeadEnds,
     bonusPoints: 0,
   };
 

@@ -56,20 +56,25 @@ function teamAbbrSelect(table: "Batting" | "Pitching") {
   return `(SELECT t.teamIDBR FROM Teams t WHERE t.teamID = ${table}.teamID AND t.yearID = ${table}.yearID) AS teamAbbr`;
 }
 
+/** The team's franchise for that season. A franchise keeps its ID when it moves. */
+function franchiseSelect(table: "Batting" | "Pitching") {
+  return `(SELECT t.franchID FROM Teams t WHERE t.teamID = ${table}.teamID AND t.yearID = ${table}.yearID) AS franchID`;
+}
+
 /** Per-season batting stats grouped by year+team. Returns all stat columns. */
 export const SEASON_BATTING_QUERY = `
-  SELECT yearID, teamID, lgID, ${teamAbbrSelect("Batting")}, ${sumSelect(BATTING_COLUMNS)}
+  SELECT yearID, teamID, lgID, ${teamAbbrSelect("Batting")}, ${franchiseSelect("Batting")}, ${sumSelect(BATTING_COLUMNS)}
   FROM Batting WHERE playerID = ?
   GROUP BY yearID, teamID ORDER BY yearID`;
 
 /** Per-season pitching stats grouped by year+team. Returns all stat columns. */
 export const SEASON_PITCHING_QUERY = `
-  SELECT yearID, teamID, lgID, ${teamAbbrSelect("Pitching")}, ${sumSelect(PITCHING_COLUMNS)}
+  SELECT yearID, teamID, lgID, ${teamAbbrSelect("Pitching")}, ${franchiseSelect("Pitching")}, ${sumSelect(PITCHING_COLUMNS)}
   FROM Pitching WHERE playerID = ?
   GROUP BY yearID, teamID ORDER BY yearID`;
 
-export type SeasonBatting = BattingStats & { yearID: number; teamID: string; lgID: string; teamAbbr: string | null };
-export type SeasonPitching = PitchingStats & { yearID: number; teamID: string; lgID: string; teamAbbr: string | null };
+export type SeasonBatting = BattingStats & { yearID: number; teamID: string; lgID: string; teamAbbr: string | null; franchID: string | null };
+export type SeasonPitching = PitchingStats & { yearID: number; teamID: string; lgID: string; teamAbbr: string | null; franchID: string | null };
 
 // ---------------------------------------------------------------------------
 // Formatting helpers

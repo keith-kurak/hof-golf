@@ -1142,13 +1142,6 @@
   },
   {
     "yearID": 1998,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
-  },
-  {
-    "yearID": 1998,
     "teamID": "MIL",
     "franchID": "MIL",
     "lgID": "NL",
@@ -1191,13 +1184,6 @@
   },
   {
     "yearID": 1999,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
-  },
-  {
-    "yearID": 1999,
     "teamID": "MIL",
     "franchID": "MIL",
     "lgID": "NL",
@@ -1237,13 +1223,6 @@
     "franchID": "FLA",
     "lgID": "NL",
     "name": "Florida Marlins"
-  },
-  {
-    "yearID": 2000,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
   },
   {
     "yearID": 2000,
@@ -1279,13 +1258,6 @@
     "franchID": "DET",
     "lgID": "AL",
     "name": "Detroit Tigers"
-  },
-  {
-    "yearID": 2001,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
   },
   {
     "yearID": 2001,
@@ -1328,13 +1300,6 @@
     "franchID": "DET",
     "lgID": "AL",
     "name": "Detroit Tigers"
-  },
-  {
-    "yearID": 2002,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
   },
   {
     "yearID": 2002,
@@ -1384,13 +1349,6 @@
     "franchID": "CHC",
     "lgID": "NL",
     "name": "Chicago Cubs"
-  },
-  {
-    "yearID": 2003,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
   },
   {
     "yearID": 2003,
@@ -1454,13 +1412,6 @@
     "franchID": "FLA",
     "lgID": "NL",
     "name": "Florida Marlins"
-  },
-  {
-    "yearID": 2004,
-    "teamID": "KCA",
-    "franchID": "KCR",
-    "lgID": "AL",
-    "name": "Kansas City Royals"
   },
   {
     "yearID": 2004,
@@ -1877,13 +1828,6 @@
   },
   {
     "yearID": 2010,
-    "teamID": "CHA",
-    "franchID": "CHW",
-    "lgID": "AL",
-    "name": "Chicago White Sox"
-  },
-  {
-    "yearID": 2010,
     "teamID": "CLE",
     "franchID": "CLE",
     "lgID": "AL",
@@ -1916,13 +1860,6 @@
     "franchID": "ANA",
     "lgID": "AL",
     "name": "Los Angeles Angels of Anaheim"
-  },
-  {
-    "yearID": 2010,
-    "teamID": "NYN",
-    "franchID": "NYM",
-    "lgID": "NL",
-    "name": "New York Mets"
   },
   {
     "yearID": 2010,
@@ -2024,13 +1961,6 @@
   },
   {
     "yearID": 2011,
-    "teamID": "NYN",
-    "franchID": "NYM",
-    "lgID": "NL",
-    "name": "New York Mets"
-  },
-  {
-    "yearID": 2011,
     "teamID": "OAK",
     "franchID": "OAK",
     "lgID": "AL",
@@ -2049,13 +1979,6 @@
     "franchID": "SDP",
     "lgID": "NL",
     "name": "San Diego Padres"
-  },
-  {
-    "yearID": 2011,
-    "teamID": "SFN",
-    "franchID": "SFG",
-    "lgID": "NL",
-    "name": "San Francisco Giants"
   },
   {
     "yearID": 2011,
@@ -2175,13 +2098,6 @@
     "franchID": "SFG",
     "lgID": "NL",
     "name": "San Francisco Giants"
-  },
-  {
-    "yearID": 2012,
-    "teamID": "SLN",
-    "franchID": "STL",
-    "lgID": "NL",
-    "name": "St. Louis Cardinals"
   },
   {
     "yearID": 2012,
@@ -2329,13 +2245,6 @@
     "franchID": "SFG",
     "lgID": "NL",
     "name": "San Francisco Giants"
-  },
-  {
-    "yearID": 2013,
-    "teamID": "SLN",
-    "franchID": "STL",
-    "lgID": "NL",
-    "name": "St. Louis Cardinals"
   },
   {
     "yearID": 2013,
@@ -2938,13 +2847,6 @@
     "franchID": "DET",
     "lgID": "AL",
     "name": "Detroit Tigers"
-  },
-  {
-    "yearID": 2017,
-    "teamID": "HOU",
-    "franchID": "HOU",
-    "lgID": "AL",
-    "name": "Houston Astros"
   },
   {
     "yearID": 2017,

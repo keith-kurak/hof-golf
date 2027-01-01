@@ -6,6 +6,7 @@ import {
   SectionList,
   StyleSheet,
   Text,
+  useWindowDimensions,
   View,
 } from "react-native";
 
@@ -21,6 +22,7 @@ import { useRoundTimer } from "@/hooks/use-round-timer";
 import { useTheme } from "@/hooks/use-theme";
 import gameModes from "@/metadata/game-modes.json";
 import twoWayPlayers from "@/metadata/two-way-players.json";
+import { getPlayersWithMoves } from "@/store/dead-ends";
 import { endGame, game$, isPenalty } from "@/store/game-store";
 import type { GameMode } from "@/store/starting-pools";
 import { divisionName } from "@/util/divisions";
@@ -30,7 +32,20 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 const TWO_WAY_SET = new Set(twoWayPlayers);
 /** Width of the position column in roster rows */
-const POS_WIDTH = 30;
+const POS_WIDTH = 36;
+/** Average width of a bold character in a roster name */
+const NAME_CHAR_WIDTH = 8.2;
+
+/**
+ * The longest form of the name that fits on one line: "Jarrod Saltalamacchia",
+ * "J. Saltalamacchia", or "Saltalamacchia".
+ */
+function rosterName(first: string, last: string, width: number): string {
+  const maxLength = Math.floor(width / NAME_CHAR_WIDTH);
+  const forms = [`${first} ${last}`, `${first.charAt(0)}. ${last}`];
+  return forms.find((name) => name.length <= maxLength) ?? last;
+}
+
 const NO_BATTERS: RawBatter[] = [];
 const NO_PITCHERS: Pitcher[] = [];
 
@@ -39,6 +54,8 @@ type LoadedRoster = {
   teamInfo: TeamInfo | null;
   batters: RawBatter[];
   pitchers: Pitcher[];
+  /** Players with a legal pick. Null: the game does not disable dead ends. */
+  withMoves: Set<string> | null;
 };
 const activeModes = gameModes as GameMode[];
 
@@ -279,9 +296,16 @@ function groupPitchers(raw: Pitcher[]): { sp: Pitcher[]; rp: Pitcher[] } {
 
 const BATTER_STAT_HEADERS = ["G", "HR", "RBI", "AVG", "SB"] as const;
 const PITCHER_STAT_HEADERS = ["G", "ERA", "IP", "K", "SV"] as const;
+// Each column is only as wide as its widest value, to leave room for the name
+const BATTER_STAT_WIDTHS = [28, 26, 30, 36, 28];
+const PITCHER_STAT_WIDTHS = [24, 42, 40, 28, 24];
 
 function isBatterSection(title: string) {
   return title === "Lineup" || title === "Bench";
+}
+
+function statWidths(title: string) {
+  return isBatterSection(title) ? BATTER_STAT_WIDTHS : PITCHER_STAT_WIDTHS;
 }
 
 // ---------------------------------------------------------------------------
@@ -311,6 +335,7 @@ export default function TeamRosterScreen() {
   const [roster, setRoster] = useState<LoadedRoster | null>(null);
 
   const insets = useSafeAreaInsets();
+  const { width: windowWidth } = useWindowDimensions();
 
   // Game state. Only the game screen (opened with `game=1`) follows the
   // active game. A roster opened from Browse or History stays read-only.
@@ -340,21 +365,29 @@ export default function TeamRosterScreen() {
   // The roster for another team (the previous round, or the previous year)
   // is never shown: it stays empty until this team's roster has loaded.
   const rosterKey = `${year}-${teamID}`;
+  const deadEndMode = active?.disableDeadEnds && !isFinalRound ? mode : null;
   useEffect(() => {
     let cancelled = false;
     Promise.all([
       db.getFirstAsync<TeamInfo>(TEAM_INFO_QUERY, [year, teamID]),
       db.getAllAsync<RawBatter>(BATTERS_QUERY, [year, teamID]),
       db.getAllAsync<Pitcher>(PITCHERS_QUERY, [year, teamID]),
-    ]).then(([teamInfo, batters, pitchers]) => {
+      deadEndMode ? getPlayersWithMoves(db, teamID, year, deadEndMode) : null,
+    ]).then(([teamInfo, batters, pitchers, withMoves]) => {
       if (!cancelled) {
-        setRoster({ key: `${year}-${teamID}`, teamInfo, batters, pitchers });
+        setRoster({
+          key: `${year}-${teamID}`,
+          teamInfo,
+          batters,
+          pitchers,
+          withMoves,
+        });
       }
     });
     return () => {
       cancelled = true;
     };
-  }, [db, teamID, year]);
+  }, [db, teamID, year, deadEndMode]);
   const currentRoster = roster?.key === rosterKey ? roster : null;
   const teamInfo = currentRoster?.teamInfo ?? null;
   const rawBatters = currentRoster?.batters ?? NO_BATTERS;
@@ -546,11 +579,12 @@ export default function TeamRosterScreen() {
             {(isBatterSection(section.title)
               ? BATTER_STAT_HEADERS
               : PITCHER_STAT_HEADERS
-            ).map((h) => (
+            ).map((h, i) => (
               <Text
                 key={h}
                 style={[
                   styles.statCol,
+                  { width: statWidths(section.title)[i] },
                   styles.headerStat,
                   { color: theme.textSecondary },
                 ]}
@@ -567,7 +601,16 @@ export default function TeamRosterScreen() {
           const pts = targetPoints.get(item.playerID);
           // A penalty (negative points) is never "seen": it counts every time
           const penaltyTarget = pts != null && pts < 0;
+          const deadEnd =
+            !!currentRoster?.withMoves &&
+            !currentRoster.withMoves.has(item.playerID);
           const isBatter = isBatterSection(section.title);
+          // The list and the row each have padding on both sides
+          const nameWidth =
+            windowWidth -
+            4 * Spacing.three -
+            POS_WIDTH -
+            statWidths(section.title).reduce((sum, w) => sum + w, 0);
           const b = item as Batter;
           const p = item as Pitcher;
           const stats = isBatter
@@ -597,7 +640,11 @@ export default function TeamRosterScreen() {
               testID={`player-${item.playerID}`}
               index={index}
               count={section.data.length}
-              onPress={() => navigateToPlayer(item.playerID, name)}
+              onPress={
+                deadEnd
+                  ? undefined
+                  : () => navigateToPlayer(item.playerID, name)
+              }
               style={[
                 styles.playerRow,
                 penaltyTarget && { backgroundColor: theme.dangerMuted },
@@ -606,24 +653,12 @@ export default function TeamRosterScreen() {
               ]}
               separatorInset={Spacing.three + POS_WIDTH}
             >
-              <Text
-                style={[styles.posCol, { color: theme.textSecondary }]}
-                allowFontScaling={false}
-              >
-                {isBatter ? b.position : "P"}
-              </Text>
-              <View style={styles.nameCol}>
+              <View style={[styles.posCol, deadEnd && styles.deadEnd]}>
                 <Text
-                  numberOfLines={1}
-                  adjustsFontSizeToFit
-                  minimumFontScale={0.8}
-                  style={[
-                    styles.nameText,
-                    { color: accent ?? theme.text },
-                    accent && styles.targetName,
-                  ]}
+                  style={[styles.posText, { color: theme.textSecondary }]}
+                  allowFontScaling={false}
                 >
-                  {name}
+                  {isBatter ? b.position : "P"}
                 </Text>
                 {pts != null && (
                   <View
@@ -632,20 +667,41 @@ export default function TeamRosterScreen() {
                       { backgroundColor: accent ?? theme.success },
                     ]}
                   >
-                    <Text style={styles.pointsBadgeText}>
+                    <Text
+                      style={styles.pointsBadgeText}
+                      allowFontScaling={false}
+                    >
                       {formatPoints(seenTarget ? 0 : pts)}
                     </Text>
                   </View>
                 )}
               </View>
+              <Text
+                numberOfLines={1}
+                maxFontSizeMultiplier={1.1}
+                accessibilityLabel={name}
+                style={[
+                  styles.nameText,
+                  { color: accent ?? theme.text },
+                  accent && styles.targetName,
+                  deadEnd && styles.deadEnd,
+                  deadEnd && styles.deadEndName,
+                ]}
+              >
+                {rosterName(item.nameFirst, item.nameLast, nameWidth)}
+              </Text>
               {stats.map((value, i) => (
                 <Text
                   key={i}
                   allowFontScaling={false}
                   numberOfLines={1}
-                  adjustsFontSizeToFit
-                  minimumFontScale={0.7}
-                  style={[styles.statCol, styles.statText, { color: theme.textSecondary }]}
+                  style={[
+                    styles.statCol,
+                    styles.statText,
+                    { width: statWidths(section.title)[i] },
+                    { color: theme.textSecondary },
+                    deadEnd && styles.deadEnd,
+                  ]}
                 >
                   {value}
                 </Text>
@@ -736,25 +792,28 @@ const styles = StyleSheet.create({
     fontWeight: "600",
   },
   playerRow: {
-    minHeight: 44,
-    paddingVertical: 10,
+    height: 48,
+    paddingVertical: 0,
     gap: 0,
   },
   posCol: {
     width: POS_WIDTH,
+    alignItems: "flex-start",
+    gap: 2,
+  },
+  posText: {
     fontSize: 12,
     fontWeight: "600",
     fontFamily: Fonts?.mono,
   },
-  nameCol: {
-    flex: 1,
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 6,
-    paddingRight: Spacing.one,
+  deadEnd: {
+    opacity: 0.5,
+  },
+  deadEndName: {
+    textDecorationLine: "line-through",
   },
   nameText: {
-    flexShrink: 1,
+    flex: 1,
     fontSize: 15,
   },
   targetName: {
@@ -762,8 +821,7 @@ const styles = StyleSheet.create({
   },
   pointsBadge: {
     borderRadius: Radius.pill,
-    paddingHorizontal: 6,
-    paddingVertical: 1,
+    paddingHorizontal: 5,
   },
   pointsBadgeText: {
     color: "#ffffff",
@@ -772,12 +830,11 @@ const styles = StyleSheet.create({
   },
   // paddingLeft keeps a gap between right-aligned numbers
   statCol: {
-    width: 40,
-    paddingLeft: 4,
+    paddingLeft: 3,
     textAlign: "right",
   },
   statText: {
-    fontSize: 14,
+    fontSize: 13,
     fontVariant: ["tabular-nums"],
   },
   continueSection: {

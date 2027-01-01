@@ -26,7 +26,8 @@
       "scoringOverrides": [],
       "gameBonus": {
         "label": "+5 for losing record",
-        "description": "Earn 5 bonus points if the cumulative W-L of all visited teams is below .500",
+        "description": "Add the win-loss records of all the teams you visit, including the starting team. If the total is a losing record, you get 5 bonus points at the end of the game.",
+        "reason": "losing combined record",
         "points": 5,
         "condition": "cumulative-losing-record"
       }
@@ -36,12 +37,12 @@
       "overview": "The OG 'Six Degrees of Goose Gossage'.",
       "howToPlay": [
         "You start on a random team+year that has zero Hall of Famers on its roster.",
-        "Pick any player on the roster, then choose a different team that player also played for.",
+        "Pick any player on the roster, then choose a team from a different franchise that player also played for. A franchise that moved is still the same franchise: the Milwaukee Braves and the Atlanta Braves, for example.",
         "You land on the new roster and score 1 point for each Hall of Famer there.",
         "Repeat for 9 rounds. Each Hall of Famer only counts once per game."
       ],
       "bullets": [
-        "311 collectible Hall of Famers (players inducted as Player).",
+        "161 collectible Hall of Famers: everyone in the Hall who played from 1947 to 2025.",
         "Starting rosters span 1947 to 2025.",
         "Picks go to seasons from 1947 to 2025, in every league."
       ]
@@ -76,13 +77,13 @@
       "overview": "Great, but not Cooperstown great. Collect the All-Stars, Gold Glovers, and MVPs who never got a plaque...and steer clear of the Hall of Famers, who cost you 20 points every time you land on them.",
       "howToPlay": [
         "You start on a random team from 1947 to 2005.",
-        "Pick any player on the roster, then choose a different team that player also played for.",
+        "Pick any player on the roster, then choose a team from a different franchise that player also played for. A franchise that moved is still the same franchise: the Milwaukee Braves and the Atlanta Braves, for example.",
         "Players who are not Hall of Famers score +1 for each All-Star selection, Silver Slugger, and Gold Glove, and +10 for each MVP and Cy Young. A player is worth at most 10 points.",
         "Each Hall of Famer on a roster you land on costs 20 points, every time.",
         "Repeat for 9 rounds. Each award winner only counts once per game."
       ],
       "bullets": [
-        "1,784 collectible award winners.",
+        "1,450 collectible award winners who played from 1947 to 2005.",
         "Players who played after 2020 score 0: they cannot be on a Hall of Fame ballot yet.",
         "Starting rosters and picks span 1947 to 2005, in every league."
       ]
@@ -117,12 +118,12 @@
       "overview": "Those who can't play, coach, amirite? Troll those rosters nine times to find those obsure bench players who went onto greatness of a more strategic variety.",
       "howToPlay": [
         "You start on a random team from 1947 to 1979 that has zero future managers on its roster.",
-        "Pick any player on the roster, then choose a different team that player also played for.",
+        "Pick any player on the roster, then choose a team from a different franchise that player also played for. A franchise that moved is still the same franchise: the Milwaukee Braves and the Atlanta Braves, for example.",
         "Score 1 point for each player on the roster who later became a manager.",
         "Repeat for 9 rounds. Each manager-player only counts once per game."
       ],
       "bullets": [
-        "766 collectible players who became managers.",
+        "322 collectible players who became managers and who played from 1947 to 2025.",
         "Players count if they appear on the roster as a player, not as a manager.",
         "Starting rosters span 1947 to 1979. Picks go to seasons from 1947 to 2025, in every league."
       ]

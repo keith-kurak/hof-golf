@@ -40,6 +40,7 @@ export default function HistoryDetailScreen() {
   }
 
   const mode = activeModes.find((m) => m.id === game.modeId);
+  const bonusReason = mode?.bonuses?.gameBonus?.reason;
   const shareScore = () =>
     router.push({ pathname: "/game/share", params: { gameId: game.id } });
   const duration = formatDuration(game.finishedAt - game.startedAt);
@@ -75,7 +76,7 @@ export default function HistoryDetailScreen() {
           ]}
           footnote={
             game.bonusPoints > 0
-              ? `Includes +${game.bonusPoints} bonus points`
+              ? `Includes +${game.bonusPoints} bonus${bonusReason ? `: ${bonusReason}` : ""}`
               : undefined
           }
         />

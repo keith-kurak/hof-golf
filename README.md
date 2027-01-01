@@ -20,6 +20,7 @@ npx eas-cli@latest workflow:run .eas/workflows/dev-builds.yaml
 - Three modes: HOF, Awards, Manager Golf
 - Random or chosen starting team
 - Timed or untimed rounds
+- Option to disable dead ends: players on the roster with no other franchise to go to
 - Resume a game in progress
 - Game history with round details
 - Share a score as an image (a scorecard with the points of each round), from the end of a game or from history

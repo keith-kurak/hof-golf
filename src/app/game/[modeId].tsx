@@ -48,6 +48,7 @@ export default function ModeDetailScreen() {
   const [countdown, setCountdown] = useState<number | null>(null);
   const [chooseTeam, setChooseTeam] = useState(false);
   const [timed, setTimed] = useState(false);
+  const [disableDeadEnds, setDisableDeadEnds] = useState(false);
 
   // Clear pending team pick on unmount or when switching to Random
   useEffect(() => {
@@ -111,6 +112,7 @@ export default function ModeDetailScreen() {
 
       startGame(mode, startingTeam, targets, {
         timed,
+        disableDeadEnds,
         teamW: teamWL?.W ?? 0,
         teamL: teamWL?.L ?? 0,
       });
@@ -122,6 +124,7 @@ export default function ModeDetailScreen() {
           startingYear: startingTeam.yearID,
           chosenTeam: chooseTeam && !!pendingPick,
           timed,
+          disableDeadEnds,
         },
       });
       setCountdown(3);
@@ -130,7 +133,7 @@ export default function ModeDetailScreen() {
       console.error("Failed to start game:", e);
       setLoading(false);
     }
-  }, [db, mode, loading, chooseTeam, pendingPick, timed]);
+  }, [db, mode, loading, chooseTeam, pendingPick, timed, disableDeadEnds]);
 
   if (!mode) {
     return (
@@ -141,6 +144,7 @@ export default function ModeDetailScreen() {
   }
 
   const { info } = mode;
+  const gameBonus = mode.bonuses?.gameBonus;
   const bestScore = bestScores[mode.id];
 
   const pickLabel = pendingPick
@@ -184,7 +188,10 @@ export default function ModeDetailScreen() {
         </View>
 
         {/* Game options */}
-        <Section title="Options">
+        <Section
+          title="Options"
+          footer="A dead end is a player with no other franchise to go to. Turn this on to disable these players on the roster."
+        >
           <View style={styles.optionRow}>
             <ThemedText style={styles.optionLabel}>Starting team</ThemedText>
             <View style={styles.segmentWrap}>
@@ -259,6 +266,23 @@ export default function ModeDetailScreen() {
               />
             </View>
           </View>
+
+          <Separator />
+          <View style={styles.optionRow}>
+            <ThemedText style={[styles.optionLabel, styles.optionLabelWide]}>
+              Disable dead ends
+            </ThemedText>
+            <View style={styles.segmentNarrow}>
+              <SegmentedControl
+                selected={disableDeadEnds ? "on" : "off"}
+                onSelect={(v) => setDisableDeadEnds(v === "on")}
+                options={[
+                  { value: "off", label: "Off", testID: "dead-ends-off" },
+                  { value: "on", label: "On", testID: "dead-ends-on" },
+                ]}
+              />
+            </View>
+          </View>
         </Section>
 
         {/* How to play */}
@@ -272,6 +296,15 @@ export default function ModeDetailScreen() {
             </View>
           ))}
         </Section>
+
+        {/* End-of-game bonus */}
+        {gameBonus && (
+          <Section title="Bonus" contentStyle={styles.sectionBody}>
+            <ThemedText style={styles.bonusText}>
+              {gameBonus.description}
+            </ThemedText>
+          </Section>
+        )}
 
         {/* Extra details */}
         {info.bullets.length > 0 && (
@@ -419,8 +452,19 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: "400",
   },
+  optionLabelWide: {
+    flex: 1,
+  },
   segmentWrap: {
     width: 190,
+  },
+  segmentNarrow: {
+    width: 120,
+  },
+  bonusText: {
+    fontSize: 15,
+    lineHeight: 21,
+    fontWeight: "400",
   },
   pickValue: {
     flex: 1,
