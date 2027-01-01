@@ -17,7 +17,7 @@ cd "$(git rev-parse --show-toplevel)"
 . .agents/skills/eas-sim-dev/lib.sh
 
 PAIR_DIR="$STATE_DIR/pair"
-AD="npx --yes agent-device@0.22.23"
+AD="npx --yes agent-device@latest"
 MAX_MINUTES="${MAX_MINUTES:-60}"
 mkdir -p "$PAIR_DIR"
 chmod 700 "$PAIR_DIR"
@@ -111,7 +111,7 @@ start_session() {
   # --out-config-type env prints the agent-device config instead of writing
   # .env.eas-simulator. It holds a session token: keep it private.
   (umask 077
-    $EAS simulator:start --platform "$p" --type agent-device --package-version 0.22.23 --build-id "$build" \
+    $EAS simulator:start --platform "$p" --type agent-device --build-id "$build" \
       ${args[@]+"${args[@]}"} --open-url "$url" \
       --max-duration-minutes "$MAX_MINUTES" --out-config-type env --non-interactive \
       --name "$p dev build + dev server ($(git branch --show-current))" >"$PAIR_DIR/$p.log" 2>&1) ||
