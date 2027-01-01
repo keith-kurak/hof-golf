@@ -11,4 +11,4 @@ set -a
 # shellcheck disable=SC1090
 . "$CONFIG"
 set +a
-exec npx --yes agent-device@0.21.35 "$@" --platform "$p"
+exec npx --yes agent-device@latest "$@" --platform "$p"

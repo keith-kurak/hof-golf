@@ -6,6 +6,7 @@ import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { YearPicker } from "@/components/year-picker";
 import { Spacing } from "@/constants/theme";
+import latestSeason from "@/metadata/latest-season.json";
 import {
   type BattingStats,
   type PitchingStats,
@@ -119,7 +120,7 @@ export function PlayerSeasonCard({
   initialYear?: number;
 }) {
   const db = useSQLiteContext();
-  const [year, setYear] = useState(initialYear ?? 2025);
+  const [year, setYear] = useState(initialYear ?? latestSeason.year);
   const [bio, setBio] = useState<Bio | null>(null);
   const [yearRange, setYearRange] = useState<YearRange | null>(null);
   const [hofStatus, setHofStatus] = useState<HofStatus | null>(null);

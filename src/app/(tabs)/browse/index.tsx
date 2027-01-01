@@ -4,12 +4,12 @@ import { useEffect, useState } from "react";
 import { FlatList, SectionList, StyleSheet } from "react-native";
 
 import { ThemedText } from "@/components/themed-text";
-import { ThemedView } from "@/components/themed-view";
 import { GroupedHeader, GroupedRow } from "@/components/ui/section";
 import { YearPicker } from "@/components/year-picker";
 import { Spacing } from "@/constants/theme";
 import { DIVISION_ORDER, divisionName } from "@/util/divisions";
 import { useTheme } from "@/hooks/use-theme";
+import latestSeason from "@/metadata/latest-season.json";
 
 type Team = {
   teamID: string;
@@ -47,7 +47,7 @@ export default function BrowseScreen() {
   const db = useSQLiteContext();
   const router = useRouter();
   const theme = useTheme();
-  const [year, setYear] = useState(2025);
+  const [year, setYear] = useState(latestSeason.year);
   const [sections, setSections] = useState<Section[]>([]);
   const [query, setQuery] = useState("");
   const [focused, setFocused] = useState(false);
@@ -95,7 +95,7 @@ export default function BrowseScreen() {
   const searching = focused || query.length > 0;
 
   return (
-    <ThemedView style={styles.container}>
+    <>
       <Stack.SearchBar
         placeholder="Search players"
         autoCapitalize="words"
@@ -193,14 +193,11 @@ export default function BrowseScreen() {
           )}
         />
       )}
-    </ThemedView>
+    </>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
   list: {
     paddingHorizontal: Spacing.three,
     paddingBottom: Spacing.six,

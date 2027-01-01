@@ -91,7 +91,7 @@ EOF
 
 if [ "$TYPE" = agent-device ]; then
   log "Attaching agent-device"
-  $EAS simulator:exec npx agent-device@latest open "$APP_ID" --foreground --platform "$PLATFORM" 2>&1 | quiet_npm
+  $EAS simulator:exec npx agent-device@latest open "$APP_ID" --platform "$PLATFORM" 2>&1 | quiet_npm
 fi
 
 cat <<EOF

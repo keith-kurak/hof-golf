@@ -85,7 +85,7 @@ for _ in $(seq 1 60); do grep -q "iOS Bundled" "$METRO_LOG" && break; sleep 3; d
 grep "iOS Bundled" "$METRO_LOG" | tail -1 || echo "No bundle yet; check $METRO_LOG"
 
 log "Attaching agent-device"
-$EAS simulator:exec npx agent-device@latest open "$IOS_BUNDLE_ID" --foreground --platform ios 2>&1 | quiet_npm
+$EAS simulator:exec npx agent-device@latest open "$IOS_BUNDLE_ID" --platform ios 2>&1 | quiet_npm
 
 cat <<EOF
 

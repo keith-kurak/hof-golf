@@ -93,9 +93,9 @@ Game variants are defined in `src/metadata/game-modes.json`. Each entry describe
 Already available:
 - **`hof-free-teams.json`** — 490 team+year combos with zero HOFers (starting pool for HOF Golf)
 - **`hall-of-famers.json`** — 353 HOF inductees (players, managers, executives, umpires, pioneers)
-- **`managers-who-played.json`** — 766 managers who had playing careers
-- **`manager-free-teams.json`** — 620 MLB team+year combos from 1947 on with zero future managers (starting pool for Manager Golf, made by `lahman/manager-free-teams.py`)
-- **`all-stars.json`** — 2,308 players with All-Star selections
+- **`managers-who-played.json`** — 769 managers who had playing careers (made by `lahman/player-lists.py`)
+- **`manager-free-teams.json`** — 650 MLB team+year combos from 1947 on with zero future managers (starting pool for Manager Golf, made by `lahman/manager-free-teams.py`)
+- **`all-stars.json`** — 2,339 players with All-Star selections (made by `lahman/player-lists.py`)
 - **`award-winners.json`** — players who are not Hall of Famers and last played in 2020 or before, with their Awards Golf points (made by `lahman/awards-golf.py`)
 - **`awards-start-teams.json`** — 1947–2005 teams whose Awards Golf roster total is 0 or more (starting pool for Awards Golf, made by `lahman/awards-golf.py`)
 - **Lahman SQLite DB** — Batting, Pitching, Appearances, People, Teams tables

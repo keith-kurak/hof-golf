@@ -88,6 +88,10 @@ jobs:
           echo "Session page: $URL"
           set-output session_url "$URL"
 
+      # agent-device@latest: the client must match the simulator host, which runs
+      # the latest version. Do not pin the host (simulator:start --package-version):
+      # a pinned host has no @agent-device/replay plugin and cannot replay scripts.
+      #
       # A failed script leaves a game in progress, so the next script could not
       # start: stop at the first failure.
       - name: Run the regression scripts
@@ -95,7 +99,7 @@ jobs:
           export EXPO_TOKEN="${EXPO_TOKEN_SIMULATOR:-$EXPO_TOKEN}"
           for flow in hof awards manager; do
             echo "=== $flow-golf-regression.ad"
-            npx --yes eas-cli@latest simulator:exec npx agent-device@0.21.35 \
+            npx --yes eas-cli@latest simulator:exec npx agent-device@latest \
               replay "tests/agent-device/$flow-golf-regression.ad" --platform ios \
               -e APP=com.keithkurak.hofgolf.preview --timeout 1200000
           done

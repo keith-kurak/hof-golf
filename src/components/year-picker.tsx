@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, View } from "react-native";
 import { ThemedText } from "@/components/themed-text";
 import { Spacing } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
+import latestSeason from "@/metadata/latest-season.json";
 
 type YearPickerProps = {
   year: number;
@@ -16,7 +17,7 @@ export function YearPicker({
   year,
   onYearChange,
   minYear = 1871,
-  maxYear = 2025,
+  maxYear = latestSeason.year,
 }: YearPickerProps) {
   const theme = useTheme();
   const canGoBack = year > minYear;

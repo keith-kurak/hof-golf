@@ -17,7 +17,7 @@ cd "$(git rev-parse --show-toplevel)"
 . .agents/skills/eas-sim-dev/lib.sh
 
 PAIR_DIR="$STATE_DIR/pair"
-AD="npx --yes agent-device@0.21.35"
+AD="npx --yes agent-device@latest"
 MAX_MINUTES="${MAX_MINUTES:-60}"
 mkdir -p "$PAIR_DIR"
 chmod 700 "$PAIR_DIR"
@@ -125,7 +125,7 @@ ad() { local p="$1"; shift; .agents/skills/eas-sim-pair/ad.sh "$p" "$@"; }
 
 attach_ios() {
   log "Opening the app on iOS"
-  ad ios open "$IOS_BUNDLE_ID" --foreground 2>&1 | quiet_npm | grep -E "Opened|Error" || true
+  ad ios open "$IOS_BUNDLE_ID" 2>&1 | quiet_npm | grep -E "Opened|Error" || true
 }
 
 attach_android() {

@@ -5,7 +5,6 @@ import { SymbolView } from "expo-symbols";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
 
 import { ThemedText } from "@/components/themed-text";
-import { ThemedView } from "@/components/themed-view";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 import { Radius, Spacing } from "@/constants/theme";
 import { useTheme } from "@/hooks/use-theme";
@@ -135,52 +134,47 @@ export default function HistoryScreen() {
   );
 
   return (
-    <ThemedView style={styles.container}>
-      <FlatList
-        contentInsetAdjustmentBehavior="automatic"
-        data={filtered}
-        keyExtractor={(item) => item.id}
-        contentContainerStyle={styles.list}
-        ListHeaderComponent={
-          history.length > 0 ? (
-            <View style={styles.filter}>
-              <SegmentedControl
-                selected={filter}
-                onSelect={setFilter}
-                options={filterModes.map((m) => ({
-                  value: m.id,
-                  label: `${m.emoji} ${m.shortName}`,
-                }))}
-              />
-            </View>
-          ) : undefined
-        }
-        renderItem={({ item }) => <GameCard game={item} />}
-        ListEmptyComponent={
-          <View style={styles.emptyContainer}>
-            <SymbolView
-              name={{ ios: "clock.arrow.circlepath", android: "history", web: "history" }}
-              size={44}
-              tintColor={theme.textSecondary}
-              fallback={null}
-              accessibilityElementsHidden
-              importantForAccessibility="no-hide-descendants"
+    <FlatList
+      contentInsetAdjustmentBehavior="automatic"
+      data={filtered}
+      keyExtractor={(item) => item.id}
+      contentContainerStyle={styles.list}
+      ListHeaderComponent={
+        history.length > 0 ? (
+          <View style={styles.filter}>
+            <SegmentedControl
+              selected={filter}
+              onSelect={setFilter}
+              options={filterModes.map((m) => ({
+                value: m.id,
+                label: `${m.emoji} ${m.shortName}`,
+              }))}
             />
-            <ThemedText style={styles.emptyTitle}>No games yet</ThemedText>
-            <ThemedText themeColor="textSecondary">
-              Play a game to see your results here.
-            </ThemedText>
           </View>
-        }
-      />
-    </ThemedView>
+        ) : undefined
+      }
+      renderItem={({ item }) => <GameCard game={item} />}
+      ListEmptyComponent={
+        <View style={styles.emptyContainer}>
+          <SymbolView
+            name={{ ios: "clock.arrow.circlepath", android: "history", web: "history" }}
+            size={44}
+            tintColor={theme.textSecondary}
+            fallback={null}
+            accessibilityElementsHidden
+            importantForAccessibility="no-hide-descendants"
+          />
+          <ThemedText style={styles.emptyTitle}>No games yet</ThemedText>
+          <ThemedText themeColor="textSecondary">
+            Play a game to see your results here.
+          </ThemedText>
+        </View>
+      }
+    />
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
   list: {
     padding: Spacing.three,
     paddingBottom: Spacing.six,

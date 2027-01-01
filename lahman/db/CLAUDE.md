@@ -1,5 +1,7 @@
 # Database
 
+`database.sqlite` is built by `python3 lahman/build.py`. Do not edit it. See `lahman/README.md`.
+
 SQLite database with customer/order data migrated from SQL Server.
 
 ## Tables

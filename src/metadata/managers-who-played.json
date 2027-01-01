@@ -150,14 +150,14 @@
     "nameLast": "Barnie"
   },
   {
-    "playerID": "barryja01",
-    "nameFirst": "Jack",
-    "nameLast": "Barry"
-  },
-  {
     "playerID": "barobe01",
     "nameFirst": "Bernardo",
     "nameLast": "Bar\u00f3"
+  },
+  {
+    "playerID": "barryja01",
+    "nameFirst": "Jack",
+    "nameLast": "Barry"
   },
   {
     "playerID": "battijo01",
@@ -425,14 +425,14 @@
     "nameLast": "Cairo"
   },
   {
-    "playerID": "callani01",
-    "nameFirst": "Jimmy",
-    "nameLast": "Callahan"
-  },
-  {
     "playerID": "callami01",
     "nameFirst": "Mickey",
     "nameLast": "Callaway"
+  },
+  {
+    "playerID": "callani01",
+    "nameFirst": "Jimmy",
+    "nameLast": "Callahan"
   },
   {
     "playerID": "campaco01",
@@ -510,14 +510,14 @@
     "nameLast": "Clapp"
   },
   {
-    "playerID": "clarkda05",
-    "nameFirst": "Dave",
-    "nameLast": "Clark"
-  },
-  {
     "playerID": "clarkbo05",
     "nameFirst": "Bob",
     "nameLast": "Clarke"
+  },
+  {
+    "playerID": "clarkda05",
+    "nameFirst": "Dave",
+    "nameLast": "Clark"
   },
   {
     "playerID": "clarkfr01",
@@ -650,13 +650,13 @@
     "nameLast": "Counsell"
   },
   {
-    "playerID": "coxro01",
-    "nameFirst": "Roosevelt",
+    "playerID": "coxbo01",
+    "nameFirst": "Bobby",
     "nameLast": "Cox"
   },
   {
-    "playerID": "coxbo01",
-    "nameFirst": "Bobby",
+    "playerID": "coxro01",
+    "nameFirst": "Roosevelt",
     "nameLast": "Cox"
   },
   {
@@ -770,14 +770,14 @@
     "nameLast": "Davis"
   },
   {
-    "playerID": "demosbi01",
-    "nameFirst": "Bingo",
-    "nameLast": "DeMoss"
-  },
-  {
     "playerID": "deaneha01",
     "nameFirst": "Harry",
     "nameLast": "Deane"
+  },
+  {
+    "playerID": "demosbi01",
+    "nameFirst": "Bingo",
+    "nameLast": "DeMoss"
   },
   {
     "playerID": "dentbu01",
@@ -1000,6 +1000,11 @@
     "nameLast": "Fanning"
   },
   {
+    "playerID": "farreja02",
+    "nameFirst": "Jack",
+    "nameLast": "Farrell"
+  },
+  {
     "playerID": "farrejo03",
     "nameFirst": "John",
     "nameLast": "Farrell"
@@ -1007,11 +1012,6 @@
   {
     "playerID": "farreke01",
     "nameFirst": "Kerby",
-    "nameLast": "Farrell"
-  },
-  {
-    "playerID": "farreja02",
-    "nameFirst": "Jack",
     "nameLast": "Farrell"
   },
   {
@@ -1065,13 +1065,13 @@
     "nameLast": "Fonseca"
   },
   {
-    "playerID": "fosteru99",
-    "nameFirst": "Rube",
+    "playerID": "fostebi99",
+    "nameFirst": "Willie",
     "nameLast": "Foster"
   },
   {
-    "playerID": "fostebi99",
-    "nameFirst": "Willie",
+    "playerID": "fosteru99",
+    "nameFirst": "Rube",
     "nameLast": "Foster"
   },
   {
@@ -1180,13 +1180,13 @@
     "nameLast": "Gibbons"
   },
   {
-    "playerID": "gibsoki01",
-    "nameFirst": "Kirk",
+    "playerID": "gibsoge01",
+    "nameFirst": "George",
     "nameLast": "Gibson"
   },
   {
-    "playerID": "gibsoge01",
-    "nameFirst": "George",
+    "playerID": "gibsoki01",
+    "nameFirst": "Kirk",
     "nameLast": "Gibson"
   },
   {
@@ -1280,6 +1280,11 @@
     "nameLast": "Green"
   },
   {
+    "playerID": "griffcl01",
+    "nameFirst": "Clark",
+    "nameLast": "Griffith"
+  },
+  {
     "playerID": "griffmi01",
     "nameFirst": "Mike",
     "nameLast": "Griffin"
@@ -1288,11 +1293,6 @@
     "playerID": "griffsa01",
     "nameFirst": "Sandy",
     "nameLast": "Griffin"
-  },
-  {
-    "playerID": "griffcl01",
-    "nameFirst": "Clark",
-    "nameLast": "Griffith"
   },
   {
     "playerID": "grimebu01",
@@ -1645,48 +1645,8 @@
     "nameLast": "Jennings"
   },
   {
-    "playerID": "johnswa01",
-    "nameFirst": "Walter",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsto05",
-    "nameFirst": "Topeka Jack",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsti01",
-    "nameFirst": "Tim",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsro01",
-    "nameFirst": "Roy",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsju99",
-    "nameFirst": "Judy",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsgr02",
-    "nameFirst": "Grant",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsdi02",
-    "nameFirst": "Dicta",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsda02",
-    "nameFirst": "Davey",
-    "nameLast": "Johnson"
-  },
-  {
-    "playerID": "johnsda01",
-    "nameFirst": "Darrell",
+    "playerID": "johnsbi05",
+    "nameFirst": "Bill",
     "nameLast": "Johnson"
   },
   {
@@ -1695,13 +1655,53 @@
     "nameLast": "Johnson"
   },
   {
-    "playerID": "johnsbi05",
-    "nameFirst": "Bill",
+    "playerID": "johnsda01",
+    "nameFirst": "Darrell",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsda02",
+    "nameFirst": "Davey",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsdi02",
+    "nameFirst": "Dicta",
     "nameLast": "Johnson"
   },
   {
     "playerID": "johnsfr04",
     "nameFirst": "Frank",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsgr02",
+    "nameFirst": "Grant",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsju99",
+    "nameFirst": "Judy",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsro01",
+    "nameFirst": "Roy",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsti01",
+    "nameFirst": "Tim",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnsto05",
+    "nameFirst": "Topeka Jack",
+    "nameLast": "Johnson"
+  },
+  {
+    "playerID": "johnswa01",
+    "nameFirst": "Walter",
     "nameLast": "Johnson"
   },
   {
@@ -1750,16 +1750,6 @@
     "nameLast": "Kelley"
   },
   {
-    "playerID": "kellyki01",
-    "nameFirst": "King",
-    "nameLast": "Kelly"
-  },
-  {
-    "playerID": "kellyto01",
-    "nameFirst": "Tom",
-    "nameLast": "Kelly"
-  },
-  {
     "playerID": "kellydo01",
     "nameFirst": "Don",
     "nameLast": "Kelly"
@@ -1767,6 +1757,16 @@
   {
     "playerID": "kellyjo01",
     "nameFirst": "John",
+    "nameLast": "Kelly"
+  },
+  {
+    "playerID": "kellyki01",
+    "nameFirst": "King",
+    "nameLast": "Kelly"
+  },
+  {
+    "playerID": "kellyto01",
+    "nameFirst": "Tom",
     "nameLast": "Kelly"
   },
   {
@@ -1860,18 +1860,13 @@
     "nameLast": "Kuhel"
   },
   {
-    "playerID": "larusto01",
-    "nameFirst": "Tony",
-    "nameLast": "LaRussa"
+    "playerID": "lachema01",
+    "nameFirst": "Marcel",
+    "nameLast": "Lachemann"
   },
   {
     "playerID": "lachere01",
     "nameFirst": "Rene",
-    "nameLast": "Lachemann"
-  },
-  {
-    "playerID": "lachema01",
-    "nameFirst": "Marcel",
     "nameLast": "Lachemann"
   },
   {
@@ -1900,18 +1895,23 @@
     "nameLast": "Larkin"
   },
   {
+    "playerID": "larusto01",
+    "nameFirst": "Tony",
+    "nameLast": "LaRussa"
+  },
+  {
     "playerID": "lasorto01",
     "nameFirst": "Tom",
     "nameLast": "Lasorda"
   },
   {
-    "playerID": "lathaju01",
-    "nameFirst": "Jumbo",
+    "playerID": "lathaar01",
+    "nameFirst": "Arlie",
     "nameLast": "Latham"
   },
   {
-    "playerID": "lathaar01",
-    "nameFirst": "Arlie",
+    "playerID": "lathaju01",
+    "nameFirst": "Jumbo",
     "nameLast": "Latham"
   },
   {
@@ -2020,19 +2020,24 @@
     "nameLast": "Lundy"
   },
   {
-    "playerID": "lyonste01",
-    "nameFirst": "Ted",
+    "playerID": "lyonsji01",
+    "nameFirst": "Jimmie",
     "nameLast": "Lyons"
   },
   {
-    "playerID": "lyonsji01",
-    "nameFirst": "Jimmie",
+    "playerID": "lyonste01",
+    "nameFirst": "Ted",
     "nameLast": "Lyons"
   },
   {
     "playerID": "machake01",
     "nameFirst": "Ken",
     "nameLast": "Macha"
+  },
+  {
+    "playerID": "mackape01",
+    "nameFirst": "Pete",
+    "nameLast": "Mackanin"
   },
   {
     "playerID": "mackco01",
@@ -2048,11 +2053,6 @@
     "playerID": "mackea01",
     "nameFirst": "Earle",
     "nameLast": "Mack"
-  },
-  {
-    "playerID": "mackape01",
-    "nameFirst": "Pete",
-    "nameLast": "Mackanin"
   },
   {
     "playerID": "mackebi99",
@@ -2145,9 +2145,9 @@
     "nameLast": "Mason"
   },
   {
-    "playerID": "mathemi01",
-    "nameFirst": "Mike",
-    "nameLast": "Matheny"
+    "playerID": "mathech01",
+    "nameFirst": "Christy",
+    "nameLast": "Mathewson"
   },
   {
     "playerID": "matheed01",
@@ -2155,9 +2155,9 @@
     "nameLast": "Mathews"
   },
   {
-    "playerID": "mathech01",
-    "nameFirst": "Christy",
-    "nameLast": "Mathewson"
+    "playerID": "mathemi01",
+    "nameFirst": "Mike",
+    "nameLast": "Matheny"
   },
   {
     "playerID": "mattibo01",
@@ -2300,6 +2300,11 @@
     "nameLast": "Melvin"
   },
   {
+    "playerID": "mendejo99",
+    "nameFirst": "Jos\u00e9",
+    "nameLast": "M\u00e9ndez"
+  },
+  {
     "playerID": "metroch01",
     "nameFirst": "Charlie",
     "nameLast": "Metro"
@@ -2355,11 +2360,6 @@
     "nameLast": "Mills"
   },
   {
-    "playerID": "mitchge01",
-    "nameFirst": "George",
-    "nameLast": "Mitchell"
-  },
-  {
     "playerID": "mitchal01",
     "nameFirst": "Alonzo",
     "nameLast": "Mitchell"
@@ -2367,6 +2367,11 @@
   {
     "playerID": "mitchfr01",
     "nameFirst": "Fred",
+    "nameLast": "Mitchell"
+  },
+  {
+    "playerID": "mitchge01",
+    "nameFirst": "George",
     "nameLast": "Mitchell"
   },
   {
@@ -2465,11 +2470,6 @@
     "nameLast": "Myers"
   },
   {
-    "playerID": "mendejo99",
-    "nameFirst": "Jos\u00e9",
-    "nameLast": "M\u00e9ndez"
-  },
-  {
     "playerID": "narroje01",
     "nameFirst": "Jerry",
     "nameLast": "Narron"
@@ -2525,6 +2525,16 @@
     "nameLast": "Nossek"
   },
   {
+    "playerID": "oakesre01",
+    "nameFirst": "Rebel",
+    "nameLast": "Oakes"
+  },
+  {
+    "playerID": "oatesjo01",
+    "nameFirst": "Johnny",
+    "nameLast": "Oates"
+  },
+  {
     "playerID": "oconnja01",
     "nameFirst": "Jack",
     "nameLast": "O'Connor"
@@ -2555,24 +2565,14 @@
     "nameLast": "O'Neill"
   },
   {
-    "playerID": "orourji01",
-    "nameFirst": "Jim",
-    "nameLast": "O'Rourke"
-  },
-  {
-    "playerID": "oakesre01",
-    "nameFirst": "Rebel",
-    "nameLast": "Oakes"
-  },
-  {
-    "playerID": "oatesjo01",
-    "nameFirst": "Johnny",
-    "nameLast": "Oates"
-  },
-  {
     "playerID": "onsloja01",
     "nameFirst": "Jack",
     "nameLast": "Onslow"
+  },
+  {
+    "playerID": "orourji01",
+    "nameFirst": "Jim",
+    "nameLast": "O'Rourke"
   },
   {
     "playerID": "orrda01",
@@ -2640,6 +2640,11 @@
     "nameLast": "Pedrique"
   },
   {
+    "playerID": "penato01",
+    "nameFirst": "Tony",
+    "nameLast": "Pe\u00f1a"
+  },
+  {
     "playerID": "perezto01",
     "nameFirst": "Tony",
     "nameLast": "Perez"
@@ -2673,11 +2678,6 @@
     "playerID": "petwabr01",
     "nameFirst": "Bruce",
     "nameLast": "Petway"
-  },
-  {
-    "playerID": "penato01",
-    "nameFirst": "Tony",
-    "nameLast": "Pe\u00f1a"
   },
   {
     "playerID": "pfefffr01",
@@ -2835,14 +2835,14 @@
     "nameLast": "Rice"
   },
   {
-    "playerID": "richapa01",
-    "nameFirst": "Paul",
-    "nameLast": "Richards"
-  },
-  {
     "playerID": "richada01",
     "nameFirst": "Danny",
     "nameLast": "Richardson"
+  },
+  {
+    "playerID": "richapa01",
+    "nameFirst": "Paul",
+    "nameLast": "Richards"
   },
   {
     "playerID": "rickebr01",
@@ -2865,13 +2865,13 @@
     "nameLast": "Roberts"
   },
   {
-    "playerID": "robinwi01",
-    "nameFirst": "Wilbert",
+    "playerID": "robinfr02",
+    "nameFirst": "Frank",
     "nameLast": "Robinson"
   },
   {
-    "playerID": "robinfr02",
-    "nameFirst": "Frank",
+    "playerID": "robinwi01",
+    "nameFirst": "Wilbert",
     "nameLast": "Robinson"
   },
   {
@@ -2910,14 +2910,14 @@
     "nameLast": "Rolfe"
   },
   {
-    "playerID": "rosepe01",
-    "nameFirst": "Pete",
-    "nameLast": "Rose"
-  },
-  {
     "playerID": "rosemch01",
     "nameFirst": "James",
     "nameLast": "Roseman"
+  },
+  {
+    "playerID": "rosepe01",
+    "nameFirst": "Pete",
+    "nameLast": "Rose"
   },
   {
     "playerID": "rossda01",
@@ -2930,13 +2930,13 @@
     "nameLast": "Rothschild"
   },
   {
-    "playerID": "roweja01",
-    "nameFirst": "Jack",
+    "playerID": "roweda01",
+    "nameFirst": "Dave",
     "nameLast": "Rowe"
   },
   {
-    "playerID": "roweda01",
-    "nameFirst": "Dave",
+    "playerID": "roweja01",
+    "nameFirst": "Jack",
     "nameLast": "Rowe"
   },
   {
@@ -2950,14 +2950,14 @@
     "nameLast": "Ruel"
   },
   {
-    "playerID": "runneto01",
-    "nameFirst": "Tom",
-    "nameLast": "Runnells"
-  },
-  {
     "playerID": "runnepe01",
     "nameFirst": "Pete",
     "nameLast": "Runnels"
+  },
+  {
+    "playerID": "runneto01",
+    "nameFirst": "Tom",
+    "nameLast": "Runnells"
   },
   {
     "playerID": "russebi01",
@@ -3295,11 +3295,6 @@
     "nameLast": "Sukeforth"
   },
   {
-    "playerID": "sullite01",
-    "nameFirst": "Ted",
-    "nameLast": "Sullivan"
-  },
-  {
     "playerID": "sullibi03",
     "nameFirst": "Billy",
     "nameLast": "Sullivan"
@@ -3307,6 +3302,11 @@
   {
     "playerID": "sulliha02",
     "nameFirst": "Haywood",
+    "nameLast": "Sullivan"
+  },
+  {
+    "playerID": "sullite01",
+    "nameFirst": "Ted",
     "nameLast": "Sullivan"
   },
   {
@@ -3355,16 +3355,6 @@
     "nameLast": "Tappe"
   },
   {
-    "playerID": "tayloza02",
-    "nameFirst": "Zack",
-    "nameLast": "Taylor"
-  },
-  {
-    "playerID": "tayloje01",
-    "nameFirst": "Jelly",
-    "nameLast": "Taylor"
-  },
-  {
     "playerID": "taylobe99",
     "nameFirst": "Ben",
     "nameLast": "Taylor"
@@ -3377,6 +3367,16 @@
   {
     "playerID": "tayloci99",
     "nameFirst": "C. I.",
+    "nameLast": "Taylor"
+  },
+  {
+    "playerID": "tayloje01",
+    "nameFirst": "Jelly",
+    "nameLast": "Taylor"
+  },
+  {
+    "playerID": "tayloza02",
+    "nameFirst": "Zack",
     "nameLast": "Taylor"
   },
   {
@@ -3535,13 +3535,13 @@
     "nameLast": "Wakamatsu"
   },
   {
-    "playerID": "walkeho01",
-    "nameFirst": "Hoss",
+    "playerID": "walkeha01",
+    "nameFirst": "Harry",
     "nameLast": "Walker"
   },
   {
-    "playerID": "walkeha01",
-    "nameFirst": "Harry",
+    "playerID": "walkeho01",
+    "nameFirst": "Hoss",
     "nameLast": "Walker"
   },
   {
@@ -3578,6 +3578,11 @@
     "playerID": "washiro01",
     "nameFirst": "Ron",
     "nameLast": "Washington"
+  },
+  {
+    "playerID": "wathadu01",
+    "nameFirst": "Dusty",
+    "nameLast": "Wathan"
   },
   {
     "playerID": "wathajo01",
@@ -3630,18 +3635,8 @@
     "nameLast": "Wheeler"
   },
   {
-    "playerID": "whitewi01",
-    "nameFirst": "Will",
-    "nameLast": "White"
-  },
-  {
-    "playerID": "whitewa01",
-    "nameFirst": "Warren",
-    "nameLast": "White"
-  },
-  {
-    "playerID": "whiteso99",
-    "nameFirst": "Sol",
+    "playerID": "whitede01",
+    "nameFirst": "Deacon",
     "nameLast": "White"
   },
   {
@@ -3650,8 +3645,18 @@
     "nameLast": "White"
   },
   {
-    "playerID": "whitede01",
-    "nameFirst": "Deacon",
+    "playerID": "whiteso99",
+    "nameFirst": "Sol",
+    "nameLast": "White"
+  },
+  {
+    "playerID": "whitewa01",
+    "nameFirst": "Warren",
+    "nameLast": "White"
+  },
+  {
+    "playerID": "whitewi01",
+    "nameFirst": "Will",
     "nameLast": "White"
   },
   {
@@ -3665,43 +3670,8 @@
     "nameLast": "Wilhelm"
   },
   {
-    "playerID": "willite01",
-    "nameFirst": "Ted",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "willini02",
-    "nameFirst": "Nish",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "willima04",
-    "nameFirst": "Matt",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "willijo99",
-    "nameFirst": "Joe",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "williji05",
-    "nameFirst": "Jim",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "willipo02",
-    "nameFirst": "Poindexter",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "williha03",
-    "nameFirst": "Harry",
-    "nameLast": "Williams"
-  },
-  {
-    "playerID": "willige04",
-    "nameFirst": "George",
+    "playerID": "willibo02",
+    "nameFirst": "Bobby",
     "nameLast": "Williams"
   },
   {
@@ -3710,13 +3680,48 @@
     "nameLast": "Williams"
   },
   {
+    "playerID": "willige04",
+    "nameFirst": "George",
+    "nameLast": "Williams"
+  },
+  {
+    "playerID": "williha03",
+    "nameFirst": "Harry",
+    "nameLast": "Williams"
+  },
+  {
     "playerID": "williji03",
     "nameFirst": "Jimy",
     "nameLast": "Williams"
   },
   {
-    "playerID": "willibo02",
-    "nameFirst": "Bobby",
+    "playerID": "williji05",
+    "nameFirst": "Jim",
+    "nameLast": "Williams"
+  },
+  {
+    "playerID": "willijo99",
+    "nameFirst": "Joe",
+    "nameLast": "Williams"
+  },
+  {
+    "playerID": "willima04",
+    "nameFirst": "Matt",
+    "nameLast": "Williams"
+  },
+  {
+    "playerID": "willini02",
+    "nameFirst": "Nish",
+    "nameLast": "Williams"
+  },
+  {
+    "playerID": "willipo02",
+    "nameFirst": "Poindexter",
+    "nameLast": "Williams"
+  },
+  {
+    "playerID": "willite01",
+    "nameFirst": "Ted",
     "nameLast": "Williams"
   },
   {
