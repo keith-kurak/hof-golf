@@ -52,7 +52,7 @@ SABR expects the release with 2026 in early 2027. It changes the schema, and SAB
 4. If the build stops because the base has no `retroID` for a person, find the official `playerID`, add `"retro-<retroID>": "<playerID>"` to `lahman/id-aliases.json`, and run the build again.
 5. Check `git diff --stat src/metadata`. Update `src/metadata/hall-of-famers.json` by hand if there are new inductees. No script makes that file or `hof-free-teams.json`.
 6. Update the player counts and year ranges in `src/metadata/game-modes.json` if they changed.
-7. Delete `lahman/layers/retrosheet-2026` when no table uses it. If no Retrosheet layer is left, you can remove the Retrosheet statement from the home screen and `README.md`.
+7. Delete `lahman/layers/retrosheet-2026` when no table uses it. If no Retrosheet layer is left, you can remove the Retrosheet statement from `src/app/about.tsx` and `README.md`.
 8. Run the regression tests, then make new native builds. The database is in the binary, so an update alone cannot deliver it.
 
 ### Temporary IDs in saved games

@@ -20,6 +20,7 @@ src/
   app/              # Expo Router file-based routes
     _layout.tsx     # Root layout with ThemeProvider and the root Stack
     (tabs)/         # NativeTabs; each tab ((home), history, browse) has its own Stack (components/tab-stack.tsx) with a large title
+    about.tsx       # Data credits, a modal from the info button on the home screen
     game/, team/, player/  # Screens pushed on the root Stack
   components/       # Reusable UI components
     ui/             # Shared primitives: Button, SegmentedControl, Section/GroupedRow (inset grouped lists)
@@ -89,7 +90,7 @@ When a change adds a feature or completes a goal, update Features and TODO in th
 
 ## README data credit
 
-The Retrosheet statement on the home screen and in `README.md` is a license condition. Keep its words unchanged while the app has a Retrosheet layer.
+The Retrosheet statement on the About screen (`src/app/about.tsx`, the info button on the home screen) and in `README.md` is a license condition. Keep its words unchanged while the app has a Retrosheet layer.
 
 ## Key Conventions
 

@@ -4,8 +4,8 @@ import { useIsFocused, useRouter } from "expo-router";
 import { SymbolView } from "expo-symbols";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
+import { AboutButton } from "@/components/about-button";
 import { ResumeGameDialog } from "@/components/resume-game-dialog";
-import { ExternalLink } from "@/components/external-link";
 import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
 import { Radius, Spacing } from "@/constants/theme";
@@ -87,6 +87,7 @@ export default function GameScreen() {
 
   return (
     <ThemedView style={styles.container}>
+      <AboutButton />
       <ScrollView
         contentInsetAdjustmentBehavior="automatic"
         contentContainerStyle={styles.scrollContent}
@@ -102,21 +103,6 @@ export default function GameScreen() {
         {activeModes.map((mode) => (
           <ModeCard key={mode.id} mode={mode} bestScore={bestScores[mode.id]} />
         ))}
-
-        {/* Retrosheet requires this statement, word for word */}
-        <ThemedText
-          type="small"
-          themeColor="textSecondary"
-          style={styles.dataCredit}
-        >
-          2026 season data: The information used here was obtained free of
-          charge from and is copyrighted by Retrosheet. Interested parties may
-          contact Retrosheet at &quot;
-          <ExternalLink href="https://www.retrosheet.org">
-            www.retrosheet.org
-          </ExternalLink>
-          &quot;.
-        </ThemedText>
       </ScrollView>
       <ResumeGameDialog visible={hasActiveGame && isFocused} />
       <ObserveInteractiveMarker />
@@ -136,9 +122,6 @@ const styles = StyleSheet.create({
   heading: {
     marginLeft: Spacing.one,
     marginBottom: -Spacing.one,
-  },
-  dataCredit: {
-    marginHorizontal: Spacing.one,
   },
   card: {
     borderRadius: Radius.card,
